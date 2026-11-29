@@ -30,13 +30,13 @@ export const QualityGuarantees: React.FC = () => {
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="text-center max-w-2xl mx-auto mb-16">
           <div className="text-xs font-mono font-medium text-emerald-400 uppercase tracking-wider mb-2">
-            SOP & INTEGRITAS LAYANAN
+            STANDAR TEMPAT SERVIS HP TERPERCAYA DI SANGATTA
           </div>
           <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white">
-            SOP Servis Jujur Tanpa Was-Was
+            4 Kriteria Servis Jujur Tanpa Was-Was
           </h2>
           <p className="text-zinc-400 text-sm sm:text-base mt-3">
-            Komitmen kami di Sangatta: diagnosa jujur di depan mata, biaya disepakati di awal, dan jaminan pengerjaan yang bertanggung jawab.
+            Mencari rekomendasi tempat service &amp; servis HP terpercaya di Sangatta? Pastikan 4 standar transparansi ini selalu Anda dapatkan—dan seluruhnya diterapkan di Konter B-Cell setiap hari (08.00 – 22.00 WITA).
           </p>
         </div>
 

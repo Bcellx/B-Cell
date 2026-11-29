@@ -18,7 +18,7 @@ export const LocationPage: React.FC = () => {
           Lokasi Konter Service HP Sangatta — B-Cell
         </h1>
         <p className="text-zinc-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-          Bisa ditunggu langsung! Pusat servis HP terpercaya di Jl. Margo Santoso 2 RT.41, Sangatta, Kutai Timur. Dapatkan diagnosa gratis dan pengerjaan express di depan Anda.
+          Tempat service &amp; servis HP terpercaya terdekat untuk area Sangatta Utara, Sangatta Selatan, Teluk Lingga, Swarga Bara, dan Singa Gembara. Berlokasi di Jl. Margo Santoso 2 RT.41, buka setiap hari 08.00 – 22.00 WITA dengan cek awal gratis Rp 0.
         </p>
       </div>
 
