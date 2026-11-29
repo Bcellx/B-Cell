@@ -32,7 +32,7 @@ export const Hero: React.FC<HeroProps> = () => {
 
         {/* Hero Title: Render langsung tanpa opacity:0 agar LCP optimal */}
         <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-4 bg-gradient-to-b from-white via-zinc-100 to-zinc-400 bg-clip-text text-transparent leading-[1.15]">
-          Service HP Express Sangatta. Dikerjakan di Depan Mata Anda.
+          Service HP Sangatta Express. Dikerjakan di Depan Mata Anda.
         </h1>
 
         {/* Hero Subtitle: Menghilangkan rasa takut konsumen (biaya & privasi) */}

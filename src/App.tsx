@@ -24,6 +24,9 @@ const GuidePage = lazy(() =>
 const LocationPage = lazy(() =>
   import('./pages/LocationPage').then((m) => ({ default: m.LocationPage }))
 );
+const ServiceLandingPage = lazy(() =>
+  import('./pages/ServiceLandingPage').then((m) => ({ default: m.ServiceLandingPage }))
+);
 
 export default function App() {
   const [currentPage, setCurrentPage] = useState<PageRoute>(() =>
@@ -108,6 +111,12 @@ export default function App() {
           {currentPage === 'tracking' && <TrackingPage />}
           {currentPage === 'guide' && <GuidePage onNavigate={handleNavigate} />}
           {currentPage === 'location' && <LocationPage />}
+          {(currentPage === 'service-iphone' ||
+            currentPage === 'ganti-lcd' ||
+            currentPage === 'restorasi-hp' ||
+            currentPage === 'service-android') && (
+            <ServiceLandingPage serviceKey={currentPage} onNavigate={handleNavigate} />
+          )}
         </Suspense>
       </main>
 

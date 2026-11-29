@@ -1,0 +1,393 @@
+import { PageRoute } from './seoRoutes';
+
+export type ServiceLandingKey = 'service-iphone' | 'ganti-lcd' | 'restorasi-hp' | 'service-android';
+
+export interface ServiceLandingIssue {
+  title: string;
+  detail: string;
+  duration: string;
+}
+
+export interface ServiceLandingFaq {
+  question: string;
+  answer: string;
+}
+
+export interface ServiceLandingContent {
+  id: ServiceLandingKey;
+  badge: string;
+  h1: string;
+  subtitle: string;
+  waText: string;
+  heroImage: string;
+  heroImageAlt: string;
+  supportedLabel: string;
+  supportedModels: string[];
+  issuesHeading: string;
+  issues: ServiceLandingIssue[];
+  highlights: { title: string; desc: string }[];
+  faqs: ServiceLandingFaq[];
+  relatedLinks: { page: PageRoute; label: string; desc: string }[];
+}
+
+export const SERVICE_LANDINGS: Record<ServiceLandingKey, ServiceLandingContent> = {
+  'service-iphone': {
+    id: 'service-iphone',
+    badge: 'SPESIALIS SERVICE IPHONE SANGATTA',
+    h1: 'Service iPhone Sangatta Express — Dikerjakan di Depan Mata',
+    subtitle:
+      'Pusat perbaikan iPhone terpercaya di Jl. Margo Santoso 2 RT.41, Sangatta. Tangani LCD OLED garis hijau/putih, baterai health drop, backdoor kaca pecah, kamera getar, hingga mesin IC mati total dengan cek awal 100% GRATIS.',
+    waText:
+      'Halo Teknisi B-Cell Sangatta, saya ingin konsultasi service iPhone saya (Jl. Margo Santoso 2). Tipe iPhone & keluhan:',
+    heroImage: '/images/diagnostics/diag-lcd.jpg',
+    heroImageAlt: 'Service iPhone Sangatta ganti LCD OLED dan pengecekan di meja teknisi B-Cell',
+    supportedLabel: 'SERI IPHONE YANG DIDUKUNG',
+    supportedModels: [
+      'iPhone X / XR / XS / XS Max',
+      'iPhone 11 / 11 Pro / 11 Pro Max',
+      'iPhone 12 / 12 Mini / 12 Pro / 12 Pro Max',
+      'iPhone 13 / 13 Mini / 13 Pro / 13 Pro Max',
+      'iPhone 14 / 14 Plus / 14 Pro / 14 Pro Max',
+      'iPhone 15 & iPhone 16 Series',
+    ],
+    issuesHeading: 'Kerusakan iPhone yang Paling Sering Kami Tangani',
+    issues: [
+      {
+        title: 'Ganti LCD OLED & Atasi Layar Garis Hijau / Putih',
+        detail:
+          'Solusi untuk iPhone layar pecah, white screen / green line (khas iPhone 13 Pro/Pro Max), touchscreen macet, atau blank hitam dengan pilihan panel OEM & Original presisi.',
+        duration: 'Bisa Ditunggu',
+      },
+      {
+        title: 'Ganti Baterai iPhone Health 100%',
+        detail:
+          'Mengatasi baterai iPhone cepat drop, status Service, suhu panas, atau baterai kembung mendorong layar. Pemasangan rapi lengkap dengan pull-tab perekat baru.',
+        duration: 'Bisa Ditunggu',
+      },
+      {
+        title: 'Ganti Backdoor Kaca & Restorasi Housing iPhone',
+        detail:
+          'Perbaikan kaca belakang iPhone pecah atau frame penyok menjadi mulus seperti baru tanpa mengganggu mesin, Face ID, maupun data pribadi Anda.',
+        duration: '1 - 3 Jam (Ready / PO)',
+      },
+      {
+        title: 'Perbaikan Port Lightning/Type-C, Kamera & Speaker',
+        detail:
+          'Atasi iPhone tidak bisa dicas, kamera belakang bergetar (OIS), lensa berjamur/pecah, mic telepon kecil, atau speaker atas/bawah sember.',
+        duration: 'Bisa Ditunggu',
+      },
+      {
+        title: 'Service Mesin IC, Baseband & Mati Total',
+        detail:
+          'Penanganan IC Charging (Tristar/Hydra), IC Power short, sinyal "Tiada Layanan" (Baseband), dan iPhone mati mendadak di bawah mikroskop digital.',
+        duration: '1 - 3 Jam / Sesuai Kondisi',
+      },
+      {
+        title: 'Penanganan iPhone Tercebur Air',
+        detail:
+          'Pembersihan kimiawi PCB anti-korosi. Kasus ringan bisa ditunggu; jika cairan sudah masuk ke area mesin/motherboard membutuhkan waktu lebih lama untuk pengeringan dan cek jalur.',
+        duration: 'Ringan: Ditunggu · Mesin: Lebih Lama',
+      },
+    ],
+    highlights: [
+      {
+        title: 'Face ID & Data Privasi 100% Aman',
+        desc: 'Pengerjaan ganti LCD, baterai, maupun backdoor tidak menghapus data dan tidak perlu meminta passcode/Apple ID Anda.',
+      },
+      {
+        title: 'Meja Teknisi Terbuka Tanpa Sekat',
+        desc: 'Anda dapat menyaksikan langsung proses pembongkaran hingga pemasangan suku cadang di Jl. Margo Santoso 2 RT.41.',
+      },
+      {
+        title: 'Cek Awal Rp 0 & Garansi s/d 30 Hari',
+        desc: 'Diagnosa arus & fisik gratis di awal; biaya disepakati sebelum pengerjaan dan dilindungi nota garansi resmi toko.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Apakah ganti LCD atau baterai iPhone di B-Cell Sangatta bisa ditunggu?',
+        answer:
+          'Ya, untuk ganti LCD dan baterai iPhone yang stok part-nya ready di konter Jl. Margo Santoso 2 RT.41, pengerjaan bisa ditunggu langsung di depan meja teknisi.',
+      },
+      {
+        question: 'Apakah Face ID dan data foto di iPhone aman saat diservis?',
+        answer:
+          'Aman. Teknisi menangani fleksibel sensor Face ID dengan alat khusus dan prosedur antistatis. Untuk servis hardware seperti LCD, baterai, atau housing, data di iPhone tidak dihapus dan tidak perlu membuka PIN layar.',
+      },
+      {
+        question: 'Berapa lama buka Konter B-Cell untuk service iPhone di Sangatta?',
+        answer:
+          'Konter B-Cell Sangatta buka setiap hari (Senin – Minggu & hari libur) pukul 08.00 – 22.00 WITA, sehingga memudahkan karyawan shift pagi maupun malam.',
+      },
+    ],
+    relatedLinks: [
+      { page: 'ganti-lcd', label: 'Ganti LCD HP Sangatta', desc: 'Detail layanan ganti layar OEM & Original semua merek.' },
+      { page: 'restorasi-hp', label: 'Restorasi Housing & Backdoor', desc: 'Segarkan bodi & kaca belakang iPhone jadi seperti baru.' },
+      { page: 'pricing', label: 'Cek Estimasi Biaya', desc: 'Konsultasikan langsung seri iPhone Anda ke teknisi via WA.' },
+    ],
+  },
+
+  'ganti-lcd': {
+    id: 'ganti-lcd',
+    badge: 'JASA GANTI LCD HP SANGATTA',
+    h1: 'Ganti LCD HP Sangatta Bisa Ditunggu — Rapi & Bergaransi',
+    subtitle:
+      'Layar HP pecah, bergaris hijau/putih, tompel tinta hitam, blank gelap, atau ghost touch? Konter B-Cell Sangatta melayani ganti LCD OEM & Original untuk iPhone, Samsung, Xiaomi, Oppo, Vivo, Realme, dan Infinix dengan pemasangan presisi anti-renggang.',
+    waText:
+      'Halo Teknisi B-Cell Sangatta, saya mau tanya stok & estimasi biaya ganti LCD HP saya. Merk & tipe HP:',
+    heroImage: '/images/repair/lcd-before.jpg',
+    heroImageAlt: 'Ganti LCD HP Sangatta layar pecah dan garis OLED di Konter B-Cell',
+    supportedLabel: 'MEREK SMARTPHONE YANG TERSEDIA',
+    supportedModels: [
+      'Apple iPhone (X s/d 16 Series)',
+      'Samsung Galaxy A, M, S & Note Series',
+      'Xiaomi / Redmi / POCO Series',
+      'Oppo A, Reno & Find Series',
+      'Vivo Y, V & iQOO Series',
+      'Realme, Infinix & Tecno Series',
+    ],
+    issuesHeading: 'Masalah Layar & Touchscreen yang Kami Atasi',
+    issues: [
+      {
+        title: 'Kaca Layar Retak Parah / Pecah Seribu',
+        detail:
+          'Pembersihan total serpihan kaca pada frame bezel sebelum pemasangan panel baru agar layar terpasang rata, kuat, dan tidak mudah retak kembali.',
+        duration: 'Bisa Ditunggu',
+      },
+      {
+        title: 'Layar Bergaris Hijau / Putih / Pink (OLED Line)',
+        detail:
+          'Solusi tuntas untuk garis vertikal pada panel AMOLED/OLED Samsung & iPhone dengan panel pengganti berkualitas warna jernih & respons sentuhan presisi.',
+        duration: 'Bisa Ditunggu',
+      },
+      {
+        title: 'Touchscreen Macet / Loncat Sendiri (Ghost Touch)',
+        detail:
+          'Mengatasi layar yang mengetik sendiri atau sebagian area tidak bisa disentuh agar HP kembali nyaman dipakai kerja, chat, maupun gaming.',
+        duration: 'Bisa Ditunggu',
+      },
+      {
+        title: 'Layar Blank Hitam Tapi HP Masih Bergetar / Berdering',
+        detail:
+          'Pengecekan gratis Rp 0 untuk memastikan apakah kendala hanya pada panel LCD/fleksibel longgar atau jalur lampu backlight di mesin.',
+        duration: 'Cek Gratis · Bisa Ditunggu',
+      },
+    ],
+    highlights: [
+      {
+        title: 'Pilihan Panel OEM & Original',
+        desc: 'Tersedia opsi suku cadang OEM presisi maupun Original sesuai kebutuhan dan anggaran Anda, diuji dulu sebelum dilem permanen.',
+      },
+      {
+        title: 'Lem Seal Rapi Anti-Renggang',
+        desc: 'Frame dibersihkan dari sisa lem lama dan dipasang lem sealant baru standar pabrik agar cahaya tidak bocor di pinggir layar.',
+      },
+      {
+        title: 'Garansi Toko Resmi s/d 30 Hari',
+        desc: 'Setiap penggantian LCD dilengkapi nota garansi fisik & digital di Konter B-Cell Jl. Margo Santoso 2 RT.41, Sangatta.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Berapa lama proses ganti LCD HP di Konter B-Cell Sangatta?',
+        answer:
+          'Jika stok LCD untuk tipe HP Anda ready di konter, pengerjaan umumnya bisa ditunggu langsung di tempat (±30–60 menit termasuk pembersihan frame, uji fungsi sentuhan, dan pengeringan lem rapi).',
+      },
+      {
+        question: 'Apakah data di HP akan hilang saat ganti LCD?',
+        answer:
+          'Tidak. Penggantian layar LCD tidak menyentuh memori penyimpanan sehingga foto, chat WhatsApp, kontak, dan aplikasi mobile banking Anda 100% tetap aman.',
+      },
+      {
+        question: 'Bagaimana kalau stok LCD tipe HP saya sedang kosong?',
+        answer:
+          'Silakan chat WhatsApp 0822-5911-6538 dulu sebelum datang untuk cek ketersediaan stok hari ini. Jika tipe tertentu sedang kosong, kami bisa bantu pesankan cepat agar Anda tidak bolak-balik.',
+      },
+    ],
+    relatedLinks: [
+      { page: 'service-iphone', label: 'Service iPhone Sangatta', desc: 'Layanan spesialis layar OLED & hardware iPhone.' },
+      { page: 'service-android', label: 'Service HP Android Sangatta', desc: 'Perbaikan Samsung, Xiaomi, Oppo, Vivo, Infinix & Realme.' },
+      { page: 'pricing', label: 'Konsultasi Estimasi Biaya', desc: 'Cek ketersediaan stok LCD & estimasi harga via WA.' },
+    ],
+  },
+
+  'restorasi-hp': {
+    id: 'restorasi-hp',
+    badge: 'RESTORASI FULL HOUSING SANGATTA',
+    h1: 'Restorasi HP Sangatta: Ganti Frame, Bezel & Backdoor Seperti Baru',
+    subtitle:
+      'Mesin HP lama masih lancar tapi bodi penyok, bezel lecet parah, tombol keras, atau backdoor kaca pecah? Segarkan tampilannya di Konter B-Cell Sangatta dengan penggantian full housing presisi — mesin, IMEI & data asli 100% tetap utuh.',
+    waText:
+      'Halo Teknisi B-Cell Sangatta, saya tertarik layanan Restorasi Full Housing (ganti frame & backdoor). Tipe HP & warna yang diinginkan:',
+    heroImage: '/images/diagnostics/diag-camera.jpg',
+    heroImageAlt: 'Restorasi full housing frame dan backdoor HP di Konter B-Cell Sangatta',
+    supportedLabel: 'CAKUPAN RESTORASI FISIK',
+    supportedModels: [
+      'Ganti Backdoor Kaca / Tutup Belakang',
+      'Ganti Frame Tengah / Tulang Bezel Bengkok',
+      'Ganti Kaca Lensa Kamera Belakang',
+      'Ganti Tombol Power & Volume',
+      'Restorasi Full Housing iPhone & Android',
+      'Opsi Sekalian Ganti Baterai Baru',
+    ],
+    issuesHeading: 'Kapan HP Anda Cocok untuk Layanan Restorasi?',
+    issues: [
+      {
+        title: 'Frame / Tulang HP Bengkok atau Penyok Akibat Jatuh',
+        detail:
+          'Frame bengkok membuat LCD baru rawan pecah lagi dan terasa renggang. Penggantian tulang tengah membuat bodi kembali lurus, kokoh, dan presisi.',
+        duration: '1 - 3 Jam (Ready / PO)',
+      },
+      {
+        title: 'Backdoor Kaca Belakang Pecah & Tajam',
+        detail:
+          'Kaca belakang retak bisa melukai tangan dan memudahkan debu/air masuk ke mesin. Kami ganti dengan backdoor presisi rapi & lem rapat.',
+        duration: '1 - 2 Jam (Ready / PO)',
+      },
+      {
+        title: 'Bezel Korosi, Cat Mengelupas & Ingin Tampil Segar',
+        detail:
+          'Pemindahan seluruh komponen internal (motherboard, kamera, speaker, baterai, antena) secara teliti ke housing baru agar HP lama kembali enak dipandang.',
+        duration: '1 - 3 Jam (Ready / PO)',
+      },
+      {
+        title: 'Paket Restorasi Bodi + Baterai Baru',
+        detail:
+          'Sekali bongkar bisa sekaligus ganti baterai health 100% dan pembersihan debu internal speaker/kamera sehingga HP terasa segar luar-dalam.',
+        duration: '1 - 3 Jam (Ready / PO)',
+      },
+    ],
+    highlights: [
+      {
+        title: 'Mesin, IMEI & Data 100% Asli',
+        desc: 'Bukan unit rekondisi — seluruh mesin dan data asli Anda dipindahkan utuh ke housing baru dengan alat kalibrasi antistatis.',
+      },
+      {
+        title: 'Stok Populer Ready & Bisa PO Warna',
+        desc: 'Untuk tipe populer bisa langsung dikerjakan; untuk warna atau seri khusus dapat dipesan (PO) terlebih dahulu agar hasil pas sesuai selera.',
+      },
+      {
+        title: 'Quality Control Menyeluruh',
+        desc: 'Setelah perakitan ulang, semua fungsi (sinyal, WiFi, kamera, pengisian daya, tombol, speaker) diuji normal sebelum diserahkan.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Berapa lama pengerjaan restorasi full housing di B-Cell Sangatta?',
+        answer:
+          'Jika housing/backdoor sudah ready di konter, pengerjaan memakan waktu sekitar 1–3 jam karena teknisi memindahkan seluruh komponen internal dengan presisi. Jika warna atau tipe tertentu belum ready, bisa sistem pesan (PO) terlebih dahulu.',
+      },
+      {
+        question: 'Apakah ganti full housing memengaruhi sinyal, kamera, atau data di HP?',
+        answer:
+          'Tidak. Selama komponen mesin dan fleksibel asli dalam kondisi normal, semuanya dipindahkan dengan hati-hati tanpa menghapus data, lalu dilakukan uji sinyal, WiFi, kamera, dan sensor setelah selesai.',
+      },
+      {
+        question: 'HP merek apa saja yang bisa direstorasi housing-nya?',
+        answer:
+          'Kami melayani restorasi iPhone dan berbagai seri Android populer (Samsung, Xiaomi/Redmi/POCO, Oppo, Vivo, Realme, Infinix). Kirim foto unit dan tipe HP Anda via WA 0822-5911-6538 untuk cek ketersediaan housing.',
+      },
+    ],
+    relatedLinks: [
+      { page: 'service-iphone', label: 'Service iPhone Sangatta', desc: 'Ganti backdoor kaca, LCD & baterai iPhone.' },
+      { page: 'ganti-lcd', label: 'Ganti LCD HP Sangatta', desc: 'Sekalian ganti layar pecah agar tampilan mulus total.' },
+      { page: 'pricing', label: 'Konsultasi Estimasi Biaya', desc: 'Kirim foto unit Anda via WA untuk cek stok housing & harga.' },
+    ],
+  },
+
+  'service-android': {
+    id: 'service-android',
+    badge: 'SPESIALIS SERVICE HP ANDROID SANGATTA',
+    h1: 'Service HP Android Sangatta: Samsung, Xiaomi, Oppo, Vivo & Infinix',
+    subtitle:
+      'Layanan perbaikan lengkap untuk semua merek smartphone Android di Jl. Margo Santoso 2 RT.41, Sangatta. Atasi layar pecah, baterai kembung, HP tidak bisa dicas, bootloop mentok logo, lupa pola, hingga mati total dengan cek awal gratis Rp 0.',
+    waText:
+      'Halo Teknisi B-Cell Sangatta, saya mau konsultasi service HP Android saya. Merk, tipe & keluhannya:',
+    heroImage: '/images/diagnostics/diag-matot.jpg',
+    heroImageAlt: 'Service HP Android Sangatta perbaikan mesin motherboard dan komponen di B-Cell',
+    supportedLabel: 'MEREK ANDROID YANG DITANGANI',
+    supportedModels: [
+      'Samsung Galaxy (A / M / S / Tab Series)',
+      'Xiaomi / Redmi / POCO Series',
+      'Oppo (A Series / Reno / Find)',
+      'Vivo (Y / V / T / iQOO Series)',
+      'Realme & Narzo Series',
+      'Infinix, Tecno & Itel Series',
+    ],
+    issuesHeading: 'Kendala HP Android yang Paling Sering Kami Selesaikan',
+    issues: [
+      {
+        title: 'HP Tidak Bisa Dicas / Port Type-C Longgar',
+        detail:
+          'Solusi kabel charger harus digoyang baru mengisi, fast charging tidak aktif, atau muncul peringatan kelembapan. Pembersihan debu lubang cas gratis jika hanya tersumbat.',
+        duration: 'Bisa Ditunggu',
+      },
+      {
+        title: 'Ganti LCD AMOLED/IPS & Baterai Kembung',
+        detail:
+          'Penggantian layar pecah/bergaris dan baterai drop/kembung untuk Samsung, Xiaomi, Oppo, Vivo, Realme, dan Infinix dengan garansi toko hingga 30 hari.',
+        duration: 'Bisa Ditunggu',
+      },
+      {
+        title: 'HP Android Mati Total / Short IC Power & Cas',
+        detail:
+          'Analisa arus ampere dengan power supply secara transparan (cek awal gratis Rp 0) dan perbaikan micro-soldering IC Power, IC Cas, maupun CPU reballing.',
+        duration: '1 - 3 Jam / Sesuai Kondisi',
+      },
+      {
+        title: 'Bootloop Mentok Logo, Lemot & Lupa Pola/FRP',
+        detail:
+          'Install ulang firmware resmi pabrik, atasi gagal update sistem, dan buka sandi/kunci layar (wajib disertai bukti kepemilikan unit pribadi).',
+        duration: 'Bisa Ditunggu',
+      },
+      {
+        title: 'HP Android Kemasukan Air / Kehujanan',
+        detail:
+          'Dekontaminasi cairan & pembersihan korosi PCB. Kasus ringan bisa ditunggu; jika cairan sudah masuk ke area mesin/motherboard membutuhkan waktu lebih lama.',
+        duration: 'Ringan: Ditunggu · Mesin: Lebih Lama',
+      },
+      {
+        title: 'Kamera Buram, Speaker Kresek & Mic Mati',
+        detail:
+          'Penggantian modul kamera, kaca lensa belakang pecah, speaker suara pecah, atau mic telepon/WhatsApp tidak terdengar lawan bicara.',
+        duration: 'Bisa Ditunggu',
+      },
+    ],
+    highlights: [
+      {
+        title: 'Buka Setiap Hari 08.00 – 22.00 WITA',
+        desc: 'Tetap melayani di hari Minggu & malam hari untuk memudahkan pekerja shift dan warga Sangatta Utara hingga Selatan.',
+      },
+      {
+        title: 'Diagnosa Jujur di Hadapan Anda',
+        desc: 'Jika kerusakan hanya fleksibel longgar atau konektor kotor, teknisi langsung sampaikan jujur tanpa mengada-ada kerusakan.',
+      },
+      {
+        title: 'Cek Kerusakan Awal Rp 0 (Gratis)',
+        desc: 'Biaya selalu disepakati di awal sebelum eksekusi. Tidak jadi servis pun HP dirakit kembali tanpa dipungut biaya.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Apakah B-Cell Sangatta melayani service Samsung, Xiaomi, Oppo, Vivo, dan Infinix?',
+        answer:
+          'Ya, kami menangani hampir seluruh merek smartphone Android populer mulai dari Samsung Galaxy, Xiaomi/Redmi/POCO, Oppo, Vivo/iQOO, Realme, hingga Infinix dan Tecno.',
+      },
+      {
+        question: 'HP Android saya tiba-tiba mati total, berapa biaya pengecekannya?',
+        answer:
+          'Pengecekan awal dan pengukuran arus di Konter B-Cell Sangatta 100% GRATIS (Rp 0). Teknisi akan menjelaskan titik kerusakan dan estimasi biaya terlebih dahulu sebelum Anda memutuskan lanjut atau tidak.',
+      },
+      {
+        question: 'Apakah bisa antar-jemput service HP Android area Sangatta?',
+        answer:
+          'Bisa! Kami melayani antar-jemput untuk area Sangatta Utara, Sangatta Selatan, Teluk Lingga, Swarga Bara, dan Singa Gembara, serta menerima kiriman travel dari Bengalon dan Rantau Pulung.',
+      },
+    ],
+    relatedLinks: [
+      { page: 'ganti-lcd', label: 'Ganti LCD HP Sangatta', desc: 'Layanan khusus layar pecah, garis & touchscreen error.' },
+      { page: 'restorasi-hp', label: 'Restorasi Full Housing', desc: 'Ganti frame bengkok & backdoor pecah jadi seperti baru.' },
+      { page: 'guide', label: 'Panduan Darurat HP Rusak', desc: 'Langkah pertolongan pertama saat HP masuk air atau mati.' },
+    ],
+  },
+};

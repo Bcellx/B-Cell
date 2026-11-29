@@ -88,22 +88,70 @@ export const ServicesBento: React.FC<ServicesBentoProps> = ({ onNavigate }) => {
                 <Shield className="w-3.5 h-3.5" />
                 {svc.warrantyText}
               </span>
-              <a
-                href={`${ROUTE_SEO.pricing.path}#booking`}
-                onClick={(e) => {
-                  if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
-                  if (onNavigate) {
-                    e.preventDefault();
-                    onNavigate('pricing', '#booking');
-                  }
-                }}
-                className="text-emerald-400 hover:text-emerald-300 font-semibold inline-flex items-center gap-1 transition"
-              >
-                <span>Konsultasi Biaya</span>
-                <ArrowRight className="w-3.5 h-3.5" />
-              </a>
+              {(() => {
+                const detailRoute: PageRoute | null =
+                  svc.id === 'lcd-replacement'
+                    ? 'ganti-lcd'
+                    : svc.id === 'full-housing-restoration'
+                    ? 'restorasi-hp'
+                    : svc.id === 'ic-motherboard-repair'
+                    ? 'service-android'
+                    : null;
+                const targetPage: PageRoute = detailRoute || 'pricing';
+                const targetAnchor = detailRoute ? undefined : svc.id === 'buy-broken-phone' ? '#beli-hp-rusak' : '#booking';
+                const href = targetAnchor
+                  ? `${ROUTE_SEO[targetPage].path}${targetAnchor}`
+                  : ROUTE_SEO[targetPage].path;
+                return (
+                  <a
+                    href={href}
+                    onClick={(e) => {
+                      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+                      if (onNavigate) {
+                        e.preventDefault();
+                        onNavigate(targetPage, targetAnchor);
+                      }
+                    }}
+                    className="text-emerald-400 hover:text-emerald-300 font-semibold inline-flex items-center gap-1 transition"
+                  >
+                    <span>{detailRoute ? 'Detail Layanan' : 'Konsultasi Biaya'}</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </a>
+                );
+              })()}
             </div>
           </div>
+        ))}
+      </div>
+
+      {/* Quick Links to Specialist Service & Brand Pages (Crawlable Internal Links) */}
+      <div className="mt-10 pt-8 border-t border-zinc-900 flex flex-wrap items-center justify-center gap-2.5 text-xs">
+        <span className="text-zinc-500 font-mono text-[11px] uppercase tracking-wider mr-1">
+          Halaman Spesialis:
+        </span>
+        {(
+          [
+            { page: 'service-iphone', label: 'Service iPhone Sangatta' },
+            { page: 'ganti-lcd', label: 'Ganti LCD HP Sangatta' },
+            { page: 'restorasi-hp', label: 'Restorasi Frame & Backdoor' },
+            { page: 'service-android', label: 'Service Samsung, Xiaomi, Oppo & Vivo' },
+          ] as { page: PageRoute; label: string }[]
+        ).map((link) => (
+          <a
+            key={link.page}
+            href={ROUTE_SEO[link.page].path}
+            onClick={(e) => {
+              if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+              if (onNavigate) {
+                e.preventDefault();
+                onNavigate(link.page);
+              }
+            }}
+            className="px-3.5 py-1.5 rounded-full bg-zinc-950 hover:bg-zinc-900 border border-zinc-800 hover:border-blue-500/40 text-zinc-300 hover:text-blue-400 transition inline-flex items-center gap-1.5"
+          >
+            <span>{link.label}</span>
+            <ArrowRight className="w-3 h-3" />
+          </a>
         ))}
       </div>
     </section>

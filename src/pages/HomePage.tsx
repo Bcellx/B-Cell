@@ -7,10 +7,11 @@ import { StoreLocation } from '../components/StoreLocation';
 import { CustomerReviews } from '../components/CustomerReviews';
 import { FaqSection } from '../components/FaqSection';
 import { STORE_CONFIG } from '../data/storeConfig';
+import { PageRoute } from '../data/seoRoutes';
 import { ArrowRight, Banknote, MessageSquare, PhoneCall } from 'lucide-react';
 
 interface HomePageProps {
-  onNavigate: (page: 'home' | 'pricing' | 'tracking' | 'guide' | 'location', anchor?: string) => void;
+  onNavigate: (page: PageRoute, anchor?: string) => void;
 }
 
 export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {

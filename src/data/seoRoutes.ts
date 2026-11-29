@@ -1,4 +1,13 @@
-export type PageRoute = 'home' | 'pricing' | 'tracking' | 'guide' | 'location';
+export type PageRoute =
+  | 'home'
+  | 'pricing'
+  | 'tracking'
+  | 'guide'
+  | 'location'
+  | 'service-iphone'
+  | 'ganti-lcd'
+  | 'restorasi-hp'
+  | 'service-android';
 
 export interface RouteSeoMeta {
   id: PageRoute;
@@ -51,6 +60,38 @@ export const ROUTE_SEO: Record<PageRoute, RouteSeoMeta> = {
       'Alamat resmi Konter B-Cell Sangatta di Jl. Margo Santoso 2 RT.41, Kutai Timur. Buka setiap hari 08.00–22.00 WITA. Cek kerusakan awal Rp 0 (Gratis)!',
     canonical: `${SITE_URL}/lokasi`,
   },
+  'service-iphone': {
+    id: 'service-iphone',
+    path: '/service-iphone-sangatta',
+    title: 'Service iPhone Sangatta Express & Bergaransi — Konter B-Cell',
+    description:
+      'Spesialis service iPhone Sangatta: ganti LCD OLED garis hijau/putih, baterai health 100%, backdoor kaca, kamera & IC mesin. Cek gratis di Jl. Margo Santoso 2!',
+    canonical: `${SITE_URL}/service-iphone-sangatta`,
+  },
+  'ganti-lcd': {
+    id: 'ganti-lcd',
+    path: '/ganti-lcd-sangatta',
+    title: 'Ganti LCD HP Sangatta Bisa Ditunggu & Bergaransi — Konter B-Cell',
+    description:
+      'Jasa ganti LCD & touchscreen HP Sangatta untuk iPhone, Samsung, Xiaomi, Oppo, Vivo & Infinix. Atasi layar pecah, garis OLED & ghost touch. Cek awal Rp 0!',
+    canonical: `${SITE_URL}/ganti-lcd-sangatta`,
+  },
+  'restorasi-hp': {
+    id: 'restorasi-hp',
+    path: '/restorasi-hp-sangatta',
+    title: 'Restorasi HP Sangatta: Ganti Full Housing, Frame & Backdoor — B-Cell',
+    description:
+      'Layanan restorasi full housing, ganti frame tengah, bezel & backdoor HP di Sangatta agar unit lama tampil seperti baru. Mesin & data asli 100% tetap utuh!',
+    canonical: `${SITE_URL}/restorasi-hp-sangatta`,
+  },
+  'service-android': {
+    id: 'service-android',
+    path: '/service-hp-android-sangatta',
+    title: 'Service HP Android Sangatta: Samsung, Xiaomi, Oppo, Vivo — B-Cell',
+    description:
+      'Pusat service HP Android Sangatta (Samsung, Xiaomi/Redmi/POCO, Oppo, Vivo, Realme, Infinix): ganti LCD, baterai, port cas, mati total & bootloop. Cek gratis!',
+    canonical: `${SITE_URL}/service-hp-android-sangatta`,
+  },
 };
 
 export const getPageFromLocation = (pathname: string, hash: string): PageRoute => {
@@ -59,6 +100,10 @@ export const getPageFromLocation = (pathname: string, hash: string): PageRoute =
   if (cleanPath === '/lacak-nota' || cleanPath === '/tracking') return 'tracking';
   if (cleanPath === '/panduan' || cleanPath === '/darurat' || cleanPath === '/garansi') return 'guide';
   if (cleanPath === '/lokasi' || cleanPath === '/location') return 'location';
+  if (cleanPath === '/service-iphone-sangatta' || cleanPath === '/service-iphone') return 'service-iphone';
+  if (cleanPath === '/ganti-lcd-sangatta' || cleanPath === '/ganti-lcd') return 'ganti-lcd';
+  if (cleanPath === '/restorasi-hp-sangatta' || cleanPath === '/restorasi-hp') return 'restorasi-hp';
+  if (cleanPath === '/service-hp-android-sangatta' || cleanPath === '/service-android') return 'service-android';
 
   // Backwards compatibility for legacy hash URLs (#/harga, #/lacak-nota, dll)
   const cleanHash = hash.toLowerCase();

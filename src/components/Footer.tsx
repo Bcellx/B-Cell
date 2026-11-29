@@ -167,6 +167,22 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           </div>
         </div>
 
+        {/* Specialist Service SEO Links */}
+        <div className="border-t border-zinc-900 pt-8 flex flex-wrap items-center justify-between gap-4 text-[11px] text-zinc-400">
+          <span className="font-mono uppercase tracking-wider text-zinc-500">
+            Layanan Spesialis Sangatta:
+          </span>
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <a href={ROUTE_SEO['service-iphone'].path} onClick={(e) => handleNav(e, 'service-iphone')} className="hover:text-blue-400 transition">Service iPhone Sangatta</a>
+            <span className="text-zinc-700">·</span>
+            <a href={ROUTE_SEO['ganti-lcd'].path} onClick={(e) => handleNav(e, 'ganti-lcd')} className="hover:text-blue-400 transition">Ganti LCD HP Sangatta</a>
+            <span className="text-zinc-700">·</span>
+            <a href={ROUTE_SEO['restorasi-hp'].path} onClick={(e) => handleNav(e, 'restorasi-hp')} className="hover:text-blue-400 transition">Restorasi Full Housing &amp; Backdoor</a>
+            <span className="text-zinc-700">·</span>
+            <a href={ROUTE_SEO['service-android'].path} onClick={(e) => handleNav(e, 'service-android')} className="hover:text-blue-400 transition">Service HP Android Sangatta</a>
+          </div>
+        </div>
+
         {/* Bottom Bar */}
         <div className="border-t border-zinc-900 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-zinc-500">
           <div>
