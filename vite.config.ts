@@ -177,6 +177,34 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
       },
     ],
   },
+  {
+    slug: 'sparepart-hp-sangatta',
+    title: 'Sparepart & Parts Service HP Sangatta — Konter B-Cell',
+    description:
+      'Jual sparepart & parts service HP Sangatta (eceran & teknisi): LCD, baterai, port cas, fleksibel & backdoor. Ambil di konter atau order di Shopee boroallocell.',
+    canonical: 'https://servicehpsangatta.com/sparepart-hp-sangatta',
+    heading: 'Sparepart & Parts Service HP Sangatta — Konter B-Cell',
+    summary:
+      'Penjualan sparepart & parts service HP lengkap di Jl. Margo Santoso 2 RT.41, Sangatta: LCD OEM/Original, baterai, konektor cas, fleksibel on/off, backdoor, frame, kamera, dan speaker. Melayani eceran, teknisi, sekalian pasang di konter, serta order online melalui Shopee boroallocell.',
+    breadcrumbName: 'Sparepart',
+    faqs: [
+      {
+        question: 'Apakah di Konter B-Cell Sangatta bisa beli sparepart / parts HP saja tanpa pasang?',
+        answer:
+          'Ya, bisa! Kami melayani penjualan sparepart/parts service HP (LCD, baterai, konektor cas, fleksibel, backdoor, frame, kamera, speaker, hingga IC) untuk eceran pengguna umum maupun rekan teknisi konter—bisa beli part saja atau sekalian dipasang rapi di konter.',
+      },
+      {
+        question: 'Bagaimana cara order sparepart jika saya di luar Sangatta atau ingin kirim online?',
+        answer:
+          'Untuk pengiriman ke luar Sangatta (Bengalon, Rantau Pulung, Muara Wahau, seluruh Kutai Timur, maupun luar kota), Anda dapat order langsung melalui toko Shopee resmi kami di shopee.co.id/boroallocell atau konfirmasi stok terlebih dahulu via WhatsApp 0822-5911-6538.',
+      },
+      {
+        question: 'Apakah tersedia garansi untuk pembelian sparepart HP di B-Cell Sangatta?',
+        answer:
+          'Ketentuan garansi dijelaskan transparan di awal: pembelian part saja berlaku garansi tes fisik/fungsi sebelum dilem dengan kondisi segel dan plastik pelindung masih utuh, sedangkan jika sekalian pasang di konter dilindungi garansi toko resmi hingga 30 hari.',
+      },
+    ],
+  },
 ];
 
 const escapeHtml = (value: string) =>

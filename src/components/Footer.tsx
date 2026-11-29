@@ -1,6 +1,6 @@
 import React from 'react';
 import { BCellLogo } from './BCellLogo';
-import { Facebook, MapPin, Clock, ShieldCheck, Navigation } from 'lucide-react';
+import { Facebook, MapPin, Clock, ShieldCheck, Navigation, ShoppingBag } from 'lucide-react';
 import { PageRoute, ROUTE_SEO } from '../data/seoRoutes';
 import { STORE_CONFIG } from '../data/storeConfig';
 
@@ -38,7 +38,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <span>Konter B-Cell Sangatta</span>
             </div>
             <p className="text-zinc-400 leading-relaxed text-xs">
-              Pusat servis HP express terpercaya, suku cadang OEM &amp; Original, penanganan mesin mati total, dan terima HP rusak/minus di Sangatta, Kutai Timur.
+              Pusat servis HP express terpercaya, penjualan sparepart &amp; parts service HP OEM/Original (konter &amp; Shopee), penanganan mesin mati total, dan terima HP rusak/minus di Sangatta, Kutai Timur.
             </p>
             <div className="pt-1 flex items-start gap-2 text-zinc-300">
               <MapPin className="w-4 h-4 text-blue-400 shrink-0 mt-0.5" />
@@ -72,6 +72,15 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   className="hover:text-white transition cursor-pointer inline-block"
                 >
                   Layanan &amp; Estimasi Biaya
+                </a>
+              </li>
+              <li>
+                <a
+                  href={ROUTE_SEO['sparepart-hp'].path}
+                  onClick={(e) => handleNav(e, 'sparepart-hp')}
+                  className="text-blue-400 hover:text-blue-300 transition cursor-pointer inline-block font-semibold"
+                >
+                  Sparepart &amp; Parts Service HP
                 </a>
               </li>
               <li>
@@ -141,9 +150,19 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <span>Media Sosial &amp; Rute</span>
             </h2>
             <p className="text-zinc-400 leading-relaxed mb-3">
-              Kunjungi akun Facebook resmi B-Cell untuk update hasil pengerjaan dan testimoni pelanggan:
+              Order sparepart online lewat Shopee resmi atau kunjungi Facebook &amp; Maps konter B-Cell:
             </p>
             <div className="space-y-2.5">
+              <a
+                href={STORE_CONFIG.shopeeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full inline-flex items-center justify-center gap-2 px-3.5 py-2 bg-orange-600/15 hover:bg-orange-600 text-orange-400 hover:text-white border border-orange-500/35 rounded-xl transition text-xs font-semibold"
+              >
+                <ShoppingBag className="w-4 h-4" />
+                <span>Shopee Resmi ({STORE_CONFIG.shopeeHandle})</span>
+              </a>
+
               <a
                 href={STORE_CONFIG.facebookUrl}
                 target="_blank"
@@ -180,6 +199,8 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             <a href={ROUTE_SEO['restorasi-hp'].path} onClick={(e) => handleNav(e, 'restorasi-hp')} className="hover:text-blue-400 transition">Restorasi Full Housing &amp; Backdoor</a>
             <span className="text-zinc-700">·</span>
             <a href={ROUTE_SEO['service-android'].path} onClick={(e) => handleNav(e, 'service-android')} className="hover:text-blue-400 transition">Service HP Android Sangatta</a>
+            <span className="text-zinc-700">·</span>
+            <a href={ROUTE_SEO['sparepart-hp'].path} onClick={(e) => handleNav(e, 'sparepart-hp')} className="hover:text-blue-400 transition">Jual Sparepart &amp; Parts HP Sangatta</a>
           </div>
         </div>
 

@@ -6,7 +6,7 @@
 export const STORE_CONFIG = {
   name: 'Konter B-Cell Sangatta',
   shortName: 'B-Cell',
-  tagline: 'Service HP Express, Suku Cadang OEM & Original, Konter Terpercaya Sangatta',
+  tagline: 'Service HP Express & Penjualan Sparepart HP OEM/Original Terpercaya Sangatta',
   address: 'Jl. Margo Santoso 2 RT.41, Sangatta, Kab. Kutai Timur, Kalimantan Timur',
   streetAddress: 'Jl. Margo Santoso 2 RT.41',
   locality: 'Sangatta',
@@ -16,6 +16,8 @@ export const STORE_CONFIG = {
   phoneFormatted: '0822-5911-6538',
   whatsappNumber: '6282259116538',
   facebookUrl: 'https://web.facebook.com/profile.php?id=61576051101379&locale=id_ID',
+  shopeeUrl: 'https://shopee.co.id/boroallocell',
+  shopeeHandle: 'boroallocell',
   googleMapsUrl: 'https://share.google/jbobJleO475vg9wHw',
   latitude: 0.509548,
   longitude: 117.5436914,

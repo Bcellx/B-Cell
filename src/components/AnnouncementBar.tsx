@@ -1,5 +1,5 @@
 import React from 'react';
-import { Zap, ChevronRight, Facebook, MapPin } from 'lucide-react';
+import { Zap, ChevronRight, Facebook, MapPin, ShoppingBag } from 'lucide-react';
 import { PageRoute, ROUTE_SEO } from '../data/seoRoutes';
 import { STORE_CONFIG } from '../data/storeConfig';
 
@@ -29,7 +29,7 @@ export const AnnouncementBar: React.FC<AnnouncementBarProps> = ({ onNavigate }) 
         <span className="text-zinc-700 hidden sm:inline">·</span>
         <span className="flex items-center gap-1 text-zinc-300">
           <Zap className="w-3.5 h-3.5 text-amber-400 shrink-0" />
-          <span>Layanan Service Express Bisa Ditunggu &amp; Garansi s/d 30 Hari</span>
+          <span>Service Express Bisa Ditunggu · Jual Sparepart HP (Konter &amp; Shopee)</span>
         </span>
         <div className="flex items-center gap-3">
           <a
@@ -37,7 +37,17 @@ export const AnnouncementBar: React.FC<AnnouncementBarProps> = ({ onNavigate }) 
             onClick={handleLocationClick}
             className="text-blue-400 hover:text-blue-300 font-medium inline-flex items-center gap-0.5 underline-offset-4 hover:underline transition"
           >
-            Peta Lokasi Konter <ChevronRight className="w-3 h-3" />
+            Peta Lokasi <ChevronRight className="w-3 h-3" />
+          </a>
+          <span className="text-zinc-700 hidden sm:inline">|</span>
+          <a
+            href={STORE_CONFIG.shopeeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-orange-400 hover:text-orange-300 font-medium inline-flex items-center gap-1 transition"
+          >
+            <ShoppingBag className="w-3 h-3" />
+            <span>Shopee</span>
           </a>
           <span className="text-zinc-700 hidden sm:inline">|</span>
           <a
@@ -47,7 +57,7 @@ export const AnnouncementBar: React.FC<AnnouncementBarProps> = ({ onNavigate }) 
             className="text-zinc-400 hover:text-white inline-flex items-center gap-1 transition"
           >
             <Facebook className="w-3 h-3 text-blue-500" />
-            <span className="hidden sm:inline">Facebook Resmi</span>
+            <span className="hidden sm:inline">Facebook</span>
           </a>
         </div>
       </div>

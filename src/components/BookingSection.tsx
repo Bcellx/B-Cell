@@ -149,6 +149,7 @@ export const BookingSection: React.FC = () => {
                   <option value="Port Cas Longgar / Rusak">Port Cas / Mic / Speaker Kresek</option>
                   <option value="Kamera Blur / Getar / Lensa Rusak">Kamera Blur / Getar / Lensa Rusak</option>
                   <option value="Restorasi Full Housing / Ganti Frame & Backdoor">Restorasi Full Housing / Ganti Frame &amp; Backdoor</option>
+                  <option value="Beli Sparepart / Parts Service HP">Beli Sparepart / Parts Service HP (LCD, Baterai, Fleksibel, dll)</option>
                   <option value="Install Ulang / Bootloop / Lupa Sandi">Install Ulang / Bootloop / Lupa Sandi</option>
                   <option value="Jual HP Rusak / Minus">Jual HP Rusak / Minus (Kanibal Sparepart)</option>
                   <option value="Konsultasi Kerusakan Lainnya">Konsultasi Kerusakan Lainnya</option>

@@ -30,9 +30,10 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
   const navLinks: { id: PageRoute; label: string; badge?: string }[] = [
     { id: 'home', label: 'Beranda' },
     { id: 'pricing', label: 'Layanan & Biaya' },
+    { id: 'sparepart-hp', label: 'Sparepart' },
     { id: 'tracking', label: 'Lacak Nota', badge: 'SEGERA' },
     { id: 'guide', label: 'Panduan HP' },
-    { id: 'location', label: 'Lokasi Toko' },
+    { id: 'location', label: 'Lokasi' },
   ];
 
   return (
@@ -50,7 +51,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
           <div>
             <div className="tracking-tight font-bold text-sm text-white flex items-center gap-1.5">
               <span>B-Cell Sangatta</span>
-              <span className="text-[10px] text-blue-400 font-mono font-normal">SERVICE &amp; STORE</span>
+              <span className="text-[10px] text-blue-400 font-mono font-normal">SERVICE &amp; SPAREPART</span>
             </div>
             <div className="text-[10px] text-zinc-500 hidden sm:flex items-center gap-1">
               <MapPin className="w-2.5 h-2.5 text-zinc-400" />
@@ -69,7 +70,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
                 href={ROUTE_SEO[item.id].path}
                 aria-current={isActive ? 'page' : undefined}
                 onClick={(e) => handleLinkClick(e, item.id)}
-                className={`px-3.5 py-1.5 rounded-lg transition-all font-medium text-xs flex items-center gap-1.5 cursor-pointer ${
+                className={`px-3 py-1.5 rounded-lg transition-all font-medium text-xs flex items-center gap-1.5 cursor-pointer whitespace-nowrap ${
                   isActive
                     ? 'bg-blue-600/15 text-blue-400 border border-blue-500/30 font-semibold'
                     : 'text-zinc-400 hover:text-zinc-100 hover:bg-zinc-900/60'

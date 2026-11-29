@@ -7,7 +7,8 @@ export type PageRoute =
   | 'service-iphone'
   | 'ganti-lcd'
   | 'restorasi-hp'
-  | 'service-android';
+  | 'service-android'
+  | 'sparepart-hp';
 
 export interface RouteSeoMeta {
   id: PageRoute;
@@ -92,6 +93,14 @@ export const ROUTE_SEO: Record<PageRoute, RouteSeoMeta> = {
       'Pusat service HP Android Sangatta (Samsung, Xiaomi/Redmi/POCO, Oppo, Vivo, Realme, Infinix): ganti LCD, baterai, port cas, mati total & bootloop. Cek gratis!',
     canonical: `${SITE_URL}/service-hp-android-sangatta`,
   },
+  'sparepart-hp': {
+    id: 'sparepart-hp',
+    path: '/sparepart-hp-sangatta',
+    title: 'Sparepart & Parts Service HP Sangatta — Konter B-Cell',
+    description:
+      'Jual sparepart & parts service HP Sangatta (eceran & teknisi): LCD, baterai, port cas, fleksibel & backdoor. Ambil di konter atau order di Shopee boroallocell.',
+    canonical: `${SITE_URL}/sparepart-hp-sangatta`,
+  },
 };
 
 export const getPageFromLocation = (pathname: string, hash: string): PageRoute => {
@@ -104,6 +113,14 @@ export const getPageFromLocation = (pathname: string, hash: string): PageRoute =
   if (cleanPath === '/ganti-lcd-sangatta' || cleanPath === '/ganti-lcd') return 'ganti-lcd';
   if (cleanPath === '/restorasi-hp-sangatta' || cleanPath === '/restorasi-hp') return 'restorasi-hp';
   if (cleanPath === '/service-hp-android-sangatta' || cleanPath === '/service-android') return 'service-android';
+  if (
+    cleanPath === '/sparepart-hp-sangatta' ||
+    cleanPath === '/parts-hp-sangatta' ||
+    cleanPath === '/sparepart' ||
+    cleanPath === '/parts'
+  ) {
+    return 'sparepart-hp';
+  }
 
   // Backwards compatibility for legacy hash URLs (#/harga, #/lacak-nota, dll)
   const cleanHash = hash.toLowerCase();

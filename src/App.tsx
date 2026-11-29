@@ -27,6 +27,9 @@ const LocationPage = lazy(() =>
 const ServiceLandingPage = lazy(() =>
   import('./pages/ServiceLandingPage').then((m) => ({ default: m.ServiceLandingPage }))
 );
+const SparepartPage = lazy(() =>
+  import('./pages/SparepartPage').then((m) => ({ default: m.SparepartPage }))
+);
 
 export default function App() {
   const [currentPage, setCurrentPage] = useState<PageRoute>(() =>
@@ -107,10 +110,11 @@ export default function App() {
             </div>
           }
         >
-          {currentPage === 'pricing' && <PricingPage />}
+          {currentPage === 'pricing' && <PricingPage onNavigate={handleNavigate} />}
           {currentPage === 'tracking' && <TrackingPage />}
           {currentPage === 'guide' && <GuidePage onNavigate={handleNavigate} />}
           {currentPage === 'location' && <LocationPage />}
+          {currentPage === 'sparepart-hp' && <SparepartPage onNavigate={handleNavigate} />}
           {(currentPage === 'service-iphone' ||
             currentPage === 'ganti-lcd' ||
             currentPage === 'restorasi-hp' ||

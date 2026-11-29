@@ -35,9 +35,9 @@ export const Hero: React.FC<HeroProps> = () => {
           Service HP Sangatta Express. Dikerjakan di Depan Mata Anda.
         </h1>
 
-        {/* Hero Subtitle: Menghilangkan rasa takut konsumen (biaya & privasi) */}
+        {/* Hero Subtitle: Menghilangkan rasa takut konsumen (biaya & privasi) + mempertegas 2 pilar Service & Sparepart */}
         <p className="text-sm sm:text-base md:text-lg text-zinc-400 max-w-2xl mx-auto font-normal mb-8 leading-relaxed">
-          Spesialis ganti LCD, baterai, mati total, &amp; kena air untuk iPhone dan Android. <strong className="text-white">Pengecekan awal selalu GRATIS</strong>, estimasi biaya disepakati di awal tanpa biaya siluman.
+          Spesialis ganti LCD, baterai, mati total, kena air, serta <strong className="text-zinc-200">penjualan sparepart &amp; parts service HP</strong> untuk iPhone dan Android. <strong className="text-white">Pengecekan awal selalu GRATIS</strong>, estimasi biaya disepakati di awal tanpa biaya siluman.
         </p>
 
         {/* Action Buttons: HANYA 2 TOMBOL UTAMA (Chat WA & Rute Maps) */}

@@ -1,6 +1,10 @@
 import { PageRoute } from './seoRoutes';
 
-export type ServiceLandingKey = 'service-iphone' | 'ganti-lcd' | 'restorasi-hp' | 'service-android';
+export type ServiceLandingKey =
+  | 'service-iphone'
+  | 'ganti-lcd'
+  | 'restorasi-hp'
+  | 'service-android';
 
 export interface ServiceLandingIssue {
   title: string;
@@ -386,8 +390,8 @@ export const SERVICE_LANDINGS: Record<ServiceLandingKey, ServiceLandingContent> 
     ],
     relatedLinks: [
       { page: 'ganti-lcd', label: 'Ganti LCD HP Sangatta', desc: 'Layanan khusus layar pecah, garis & touchscreen error.' },
+      { page: 'sparepart-hp', label: 'Sparepart & Parts HP Sangatta', desc: 'Beli parts servis HP (LCD, baterai, fleksibel, konektor) eceran atau sekalian pasang.' },
       { page: 'restorasi-hp', label: 'Restorasi Full Housing', desc: 'Ganti frame bengkok & backdoor pecah jadi seperti baru.' },
-      { page: 'guide', label: 'Panduan Darurat HP Rusak', desc: 'Langkah pertolongan pertama saat HP masuk air atau mati.' },
     ],
   },
 };

@@ -6,9 +6,9 @@ import { QualityGuarantees } from '../components/QualityGuarantees';
 import { StoreLocation } from '../components/StoreLocation';
 import { CustomerReviews } from '../components/CustomerReviews';
 import { FaqSection } from '../components/FaqSection';
-import { STORE_CONFIG } from '../data/storeConfig';
-import { PageRoute } from '../data/seoRoutes';
-import { ArrowRight, Banknote, MessageSquare, PhoneCall } from 'lucide-react';
+import { STORE_CONFIG, getWhatsAppLink } from '../data/storeConfig';
+import { PageRoute, ROUTE_SEO } from '../data/seoRoutes';
+import { ArrowRight, Banknote, ExternalLink, MessageSquare, Package, PhoneCall, ShoppingBag } from 'lucide-react';
 
 interface HomePageProps {
   onNavigate: (page: PageRoute, anchor?: string) => void;
@@ -25,9 +25,86 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
       {/* 2. BUKTI KERJA VISUAL NYATA: Slider Interaktif Sebelum vs Sesudah (iPhone 13 Pro White Line) */}
       <RepairVisualizer onNavigate={onNavigate} />
 
-      {/* 3. MENU 6 KERUSAKAN HP PALING SERING: Konsumen langsung mengenali masalah HP-nya */}
+      {/* 3. MENU KERUSAKAN HP PALING SERING: Konsumen langsung mengenali masalah HP-nya */}
       <section className="relative">
         <ServicesBento onNavigate={onNavigate} />
+      </section>
+
+      {/* 3B. SHOWCASE PENJUALAN SPAREPART & PARTS SERVICE HP SANGATTA (OFFLINE KONTER + SHOPEE RESMI) */}
+      <section className="py-10 bg-zinc-950/90 border-t border-zinc-900">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6">
+          <div className="rounded-3xl border border-blue-500/30 bg-gradient-to-br from-blue-950/35 via-zinc-950 to-zinc-950 p-6 sm:p-8 shadow-xl shadow-blue-500/5">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
+              <div className="lg:col-span-7 space-y-3 text-center lg:text-left">
+                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/15 border border-blue-500/30 text-blue-300 text-xs font-mono font-semibold">
+                  <Package className="w-3.5 h-3.5" />
+                  <span>SPAREPART &amp; PARTS SERVICE HP SANGATTA</span>
+                </div>
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+                  Jual Sparepart &amp; Parts Service HP — Eceran, Teknisi &amp; Online Shopee
+                </h2>
+                <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+                  Tersedia suku cadang OEM &amp; Original untuk iPhone &amp; Android: <strong className="text-white">beli part saja</strong> (pengguna umum / rekan teknisi konter) atau <strong className="text-white">sekalian pasang bergaransi</strong> di konter Sangatta. Untuk pengiriman luar Sangatta &amp; Kutai Timur, order praktis via Shopee resmi <strong className="text-orange-400">shopee.co.id/{STORE_CONFIG.shopeeHandle}</strong>.
+                </p>
+
+                <div className="flex flex-wrap justify-center lg:justify-start gap-2 pt-1">
+                  {[
+                    'LCD & Touchscreen',
+                    'Baterai OEM / Ori',
+                    'Board & Port Cas',
+                    'Fleksibel On/Off',
+                    'Frame & Backdoor',
+                    'Kamera & Speaker',
+                    'IC & Bahan Servis',
+                  ].map((part) => (
+                    <span
+                      key={part}
+                      className="text-[11px] px-2.5 py-1 rounded-lg bg-black/70 border border-zinc-800 text-zinc-300 font-medium"
+                    >
+                      {part}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="lg:col-span-5 flex flex-col gap-3">
+                <a
+                  href={ROUTE_SEO['sparepart-hp'].path}
+                  onClick={(e) => {
+                    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+                    e.preventDefault();
+                    onNavigate('sparepart-hp');
+                  }}
+                  className="w-full px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-blue-600/20 cursor-pointer"
+                >
+                  <span>Lihat Katalog Sparepart &amp; Cek Stok</span>
+                  <ArrowRight className="w-4 h-4" />
+                </a>
+
+                <a
+                  href={STORE_CONFIG.shopeeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full px-6 py-3.5 rounded-xl bg-orange-600 hover:bg-orange-500 text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-orange-600/20"
+                >
+                  <ShoppingBag className="w-4 h-4" />
+                  <span>Order Online di Shopee ({STORE_CONFIG.shopeeHandle})</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+
+                <a
+                  href={getWhatsAppLink('Halo Konter B-Cell Sangatta, saya mau cek stok & harga sparepart HP. Tipe HP & part yang dicari:')}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full px-6 py-3 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700/80 text-zinc-200 font-semibold text-xs sm:text-sm transition flex items-center justify-center gap-2"
+                >
+                  <MessageSquare className="w-4 h-4 text-emerald-400" />
+                  <span>Tanya Stok Parts via WhatsApp</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* 4. PROGRAM TERIMA / BELI HP RUSAK SANGATTA: Relevan untuk warga yang punya HP bangkai di rumah */}
@@ -78,10 +155,10 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
       <section className="py-14 bg-gradient-to-b from-zinc-950 to-black border-t border-zinc-900 text-center">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <h2 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight mb-3">
-            Gadget Bermasalah? Konsultasikan Sekarang
+            Butuh Service HP Express atau Cari Sparepart di Sangatta?
           </h2>
           <p className="text-xs sm:text-sm text-zinc-400 mb-8 max-w-xl mx-auto leading-relaxed">
-            Pengecekan awal selalu gratis Rp 0. Teknisi B-Cell siap menjawab pertanyaan estimasi biaya dan stok suku cadang via WhatsApp.
+            Pengecekan awal servis selalu gratis Rp 0. Teknisi B-Cell siap membantu estimasi biaya perbaikan maupun cek stok parts HP (ambil di konter atau kirim via Shopee).
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
             <a

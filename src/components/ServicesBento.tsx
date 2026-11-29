@@ -135,6 +135,7 @@ export const ServicesBento: React.FC<ServicesBentoProps> = ({ onNavigate }) => {
             { page: 'ganti-lcd', label: 'Ganti LCD HP Sangatta' },
             { page: 'restorasi-hp', label: 'Restorasi Frame & Backdoor' },
             { page: 'service-android', label: 'Service Samsung, Xiaomi, Oppo & Vivo' },
+            { page: 'sparepart-hp', label: 'Jual Sparepart & Parts HP Sangatta' },
           ] as { page: PageRoute; label: string }[]
         ).map((link) => (
           <a
