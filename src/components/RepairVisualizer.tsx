@@ -95,15 +95,54 @@ interface RepairVisualizerProps {
 export const RepairVisualizer: React.FC<RepairVisualizerProps> = ({ onNavigate }) => {
   const [activeCaseId, setActiveCaseId] = useState<RepairCase['id']>('lcd-iphone');
   const [sliderPosition, setSliderPosition] = useState<number>(50);
-  const [isAutoComparing, setIsAutoComparing] = useState<boolean>(true);
+  const [isAutoComparing, setIsAutoComparing] = useState<boolean>(() =>
+    typeof window !== 'undefined'
+      ? !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      : true
+  );
+  const [isInView, setIsInView] = useState<boolean>(false);
   const [isDragging, setIsDragging] = useState<boolean>(false);
   const containerRef = useRef<HTMLDivElement>(null);
+  const beforeImgRef = useRef<HTMLImageElement>(null);
+  const dividerRef = useRef<HTMLDivElement>(null);
+  const sliderPosRef = useRef<number>(50);
 
   const activeCase = REPAIR_CASES.find((c) => c.id === activeCaseId) || REPAIR_CASES[0];
 
-  // Smooth 60fps sinusoidal comparison animation (stops automatically on user interaction)
+  const applySliderDom = (pos: number) => {
+    sliderPosRef.current = pos;
+    if (beforeImgRef.current) {
+      beforeImgRef.current.style.clipPath = `inset(0 ${100 - pos}% 0 0)`;
+    }
+    if (dividerRef.current) {
+      dividerRef.current.style.left = `${pos}%`;
+    }
+    if (containerRef.current) {
+      containerRef.current.setAttribute('aria-valuenow', String(Math.round(pos)));
+    }
+  };
+
+  // Pause auto-animation whenever slider is scrolled out of the viewport
   useEffect(() => {
-    if (!isAutoComparing) return;
+    const el = containerRef.current;
+    if (!el || typeof IntersectionObserver === 'undefined') {
+      setIsInView(true);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        setIsInView(Boolean(entries[0]?.isIntersecting));
+      },
+      { threshold: 0.1 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
+  // Zero-re-render 60fps sinusoidal comparison animation (direct DOM refs + only when in view)
+  useEffect(() => {
+    if (!isAutoComparing || !isInView) return;
 
     let rafId = 0;
     let startTime: number | null = null;
@@ -113,21 +152,25 @@ export const RepairVisualizer: React.FC<RepairVisualizerProps> = ({ onNavigate }
       if (startTime === null) startTime = timestamp;
       const elapsed = timestamp - startTime;
       const progress = (elapsed % cycleDurationMs) / cycleDurationMs;
-      // Smooth sine wave between 14% and 86%
       const nextPos = 50 + Math.sin(progress * Math.PI * 2) * 36;
-      setSliderPosition(nextPos);
+      applySliderDom(nextPos);
       rafId = requestAnimationFrame(animate);
     };
 
     rafId = requestAnimationFrame(animate);
     return () => cancelAnimationFrame(rafId);
-  }, [isAutoComparing, activeCaseId]);
+  }, [isAutoComparing, isInView, activeCaseId]);
+
+  const setManualPosition = (pos: number) => {
+    applySliderDom(pos);
+    setSliderPosition(pos);
+  };
 
   const updatePositionFromClientX = (clientX: number) => {
     if (!containerRef.current) return;
     const rect = containerRef.current.getBoundingClientRect();
     const x = Math.max(0, Math.min(clientX - rect.left, rect.width));
-    setSliderPosition((x / rect.width) * 100);
+    setManualPosition((x / rect.width) * 100);
   };
 
   const handlePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
@@ -184,8 +227,8 @@ export const RepairVisualizer: React.FC<RepairVisualizerProps> = ({ onNavigate }
                 type="button"
                 onClick={() => {
                   setActiveCaseId(item.id);
-                  setSliderPosition(50);
-                  setIsAutoComparing(true);
+                  setManualPosition(50);
+                  setIsAutoComparing(!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
                 }}
                 className={`px-4 py-2.5 rounded-xl text-xs font-semibold transition flex items-center gap-2 cursor-pointer ${
                   isActive
@@ -220,10 +263,10 @@ export const RepairVisualizer: React.FC<RepairVisualizerProps> = ({ onNavigate }
                 onKeyDown={(e) => {
                   if (e.key === 'ArrowLeft') {
                     setIsAutoComparing(false);
-                    setSliderPosition((p) => Math.max(0, p - 5));
+                    setManualPosition(Math.max(0, sliderPosRef.current - 5));
                   } else if (e.key === 'ArrowRight') {
                     setIsAutoComparing(false);
-                    setSliderPosition((p) => Math.min(100, p + 5));
+                    setManualPosition(Math.min(100, sliderPosRef.current + 5));
                   }
                 }}
                 className="relative w-full aspect-4/3 rounded-2xl overflow-hidden cursor-ew-resize select-none touch-none border border-zinc-800 bg-zinc-950 group shadow-2xl"
@@ -242,6 +285,7 @@ export const RepairVisualizer: React.FC<RepairVisualizerProps> = ({ onNavigate }
 
                 {/* CLIPPED OVERLAY: SEBELUM (DAMAGED) - GPU clip-path keeps 100% pixel alignment */}
                 <img
+                  ref={beforeImgRef}
                   src={activeCase.beforeImg}
                   alt={activeCase.beforeLabel}
                   width={800}
@@ -266,6 +310,7 @@ export const RepairVisualizer: React.FC<RepairVisualizerProps> = ({ onNavigate }
 
                 {/* Clean Comparison Divider Handle */}
                 <div
+                  ref={dividerRef}
                   className="absolute top-0 bottom-0 pointer-events-none z-20 flex flex-col items-center justify-center"
                   style={{ left: `${sliderPosition}%`, transform: 'translateX(-50%)' }}
                 >
@@ -293,10 +338,10 @@ export const RepairVisualizer: React.FC<RepairVisualizerProps> = ({ onNavigate }
                     type="button"
                     onClick={() => {
                       setIsAutoComparing(false);
-                      setSliderPosition(100);
+                      setManualPosition(100);
                     }}
                     className={`px-2.5 py-1 rounded-lg border text-[11px] font-mono transition cursor-pointer ${
-                      sliderPosition > 95
+                      !isAutoComparing && sliderPosition > 95
                         ? 'bg-red-950/60 text-red-300 border-red-700/50'
                         : 'bg-zinc-900 border-zinc-800 text-zinc-400 hover:text-white'
                     }`}
@@ -307,10 +352,10 @@ export const RepairVisualizer: React.FC<RepairVisualizerProps> = ({ onNavigate }
                     type="button"
                     onClick={() => {
                       setIsAutoComparing(false);
-                      setSliderPosition(50);
+                      setManualPosition(50);
                     }}
                     className={`px-2.5 py-1 rounded-lg border text-[11px] font-mono transition cursor-pointer ${
-                      sliderPosition >= 45 && sliderPosition <= 55
+                      !isAutoComparing && sliderPosition >= 45 && sliderPosition <= 55
                         ? 'bg-blue-950/60 text-blue-300 border-blue-700/50'
                         : 'bg-zinc-900 border-zinc-800 text-zinc-400 hover:text-white'
                     }`}
@@ -321,10 +366,10 @@ export const RepairVisualizer: React.FC<RepairVisualizerProps> = ({ onNavigate }
                     type="button"
                     onClick={() => {
                       setIsAutoComparing(false);
-                      setSliderPosition(0);
+                      setManualPosition(0);
                     }}
                     className={`px-2.5 py-1 rounded-lg border text-[11px] font-mono transition cursor-pointer ${
-                      sliderPosition < 5
+                      !isAutoComparing && sliderPosition < 5
                         ? 'bg-emerald-950/60 text-emerald-300 border-emerald-700/50'
                         : 'bg-zinc-900 border-zinc-800 text-zinc-400 hover:text-white'
                     }`}
@@ -335,7 +380,14 @@ export const RepairVisualizer: React.FC<RepairVisualizerProps> = ({ onNavigate }
 
                 <button
                   type="button"
-                  onClick={() => setIsAutoComparing(!isAutoComparing)}
+                  onClick={() => {
+                    if (isAutoComparing) {
+                      setSliderPosition(sliderPosRef.current);
+                      setIsAutoComparing(false);
+                    } else {
+                      setIsAutoComparing(true);
+                    }
+                  }}
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-zinc-300 hover:text-white transition cursor-pointer text-xs"
                 >
                   {isAutoComparing ? (

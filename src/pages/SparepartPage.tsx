@@ -302,6 +302,7 @@ export const SparepartPage: React.FC<SparepartPageProps> = ({ onNavigate }) => {
                   width={800}
                   height={600}
                   decoding="async"
+                  fetchPriority="high"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent flex items-end p-5">

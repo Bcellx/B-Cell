@@ -125,6 +125,7 @@ export const ServiceLandingPage: React.FC<ServiceLandingPageProps> = ({
                   width={800}
                   height={600}
                   decoding="async"
+                  fetchPriority="high"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-5">
