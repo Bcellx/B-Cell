@@ -14,10 +14,10 @@ export const FloatingWhatsApp: React.FC = () => {
   ];
 
   return (
-    <div className="fixed bottom-5 right-5 z-50 flex flex-col items-end">
+    <div className="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-50 flex flex-col items-end pb-[env(safe-area-inset-bottom)]">
       {/* Expanded Quick Chat Card */}
       {isOpen && (
-        <div className="mb-3 w-80 sm:w-88 bg-zinc-950 border border-zinc-800 rounded-3xl shadow-2xl p-5 text-left animate-in fade-in slide-in-from-bottom-3 duration-200">
+        <div className="mb-3 w-[calc(100vw-2rem)] max-w-80 sm:w-88 bg-zinc-950 border border-zinc-800 rounded-3xl shadow-2xl p-4 sm:p-5 text-left animate-in fade-in slide-in-from-bottom-3 duration-200">
           <div className="flex items-center justify-between pb-3.5 border-b border-zinc-800/80">
             <div className="flex items-center gap-2.5">
               <div className="w-10 h-10 rounded-2xl bg-black border border-zinc-800 flex items-center justify-center p-2 text-white shadow-sm">
@@ -50,7 +50,7 @@ export const FloatingWhatsApp: React.FC = () => {
 
           <div className="py-3">
             <div className="bg-zinc-900/80 border border-zinc-800 rounded-2xl p-3 text-[11px] text-zinc-300 leading-relaxed mb-3">
-              👋 Halo! Butuh bantuan servis express atau cek stok sparepart di konter Jl. Margo Santoso 2 RT.41? Silakan pilih opsi atau chat langsung:
+              👋 Halo! Butuh bantuan service HP atau cek stok sparepart di B-Cell Sangatta? Pilih topik atau langsung chat admin:
             </div>
 
             <div className="space-y-1.5">

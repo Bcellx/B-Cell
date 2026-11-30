@@ -54,9 +54,9 @@ Bisa bantu taksir harga estimasinya? Berikut saya lampirkan foto unitnya:`;
   };
 
   return (
-    <section id="beli-hp-rusak" className="py-20 max-w-6xl mx-auto px-4 sm:px-6">
+    <section id="beli-hp-rusak" className="py-14 md:py-20 max-w-6xl mx-auto px-4 sm:px-6">
       {/* Section Header */}
-      <div className="text-center max-w-3xl mx-auto mb-14">
+      <div className="text-center max-w-3xl mx-auto mb-10 md:mb-14">
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-400 text-xs font-mono font-medium mb-3">
           <BadgePercent className="w-4 h-4 text-amber-400" />
           <span>PROGRAM BUYBACK & KANIBAL SPAREPART SANGATTA</span>
@@ -192,7 +192,7 @@ Bisa bantu taksir harga estimasinya? Berikut saya lampirkan foto unitnya:`;
                 <select
                   value={deviceBrand}
                   onChange={(e) => setDeviceBrand(e.target.value)}
-                  className="w-full bg-zinc-900 border border-zinc-700 rounded-xl px-3 py-2 text-zinc-200 focus:outline-none focus:border-amber-400"
+                  className="w-full bg-zinc-900 border border-zinc-700 rounded-xl px-3 py-2.5 sm:py-2 text-base sm:text-xs text-zinc-200 focus:outline-none focus:border-amber-400"
                 >
                   {brands.map((b) => (
                     <option key={b} value={b}>{b}</option>
@@ -207,7 +207,7 @@ Bisa bantu taksir harga estimasinya? Berikut saya lampirkan foto unitnya:`;
                   placeholder="Contoh: iPhone 11 / Redmi Note 12"
                   value={deviceModel}
                   onChange={(e) => setDeviceModel(e.target.value)}
-                  className="w-full bg-zinc-900 border border-zinc-700 rounded-xl px-3 py-2 text-zinc-200 placeholder:text-zinc-600 focus:outline-none focus:border-amber-400"
+                  className="w-full bg-zinc-900 border border-zinc-700 rounded-xl px-3 py-2.5 sm:py-2 text-base sm:text-xs text-zinc-200 placeholder:text-zinc-600 focus:outline-none focus:border-amber-400"
                 />
               </div>
 
@@ -216,7 +216,7 @@ Bisa bantu taksir harga estimasinya? Berikut saya lampirkan foto unitnya:`;
                 <select
                   value={conditionNote}
                   onChange={(e) => setConditionNote(e.target.value)}
-                  className="w-full bg-zinc-900 border border-zinc-700 rounded-xl px-3 py-2 text-zinc-200 focus:outline-none focus:border-amber-400"
+                  className="w-full bg-zinc-900 border border-zinc-700 rounded-xl px-3 py-2.5 sm:py-2 text-base sm:text-xs text-zinc-200 focus:outline-none focus:border-amber-400"
                 >
                   {conditions.map((c) => (
                     <option key={c} value={c}>{c}</option>
@@ -229,7 +229,7 @@ Bisa bantu taksir harga estimasinya? Berikut saya lampirkan foto unitnya:`;
                 <select
                   value={accessoriesNote}
                   onChange={(e) => setAccessoriesNote(e.target.value)}
-                  className="w-full bg-zinc-900 border border-zinc-700 rounded-xl px-3 py-2 text-zinc-200 focus:outline-none focus:border-amber-400"
+                  className="w-full bg-zinc-900 border border-zinc-700 rounded-xl px-3 py-2.5 sm:py-2 text-base sm:text-xs text-zinc-200 focus:outline-none focus:border-amber-400"
                 >
                   <option value="Unit HP Saja (Batangan)">Unit HP Saja (Batangan)</option>
                   <option value="Unit + Dus Box Asli">Unit + Dus Box Asli</option>

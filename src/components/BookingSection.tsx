@@ -46,9 +46,9 @@ export const BookingSection: React.FC = () => {
   };
 
   return (
-    <section id="booking" className="py-24 bg-zinc-950 border-t border-zinc-900">
+    <section id="booking" className="py-14 md:py-20 bg-zinc-950 border-t border-zinc-900">
       <div className="max-w-4xl mx-auto px-4 sm:px-6">
-        <div className="text-center max-w-2xl mx-auto mb-12">
+        <div className="text-center max-w-2xl mx-auto mb-8 md:mb-12">
           <div className="text-xs font-mono font-medium text-emerald-400 uppercase tracking-wider mb-2">
             FORMULIR KONSULTASI & BOOKING CEPAT
           </div>
@@ -60,7 +60,7 @@ export const BookingSection: React.FC = () => {
           </p>
         </div>
 
-        <div className="bg-black border border-zinc-800 rounded-3xl p-6 sm:p-10 shadow-2xl">
+        <div className="bg-black border border-zinc-800 rounded-3xl p-5 sm:p-10 shadow-2xl">
           <form onSubmit={handleSubmit} className="space-y-5">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <div>
@@ -74,7 +74,7 @@ export const BookingSection: React.FC = () => {
                   value={formData.customerName}
                   onChange={(e) => setFormData({ ...formData, customerName: e.target.value })}
                   placeholder="Contoh: Andi Pratama"
-                  className="w-full bg-zinc-900/90 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 transition"
+                  className="w-full bg-zinc-900/90 border border-zinc-800 rounded-xl px-4 py-3 text-base sm:text-sm text-white focus:outline-none focus:border-blue-500 transition"
                 />
               </div>
 
@@ -89,7 +89,7 @@ export const BookingSection: React.FC = () => {
                   value={formData.phoneNumber}
                   onChange={(e) => setFormData({ ...formData, phoneNumber: e.target.value })}
                   placeholder="Contoh: 081234567890"
-                  className="w-full bg-zinc-900/90 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 transition"
+                  className="w-full bg-zinc-900/90 border border-zinc-800 rounded-xl px-4 py-3 text-base sm:text-sm text-white focus:outline-none focus:border-blue-500 transition"
                 />
               </div>
             </div>
@@ -103,7 +103,7 @@ export const BookingSection: React.FC = () => {
                   id={brandId}
                   value={formData.brand}
                   onChange={(e) => setFormData({ ...formData, brand: e.target.value as BrandType })}
-                  className="w-full bg-zinc-900/90 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 transition"
+                  className="w-full bg-zinc-900/90 border border-zinc-800 rounded-xl px-4 py-3 text-base sm:text-sm text-white focus:outline-none focus:border-blue-500 transition"
                 >
                   <option value="Apple">Apple iPhone</option>
                   <option value="Samsung">Samsung</option>
@@ -127,7 +127,7 @@ export const BookingSection: React.FC = () => {
                   value={formData.phoneModel}
                   onChange={(e) => setFormData({ ...formData, phoneModel: e.target.value })}
                   placeholder="Contoh: iPhone 13 Pro 128GB / A52s 5G"
-                  className="w-full bg-zinc-900/90 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 transition"
+                  className="w-full bg-zinc-900/90 border border-zinc-800 rounded-xl px-4 py-3 text-base sm:text-sm text-white focus:outline-none focus:border-blue-500 transition"
                 />
               </div>
             </div>
@@ -141,7 +141,7 @@ export const BookingSection: React.FC = () => {
                   id={typeId}
                   value={formData.repairType}
                   onChange={(e) => setFormData({ ...formData, repairType: e.target.value })}
-                  className="w-full bg-zinc-900/90 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 transition"
+                  className="w-full bg-zinc-900/90 border border-zinc-800 rounded-xl px-4 py-3 text-base sm:text-sm text-white focus:outline-none focus:border-blue-500 transition"
                 >
                   <option value="Ganti LCD / Layar Pecah">Ganti LCD / Touchscreen Pecah</option>
                   <option value="Ganti Baterai Drop/Kembung">Ganti Baterai Drop / Health Menurun</option>
@@ -164,7 +164,7 @@ export const BookingSection: React.FC = () => {
                   id={urgencyId}
                   value={formData.urgency}
                   onChange={(e) => setFormData({ ...formData, urgency: e.target.value as any })}
-                  className="w-full bg-zinc-900/90 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 transition"
+                  className="w-full bg-zinc-900/90 border border-zinc-800 rounded-xl px-4 py-3 text-base sm:text-sm text-white focus:outline-none focus:border-blue-500 transition"
                 >
                   <option value="Express 30 Menit">⚡ Express (Ditunggu di Toko ~30 Menit)</option>
                   <option value="Biasa">Pengerjaan Standar / Ditinggal</option>
@@ -183,7 +183,7 @@ export const BookingSection: React.FC = () => {
                 value={formData.damageDescription}
                 onChange={(e) => setFormData({ ...formData, damageDescription: e.target.value })}
                 placeholder="Ceritakan singkat bagaimana kendala terjadi (contoh: HP terjatuh dari motor, layar masih ada getar tapi blank hitam...)"
-                className="w-full bg-zinc-900/90 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 transition"
+                className="w-full bg-zinc-900/90 border border-zinc-800 rounded-xl px-4 py-3 text-base sm:text-sm text-white focus:outline-none focus:border-blue-500 transition"
               />
             </div>
 

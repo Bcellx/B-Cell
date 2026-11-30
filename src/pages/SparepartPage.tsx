@@ -368,7 +368,7 @@ export const SparepartPage: React.FC<SparepartPageProps> = ({ onNavigate }) => {
                 value={phoneModel}
                 onChange={(e) => setPhoneModel(e.target.value)}
                 placeholder="Contoh: iPhone 11, Samsung A54, Redmi Note 12"
-                className="w-full px-4 py-3 rounded-xl bg-black border border-zinc-800 focus:border-blue-500 focus:outline-none text-sm text-white placeholder:text-zinc-600"
+                className="w-full px-4 py-3 rounded-xl bg-black border border-zinc-800 focus:border-blue-500 focus:outline-none text-base sm:text-sm text-white placeholder:text-zinc-600"
               />
             </div>
 
@@ -380,7 +380,7 @@ export const SparepartPage: React.FC<SparepartPageProps> = ({ onNavigate }) => {
                 id="part-category-select"
                 value={selectedPartType}
                 onChange={(e) => setSelectedPartType(e.target.value)}
-                className="w-full px-4 py-3 rounded-xl bg-black border border-zinc-800 focus:border-blue-500 focus:outline-none text-sm text-white"
+                className="w-full px-4 py-3 rounded-xl bg-black border border-zinc-800 focus:border-blue-500 focus:outline-none text-base sm:text-sm text-white"
               >
                 <option value="LCD & Touchscreen">LCD &amp; Touchscreen</option>
                 <option value="Baterai HP">Baterai HP</option>
@@ -450,8 +450,8 @@ export const SparepartPage: React.FC<SparepartPageProps> = ({ onNavigate }) => {
             </p>
           </div>
 
-          {/* Filter Pills */}
-          <div className="flex flex-wrap items-center justify-center gap-2 mb-10">
+          {/* Filter Pills: 1 baris geser horizontal di HP, wrap rapi di desktop */}
+          <div className="flex items-center gap-2 overflow-x-auto pb-2 -mx-4 px-4 sm:mx-0 sm:px-0 sm:pb-0 sm:flex-wrap sm:justify-center no-scrollbar mb-8 sm:mb-10">
             {PART_CATEGORIES.map((cat) => {
               const active = activeCategory === cat.id;
               return (
@@ -459,7 +459,7 @@ export const SparepartPage: React.FC<SparepartPageProps> = ({ onNavigate }) => {
                   key={cat.id}
                   type="button"
                   onClick={() => setActiveCategory(cat.id)}
-                  className={`px-4 py-2 rounded-full text-xs font-semibold transition border cursor-pointer ${
+                  className={`shrink-0 whitespace-nowrap px-4 py-2 rounded-full text-xs font-semibold transition border cursor-pointer ${
                     active
                       ? 'bg-blue-600 text-white border-blue-500 shadow-sm shadow-blue-600/25'
                       : 'bg-black text-zinc-400 border-zinc-800 hover:text-white hover:border-zinc-700'

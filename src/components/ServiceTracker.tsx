@@ -37,9 +37,9 @@ export const ServiceTracker: React.FC = () => {
   ];
 
   return (
-    <section id="tracking" className="py-24 bg-zinc-950/80 border-t border-zinc-900">
+    <section id="tracking" className="py-14 md:py-20 bg-zinc-950/80 border-t border-zinc-900">
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
-        <div className="text-center max-w-2xl mx-auto mb-12">
+        <div className="text-center max-w-2xl mx-auto mb-8 md:mb-12">
           <div className="text-xs font-mono font-medium text-amber-400 uppercase tracking-wider mb-2">
             PRATINJAU FITUR · DATA SIMULASI
           </div>
@@ -62,7 +62,7 @@ export const ServiceTracker: React.FC = () => {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Ketik No. Nota (contoh: BC-8821) atau No HP..."
-              className="w-full bg-transparent px-2 py-2.5 text-sm text-white focus:outline-none placeholder:text-zinc-600"
+              className="w-full bg-transparent px-2 py-2.5 text-base sm:text-sm text-white focus:outline-none placeholder:text-zinc-600"
             />
             <button
               type="submit"

@@ -22,7 +22,7 @@ export const CustomerReviews: React.FC = () => {
         {REVIEWS_DATA.map((rev) => (
           <div
             key={rev.id}
-            className="p-7 bg-zinc-950 border border-zinc-800 rounded-3xl flex flex-col justify-between card-glow relative"
+            className="p-5 sm:p-7 bg-zinc-950 border border-zinc-800 rounded-3xl flex flex-col justify-between card-glow relative"
           >
             <div>
               <div className="flex items-center justify-between mb-4">

@@ -40,7 +40,7 @@ export const FaqSection: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => toggleFaq(faq.id)}
-                  className="w-full py-4.5 px-6 text-left flex items-center justify-between gap-4 cursor-pointer"
+                  className="w-full py-4 px-4 sm:py-4.5 sm:px-6 text-left flex items-center justify-between gap-3 sm:gap-4 cursor-pointer"
                   aria-expanded={isOpen}
                   aria-controls={answerId}
                 >
@@ -67,7 +67,7 @@ export const FaqSection: React.FC = () => {
                 aria-hidden={!isOpen}
               >
                 <div className="overflow-hidden">
-                  <div className="px-6 pb-5 pt-2 text-xs sm:text-sm text-zinc-300 leading-relaxed border-t border-zinc-900">
+                  <div className="px-4 sm:px-6 pb-5 pt-2 text-xs sm:text-sm text-zinc-300 leading-relaxed border-t border-zinc-900">
                     {faq.answer}
                   </div>
                 </div>

@@ -85,8 +85,8 @@ export const PricingTable: React.FC = () => {
   };
 
   return (
-    <section id="pricing-table" className="py-20 max-w-6xl mx-auto px-4 sm:px-6">
-      <div className="text-center max-w-3xl mx-auto mb-12">
+    <section id="pricing-table" className="py-14 md:py-20 max-w-6xl mx-auto px-4 sm:px-6">
+      <div className="text-center max-w-3xl mx-auto mb-8 md:mb-12">
         <div className="text-xs font-mono font-medium text-emerald-400 uppercase tracking-wider mb-2">
           PANDUAN LENGKAP LAYANAN
         </div>
@@ -98,7 +98,59 @@ export const PricingTable: React.FC = () => {
         </p>
       </div>
 
-      <div className="overflow-x-auto custom-scrollbar pb-4 rounded-3xl border border-zinc-800 bg-zinc-950/80 shadow-2xl">
+      {/* Mobile Vertical Card Layout (tanpa scroll samping) */}
+      <div className="md:hidden space-y-3.5">
+        {SERVICE_GUIDELINES.map((row, idx) => (
+          <div
+            key={idx}
+            className="rounded-2xl border border-zinc-800 bg-zinc-950/90 p-5 space-y-3.5 shadow-lg"
+          >
+            <div>
+              <span className="text-[10px] font-mono uppercase tracking-wider text-blue-400">
+                {row.category}
+              </span>
+              <h3 className="text-base font-bold text-white mt-0.5 leading-snug">
+                {row.serviceName}
+              </h3>
+              <p className="text-xs text-zinc-300 mt-1.5 leading-relaxed">
+                {row.description}
+              </p>
+              <p className="text-[11px] text-zinc-500 mt-1 leading-relaxed">
+                {row.notes}
+              </p>
+            </div>
+
+            <div className="grid grid-cols-2 gap-2.5 pt-3 border-t border-zinc-900 text-xs">
+              <div className="rounded-xl bg-black/70 border border-zinc-800/80 p-2.5">
+                <span className="text-[10px] font-mono text-zinc-500 block mb-0.5">DURASI</span>
+                <span className="text-zinc-200 font-medium flex items-start gap-1.5 leading-tight">
+                  <Clock className="w-3.5 h-3.5 text-zinc-400 shrink-0 mt-0.5" />
+                  <span>{row.typicalDuration}</span>
+                </span>
+              </div>
+              <div className="rounded-xl bg-black/70 border border-zinc-800/80 p-2.5">
+                <span className="text-[10px] font-mono text-zinc-500 block mb-0.5">GARANSI</span>
+                <span className="text-emerald-400 font-semibold flex items-start gap-1.5 leading-tight">
+                  <Shield className="w-3.5 h-3.5 shrink-0 mt-0.5" />
+                  <span>{row.warrantyPeriod}</span>
+                </span>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              onClick={() => handleOpenGeneralWhatsApp(row.serviceName)}
+              className="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-emerald-600/15 hover:bg-emerald-600 text-emerald-400 hover:text-white border border-emerald-500/35 transition text-xs font-semibold cursor-pointer"
+            >
+              <MessageSquare className="w-3.5 h-3.5" />
+              <span>Tanya Estimasi Biaya via WhatsApp</span>
+            </button>
+          </div>
+        ))}
+      </div>
+
+      {/* Tablet & Desktop Table Layout */}
+      <div className="hidden md:block overflow-x-auto custom-scrollbar pb-4 rounded-3xl border border-zinc-800 bg-zinc-950/80 shadow-2xl">
         <table className="w-full text-left border-collapse min-w-[760px]">
           <thead>
             <tr className="border-b border-zinc-800 text-xs font-mono text-zinc-400 uppercase bg-zinc-900/60">

@@ -43,7 +43,7 @@ export const ServicesBento: React.FC<ServicesBentoProps> = ({ onNavigate }) => {
         {CORE_SERVICES.map((svc) => (
           <div
             key={svc.id}
-            className={`bg-zinc-950 border border-zinc-800 rounded-3xl p-7 flex flex-col justify-between card-glow relative ${
+            className={`bg-zinc-950 border border-zinc-800 rounded-3xl p-5 sm:p-7 flex flex-col justify-between card-glow relative ${
               svc.isWide ? 'md:col-span-2 bg-gradient-to-br from-zinc-950 to-zinc-900/60' : ''
             }`}
           >

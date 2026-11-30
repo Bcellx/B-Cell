@@ -43,15 +43,18 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
         <a
           href={ROUTE_SEO.home.path}
           onClick={(e) => handleLinkClick(e, 'home')}
-          className="flex items-center gap-2.5 text-zinc-100 hover:text-white transition group text-left cursor-pointer"
+          className="flex items-center gap-2.5 text-zinc-100 hover:text-white transition group text-left cursor-pointer min-w-0"
         >
-          <div className="w-8.5 h-8.5 rounded-xl bg-black border border-zinc-800 flex items-center justify-center text-white group-hover:border-blue-500/50 group-hover:scale-105 transition shadow-sm p-1.5">
+          <div className="w-8.5 h-8.5 rounded-xl bg-black border border-zinc-800 flex items-center justify-center text-white group-hover:border-blue-500/50 group-hover:scale-105 transition shadow-sm p-1.5 shrink-0">
             <BCellLogo className="w-full h-full text-white" />
           </div>
-          <div>
+          <div className="min-w-0">
             <div className="tracking-tight font-bold text-sm text-white flex items-center gap-1.5">
-              <span>B-Cell Sangatta</span>
-              <span className="text-[10px] text-blue-400 font-mono font-normal">SERVICE &amp; SPAREPART</span>
+              <span className="truncate">B-Cell Sangatta</span>
+              <span className="hidden sm:inline text-[10px] text-blue-400 font-mono font-normal shrink-0">SERVICE &amp; SPAREPART</span>
+            </div>
+            <div className="text-[10px] text-blue-400 font-mono sm:hidden leading-tight">
+              SERVICE &amp; SPAREPART
             </div>
             <div className="text-[10px] text-zinc-500 hidden sm:flex items-center gap-1">
               <MapPin className="w-2.5 h-2.5 text-zinc-400" />
@@ -88,7 +91,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
         </div>
 
         {/* Action Button & Mobile Toggle */}
-        <div className="flex items-center gap-2 sm:gap-3">
+        <div className="flex items-center gap-2 sm:gap-3 shrink-0">
           <a
             href={`tel:${STORE_CONFIG.phoneRaw}`}
             className="hidden sm:inline-flex items-center gap-1.5 text-zinc-300 hover:text-white px-2.5 py-1.5 rounded-lg border border-zinc-800 hover:bg-zinc-900 transition text-xs"

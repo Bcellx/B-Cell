@@ -123,10 +123,10 @@ export const PriceCalculator: React.FC = () => {
   };
 
   return (
-    <section id="calculator" className="py-20 bg-zinc-950/70 border-y border-zinc-900">
+    <section id="calculator" className="py-14 md:py-20 bg-zinc-950/70 border-y border-zinc-900">
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-12">
+        <div className="text-center max-w-2xl mx-auto mb-8 md:mb-12">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-xs font-mono font-medium mb-3">
             <MessageSquare className="w-3.5 h-3.5" />
             <span>KONSULTASI LANGSUNG DENGAN TEKNISI MEJA</span>
@@ -139,7 +139,7 @@ export const PriceCalculator: React.FC = () => {
           </p>
         </div>
 
-        <div className="bg-black border border-zinc-800 rounded-3xl p-6 sm:p-10 shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div className="bg-black border border-zinc-800 rounded-3xl p-5 sm:p-10 shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Form Pemilih Kendala */}
           <div className="lg:col-span-7 space-y-6">
             {/* Pilih Merek */}
@@ -174,7 +174,7 @@ export const PriceCalculator: React.FC = () => {
                 value={phoneModel}
                 onChange={(e) => setPhoneModel(e.target.value)}
                 placeholder="Contoh: iPhone 13 Pro, Samsung A54, Redmi Note 12, Reno 8..."
-                className="w-full bg-zinc-900/90 border border-zinc-800 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-blue-500 transition"
+                className="w-full bg-zinc-900/90 border border-zinc-800 rounded-xl px-4 py-2.5 text-base sm:text-sm text-white focus:outline-none focus:border-blue-500 transition"
               />
             </div>
 
@@ -183,7 +183,7 @@ export const PriceCalculator: React.FC = () => {
               <label className="block text-xs font-medium text-zinc-400 mb-2">
                 3. Gejala Kerusakan Utama
               </label>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 max-h-[300px] overflow-y-auto custom-scrollbar pr-1">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 lg:max-h-[340px] lg:overflow-y-auto custom-scrollbar lg:pr-1">
                 {COMMON_ISSUES.map((issue) => {
                   const isSelected = issue.id === selectedIssueId;
                   return (
@@ -226,7 +226,7 @@ export const PriceCalculator: React.FC = () => {
                 value={conditionHistory}
                 onChange={(e) => setConditionHistory(e.target.value)}
                 placeholder="Contoh: Jatuh dari meja, kena hujan di saku, tiba-tiba mati saat dicharge..."
-                className="w-full bg-zinc-900/90 border border-zinc-800 rounded-xl px-4 py-2 text-xs text-white focus:outline-none focus:border-blue-500 transition"
+                className="w-full bg-zinc-900/90 border border-zinc-800 rounded-xl px-4 py-2.5 text-base sm:text-sm text-white focus:outline-none focus:border-blue-500 transition"
               />
             </div>
           </div>

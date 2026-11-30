@@ -254,13 +254,13 @@ export const RepairVisualizer: React.FC<RepairVisualizerProps> = ({ onNavigate }
                 />
 
                 {/* Top Corner Status Pills */}
-                <div className="absolute top-3 left-3 bg-red-600/90 backdrop-blur-md text-white text-[10px] font-mono font-bold px-2.5 py-1 rounded-lg border border-red-400/40 shadow-lg flex items-center gap-1.5 pointer-events-none z-10">
-                  <span className="w-1.5 h-1.5 rounded-full bg-white" />
+                <div className="absolute top-2.5 left-2.5 sm:top-3 sm:left-3 bg-red-600/90 backdrop-blur-md text-white text-[9px] sm:text-[10px] font-mono font-bold px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg border border-red-400/40 shadow-lg flex items-center gap-1 sm:gap-1.5 pointer-events-none z-10">
+                  <span className="w-1.5 h-1.5 rounded-full bg-white shrink-0" />
                   <span>{activeCase.beforeBadge}</span>
                 </div>
 
-                <div className="absolute top-3 right-3 bg-emerald-600/90 backdrop-blur-md text-white text-[10px] font-mono font-bold px-2.5 py-1 rounded-lg border border-emerald-400/40 shadow-lg flex items-center gap-1.5 pointer-events-none z-10">
-                  <Check className="w-3 h-3" />
+                <div className="absolute top-2.5 right-2.5 sm:top-3 sm:right-3 bg-emerald-600/90 backdrop-blur-md text-white text-[9px] sm:text-[10px] font-mono font-bold px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg border border-emerald-400/40 shadow-lg flex items-center gap-1 sm:gap-1.5 pointer-events-none z-10">
+                  <Check className="w-3 h-3 shrink-0" />
                   <span>{activeCase.afterBadge}</span>
                 </div>
 
@@ -276,9 +276,12 @@ export const RepairVisualizer: React.FC<RepairVisualizerProps> = ({ onNavigate }
                 </div>
 
                 {/* Subtle Bottom Drag Hint */}
-                <div className="absolute bottom-3 left-1/2 -translate-x-1/2 bg-black/75 backdrop-blur-md px-3 py-1 rounded-full text-[10px] text-zinc-200 font-mono border border-zinc-700/80 flex items-center gap-1.5 pointer-events-none z-20 whitespace-nowrap">
-                  <ArrowLeftRight className="w-3 h-3 text-blue-400" />
-                  <span>{isAutoComparing ? 'Geser kiri / kanan untuk membandingkan manual' : 'Tahan & geser untuk melihat perbedaan'}</span>
+                <div className="absolute bottom-2.5 sm:bottom-3 left-1/2 -translate-x-1/2 bg-black/75 backdrop-blur-md px-2.5 sm:px-3 py-1 rounded-full text-[10px] text-zinc-200 font-mono border border-zinc-700/80 flex items-center gap-1.5 pointer-events-none z-20 max-w-[90%]">
+                  <ArrowLeftRight className="w-3 h-3 text-blue-400 shrink-0" />
+                  <span className="sm:hidden truncate">Geser kiri / kanan</span>
+                  <span className="hidden sm:inline whitespace-nowrap">
+                    {isAutoComparing ? 'Geser kiri / kanan untuk membandingkan manual' : 'Tahan & geser untuk melihat perbedaan'}
+                  </span>
                 </div>
               </div>
 
