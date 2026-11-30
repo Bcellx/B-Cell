@@ -20,14 +20,12 @@ export const Hero: React.FC<HeroProps> = () => {
       />
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
-        {/* Lokasi & Status Buka Konter (Langsung menjawab "Toko ini nyata & buka di mana") */}
+        {/* Status Buka Konter (Ringkas tanpa mengulang alamat yang sudah ada di Navbar) */}
         <div className="inline-flex flex-wrap items-center justify-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-900/90 border border-zinc-800 text-xs font-mono mb-6 shadow-sm">
           <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-          <span className="text-zinc-300 font-medium">B-CELL SANGATTA</span>
+          <span className="text-zinc-200 font-medium">KONTER B-CELL SANGATTA</span>
           <span className="text-zinc-600">·</span>
-          <span className="text-blue-400">Jl. Margo Santoso 2 RT.41</span>
-          <span className="text-zinc-600">·</span>
-          <span className="text-zinc-400 font-sans">Setiap Hari 08.00 – 22.00 WITA</span>
+          <span className="text-blue-400 font-sans">Buka Setiap Hari 08.00 – 22.00 WITA</span>
         </div>
 
         {/* Hero Title: Render langsung tanpa opacity:0 agar LCP optimal */}
@@ -35,9 +33,9 @@ export const Hero: React.FC<HeroProps> = () => {
           Service HP Sangatta Express. Dikerjakan di Depan Mata Anda.
         </h1>
 
-        {/* Hero Subtitle: Menghilangkan rasa takut konsumen (biaya & privasi) + mempertegas 2 pilar Service & Sparepart */}
+        {/* Hero Subtitle: Fokus cakupan layanan + sparepart + transparansi harga */}
         <p className="text-sm sm:text-base md:text-lg text-zinc-400 max-w-2xl mx-auto font-normal mb-8 leading-relaxed">
-          Spesialis ganti LCD, baterai, mati total, kena air, serta <strong className="text-zinc-200">penjualan sparepart &amp; parts service HP</strong> untuk iPhone dan Android. <strong className="text-white">Pengecekan awal selalu GRATIS</strong>, estimasi biaya disepakati di awal tanpa biaya siluman.
+          Spesialis ganti LCD, baterai, mati total, kena air, serta <strong className="text-zinc-200">penjualan sparepart &amp; parts service HP</strong> untuk iPhone dan Android. Estimasi biaya selalu disepakati di awal sebelum pengerjaan tanpa biaya siluman.
         </p>
 
         {/* Action Buttons: HANYA 2 TOMBOL UTAMA (Chat WA & Rute Maps) */}
@@ -71,7 +69,7 @@ export const Hero: React.FC<HeroProps> = () => {
           </div>
           <div className="flex items-center sm:justify-center gap-2">
             <Clock className="w-4 h-4 text-blue-400 shrink-0" />
-            <span><strong>Bisa Ditunggu</strong></span>
+            <span><strong>Kerusakan Umum Bisa Ditunggu</strong></span>
           </div>
           <div className="flex items-center sm:justify-center gap-2">
             <ShieldCheck className="w-4 h-4 text-purple-400 shrink-0" />

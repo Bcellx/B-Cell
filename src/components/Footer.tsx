@@ -138,7 +138,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 Tetap Buka 08.00 – 22.00 WITA
               </p>
               <p className="text-[11px] text-emerald-400 pt-1">
-                Layanan Express Bisa Ditunggu
+                Melayani Service HP &amp; Sparepart
               </p>
             </div>
           </div>
@@ -207,7 +207,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         {/* Bottom Bar */}
         <div className="border-t border-zinc-900 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-zinc-500">
           <div>
-            © 2026 Konter B-Cell Sangatta. Jl. Margo Santoso 2 RT.41, Sangatta.
+            © 2026 Konter B-Cell Sangatta. Kutai Timur, Kalimantan Timur.
           </div>
           <div className="flex items-center gap-4">
             <a href={ROUTE_SEO.pricing.path} onClick={(e) => handleNav(e, 'pricing')} className="hover:text-zinc-400 transition cursor-pointer">Kalkulator Biaya</a>

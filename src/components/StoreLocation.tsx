@@ -29,9 +29,9 @@ export const StoreLocation: React.FC<StoreLocationProps> = ({ onNavigate }) => {
   };
 
   return (
-    <section id="location" className="py-24 bg-zinc-950 border-t border-zinc-900">
+    <section id="location" className="py-14 md:py-20 bg-zinc-950 border-t border-zinc-900">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        <div className="text-center max-w-2xl mx-auto mb-14">
+        <div className="text-center max-w-2xl mx-auto mb-10">
           <div className="text-xs font-mono font-medium text-blue-400 uppercase tracking-wider mb-2">
             LOKASI & JAM OPERASIONAL
           </div>
@@ -39,7 +39,7 @@ export const StoreLocation: React.FC<StoreLocationProps> = ({ onNavigate }) => {
             Kunjungi Konter B-Cell Sangatta
           </h2>
           <p className="text-zinc-400 text-sm mt-3">
-            Datang langsung untuk konsultasi gratis, cek fisik smartphone di depan teknisi, atau nikmati layanan antar-jemput area Sangatta.
+            Datang langsung untuk pengecekan fisik smartphone di depan teknisi, ambil sparepart, atau gunakan layanan antar-jemput area Sangatta.
           </p>
         </div>
 
@@ -86,7 +86,7 @@ export const StoreLocation: React.FC<StoreLocationProps> = ({ onNavigate }) => {
                   <div className="p-3.5 rounded-2xl bg-zinc-900/70 border border-zinc-800/80">
                     <span className="text-zinc-400 block font-medium">Senin – Sabtu</span>
                     <span className="text-base font-bold text-white mt-0.5 block">08.00 – 22.00 WITA</span>
-                    <span className="text-[11px] text-emerald-400 mt-1 block">Layanan Express Bisa Ditunggu</span>
+                    <span className="text-[11px] text-emerald-400 mt-1 block">Service Express &amp; Ambil Sparepart</span>
                   </div>
                   <div className="p-3.5 rounded-2xl bg-zinc-900/70 border border-zinc-800/80">
                     <span className="text-zinc-400 block font-medium">Minggu &amp; Hari Libur</span>
@@ -103,7 +103,6 @@ export const StoreLocation: React.FC<StoreLocationProps> = ({ onNavigate }) => {
                 </span>
                 <div className="flex flex-wrap gap-2 text-xs">
                   {[
-                    'Jl. Margo Santoso 1 & 2',
                     'Sangatta Utara',
                     'Sangatta Selatan',
                     'Teluk Lingga',
@@ -181,9 +180,9 @@ export const StoreLocation: React.FC<StoreLocationProps> = ({ onNavigate }) => {
                 <div className="p-3.5 rounded-xl bg-black/60 border border-zinc-800 flex items-start gap-3">
                   <MapPin className="w-4 h-4 text-blue-400 shrink-0 mt-0.5" />
                   <div>
-                    <strong className="text-white block">Petunjuk Mudah Dicari</strong>
+                    <strong className="text-white block">Akses &amp; Kunjungan Konter</strong>
                     <span className="text-zinc-400 text-[11px]">
-                      Terletak di Jl. Margo Santoso 2 (RT.41), Sangatta, Kutai Timur. Hubungi WhatsApp bila butuh panduan rute.
+                      Mudah diakses kendaraan roda 2 maupun roda 4 dari arah Sangatta Utara &amp; Swarga Bara. Chat WA dulu bila ingin cek stok sparepart sebelum berangkat.
                     </span>
                   </div>
                 </div>

@@ -5,8 +5,8 @@ import { Star, CheckCircle2, Quote, ExternalLink, MapPin } from 'lucide-react';
 
 export const CustomerReviews: React.FC = () => {
   return (
-    <section id="reviews" className="py-24 max-w-6xl mx-auto px-4 sm:px-6">
-      <div className="text-center max-w-2xl mx-auto mb-16">
+    <section id="reviews" className="py-14 md:py-20 max-w-6xl mx-auto px-4 sm:px-6">
+      <div className="text-center max-w-2xl mx-auto mb-10 md:mb-14">
         <div className="text-xs font-mono font-medium text-blue-400 uppercase tracking-wider mb-2">
           ULASAN PELANGGAN SANGATTA
         </div>
@@ -73,7 +73,7 @@ export const CustomerReviews: React.FC = () => {
               Cek Ulasan &amp; Rating Asli Konter B-Cell di Google Maps
             </h3>
             <p className="text-xs text-zinc-400 mt-1 leading-relaxed max-w-xl">
-              Ingin melihat bukti penilaian pelanggan secara langsung? Lihat profil resmi Google Maps kami di Jl. Margo Santoso 2 RT.41, Sangatta, atau bagikan pengalaman servis Anda.
+              Ingin melihat bukti penilaian pelanggan secara langsung? Lihat profil resmi Google Maps Konter B-Cell Sangatta atau bagikan pengalaman servis Anda.
             </p>
           </div>
         </div>

@@ -5,7 +5,7 @@ export const FAQS_DATA: FaqItem[] = [
     id: 'faq-1',
     category: 'biaya',
     question: 'Di mana rekomendasi tempat service & servis HP di Sangatta yang bisa ditunggu?',
-    answer: 'Konter B-Cell adalah tempat service & servis HP terpercaya di Jl. Margo Santoso 2 RT.41, Sangatta (Kutai Timur), mudah dijangkau dari Sangatta Utara, Swarga Bara, dan Teluk Lingga. Buka setiap hari pukul 08.00 – 22.00 WITA dengan pengecekan awal 100% GRATIS (Rp 0) dan pengerjaan di depan meja teknisi.'
+    answer: 'Konter B-Cell adalah tempat service & servis HP terpercaya di Jl. Margo Santoso 2 RT.41, Sangatta (Kutai Timur), mudah dijangkau dari Sangatta Utara, Swarga Bara, dan Teluk Lingga. Buka setiap hari pukul 08.00 – 22.00 WITA dengan pengerjaan transparan di depan meja teknisi.'
   },
   {
     id: 'faq-2',
@@ -29,7 +29,7 @@ export const FAQS_DATA: FaqItem[] = [
     id: 'faq-5',
     category: 'layanan',
     question: 'Apakah B-Cell Sangatta melayani terima/beli HP rusak atau minus?',
-    answer: 'Tentu. Anda bisa membawa HP rusak atau minus (mati total, layar pecah, bootloop, atau kerusakan mesin) khusus Android menengah/baru & iPhone yang bebas kuncian akun ke konter kami di Jl. Margo Santoso 2 RT.41, Sangatta. Kami taksir dengan harga transparan untuk bahan kanibal sparepart dan langsung cair tunai atau transfer.'
+    answer: 'Tentu. Anda bisa membawa HP rusak atau minus (mati total, layar pecah, bootloop, atau kerusakan mesin) khusus Android menengah/baru & iPhone yang bebas kuncian akun ke konter kami di Sangatta. Kami taksir dengan harga transparan untuk bahan kanibal sparepart dan langsung cair tunai atau transfer.'
   },
   {
     id: 'faq-6',
@@ -41,7 +41,7 @@ export const FAQS_DATA: FaqItem[] = [
     id: 'faq-7',
     category: 'layanan',
     question: 'Apa ciri tempat servis HP terpercaya dan direkomendasikan di Sangatta?',
-    answer: 'Tempat service HP yang direkomendasikan di Sangatta seharusnya memberi diagnosa awal gratis Rp 0, pengerjaan transparan di meja terbuka yang bisa ditunggu, kesepakatan harga di awal tanpa biaya tambahan mendadak, tidak meminta PIN/password jika tidak diperlukan, serta nota garansi resmi toko—semua standar ini diterapkan di Konter B-Cell Jl. Margo Santoso 2 RT.41.'
+    answer: 'Tempat service HP yang direkomendasikan di Sangatta seharusnya memberi diagnosa awal secara jujur tanpa biaya tersembunyi, meja kerja terbuka yang transparan, kesepakatan harga sebelum bongkar, privasi data terjaga, serta nota garansi resmi toko—seluruh standar ini diterapkan di Konter B-Cell Sangatta.'
   }
 ];
 

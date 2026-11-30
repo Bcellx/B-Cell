@@ -6,10 +6,10 @@ export const CORE_SERVICES: ServiceOffering[] = [
     title: 'Ganti LCD & Touchscreen Presisi',
     category: 'Display & Glass',
     description: 'Pemasangan rapi anti-renggang untuk iPhone, Samsung, Xiaomi, Oppo, Vivo, Infinix. Dilengkapi pembersihan bezel dan lem waterproof sealant standar pabrik.',
-    duration: 'Bisa Ditunggu',
+    duration: '±30 – 60 Menit',
     startingPrice: 150000,
     warrantyText: 'Garansi s/d 30 Hari',
-    highlights: ['Bisa ditunggu langsung', 'Suku Cadang OEM & Original', 'Respon Sentuhan Presisi'],
+    highlights: ['Pemasangan Rapi Anti-Renggang', 'Suku Cadang OEM & Original', 'Respon Sentuhan Presisi'],
     iconName: 'smartphone'
   },
   {
@@ -17,7 +17,7 @@ export const CORE_SERVICES: ServiceOffering[] = [
     title: 'Ganti Baterai Health 100%',
     category: 'Power Management',
     description: 'Baterai original baru dengan sel kobalt berkualitas tinggi. Menghilangkan notifikasi service, suhu stabil saat multitasking, dan daya tahan maksimal seharian.',
-    duration: 'Bisa Ditunggu',
+    duration: '±30 Menit',
     startingPrice: 100000,
     warrantyText: 'Garansi 30 Hari',
     highlights: ['Bypass Notifikasi Non-Ori', 'Kapasitas Murni 100%', 'Aman Fast Charging'],
@@ -31,7 +31,7 @@ export const CORE_SERVICES: ServiceOffering[] = [
     duration: '1 - 3 Jam',
     startingPrice: 300000,
     warrantyText: 'Garansi s/d 30 Hari',
-    highlights: ['Peralatan Laboratorium', 'Tingkat Sukses 92%', 'Diagnosa Awal Gratis'],
+    highlights: ['Peralatan Laboratorium', 'Ukur Arus & Analisa Presisi', 'Data Aman Selama Memori Utuh'],
     iconName: 'cpu'
   },
   {
@@ -39,7 +39,7 @@ export const CORE_SERVICES: ServiceOffering[] = [
     title: 'Install Ulang, Lupa Pola & Unlock Akun',
     category: 'Software & Firmware',
     description: 'Penanganan ponsel bootloop mentok logo, bricking, gagal update, lupa pola/PIN kunci layar, bypass akun Google FRP, dan unlock jaringan operator.',
-    duration: 'Bisa Ditunggu',
+    duration: '±30 – 60 Menit',
     startingPrice: 75000,
     warrantyText: 'Garansi Sukses & Data Aman',
     highlights: ['Firmware Official Resmi', 'Bypass FRP Legal', 'Opsi Backup Data Pribadi'],
@@ -51,7 +51,7 @@ export const CORE_SERVICES: ServiceOffering[] = [
     title: 'Ganti Kamera, Port Cas & Speaker',
     category: 'Acoustics & Sensors',
     description: 'Perbaikan port Type-C/Lightning longgar, speaker kresek, mic telepon mati, modul getar Taptic Engine, hingga lensa kamera belakang yang berjamur atau bergetar.',
-    duration: 'Bisa Ditunggu',
+    duration: '±30 – 45 Menit',
     startingPrice: 85000,
     warrantyText: 'Garansi s/d 30 Hari',
     highlights: ['Suara Jernih Kembali', 'Fast Charging Normal', 'Kamera Fokus Tajam'],

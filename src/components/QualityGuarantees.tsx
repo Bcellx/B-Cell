@@ -16,7 +16,7 @@ export const QualityGuarantees: React.FC = () => {
     {
       icon: <Eye className="w-5 h-5 text-indigo-400" />,
       title: 'Meja Teknisi Terbuka & Nyaman',
-      description: 'Proses perbaikan dapat Anda saksikan langsung di depan meja teknisi konter kami di Jl. Margo Santoso 2 RT.41 tanpa sekat tertutup. Aman dari kecurangan.'
+      description: 'Proses perbaikan dapat Anda saksikan langsung di depan meja teknisi konter kami tanpa sekat tertutup. Ruang tunggu nyaman dan aman dari kecurangan.'
     },
     {
       icon: <ShieldCheck className="w-5 h-5 text-amber-400" />,
@@ -26,9 +26,9 @@ export const QualityGuarantees: React.FC = () => {
   ];
 
   return (
-    <section className="py-24 bg-zinc-950/80 border-t border-zinc-900">
+    <section className="py-14 md:py-20 bg-zinc-950/80 border-t border-zinc-900">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        <div className="text-center max-w-2xl mx-auto mb-16">
+        <div className="text-center max-w-2xl mx-auto mb-10 md:mb-14">
           <div className="text-xs font-mono font-medium text-emerald-400 uppercase tracking-wider mb-2">
             STANDAR TEMPAT SERVIS HP TERPERCAYA DI SANGATTA
           </div>

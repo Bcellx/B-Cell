@@ -10,8 +10,8 @@ export const FaqSection: React.FC = () => {
   };
 
   return (
-    <section id="faq" className="py-24 max-w-4xl mx-auto px-4 sm:px-6">
-      <div className="text-center mb-14">
+    <section id="faq" className="py-14 md:py-20 max-w-4xl mx-auto px-4 sm:px-6">
+      <div className="text-center mb-10">
         <div className="text-xs font-mono font-medium text-blue-400 uppercase tracking-wider mb-2">
           PERTANYAAN YANG SERING DIAJUKAN
         </div>

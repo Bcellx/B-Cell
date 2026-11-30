@@ -158,7 +158,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
             Butuh Service HP Express atau Cari Sparepart di Sangatta?
           </h2>
           <p className="text-xs sm:text-sm text-zinc-400 mb-8 max-w-xl mx-auto leading-relaxed">
-            Pengecekan awal servis selalu gratis Rp 0. Teknisi B-Cell siap membantu estimasi biaya perbaikan maupun cek stok parts HP (ambil di konter atau kirim via Shopee).
+            Kirim keluhan HP atau tipe sparepart yang dicari via WhatsApp—admin teknisi B-Cell siap bantu cek estimasi biaya perbaikan maupun ketersediaan stok hari ini.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
             <a

@@ -26,8 +26,8 @@ export const ServicesBento: React.FC<ServicesBentoProps> = ({ onNavigate }) => {
   };
 
   return (
-    <section id="services" className="py-24 max-w-6xl mx-auto px-4 sm:px-6">
-      <div className="text-center max-w-3xl mx-auto mb-16">
+    <section id="services" className="py-14 md:py-20 max-w-6xl mx-auto px-4 sm:px-6">
+      <div className="text-center max-w-3xl mx-auto mb-10 md:mb-14">
         <div className="text-xs font-mono font-medium text-blue-400 uppercase tracking-wider mb-2">
           LAYANAN SERVICE HP SANGATTA
         </div>

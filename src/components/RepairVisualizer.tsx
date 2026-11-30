@@ -9,8 +9,6 @@ import {
   Wrench,
   Play,
   Pause,
-  Eye,
-  Sparkles,
   SlidersHorizontal
 } from 'lucide-react';
 
@@ -160,10 +158,10 @@ export const RepairVisualizer: React.FC<RepairVisualizerProps> = ({ onNavigate }
   };
 
   return (
-    <section className="py-24 bg-black relative overflow-hidden border-t border-zinc-900">
+    <section className="py-14 md:py-20 bg-black relative overflow-hidden border-t border-zinc-900">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
         {/* Header Section */}
-        <div className="text-center max-w-3xl mx-auto mb-10">
+        <div className="text-center max-w-3xl mx-auto mb-8 md:mb-10">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-400 text-xs font-mono mb-3">
             <SlidersHorizontal className="w-3.5 h-3.5" />
             <span>PERBANDINGAN SEBELUM &amp; SESUDAH SERVIS</span>
@@ -174,32 +172,6 @@ export const RepairVisualizer: React.FC<RepairVisualizerProps> = ({ onNavigate }
           <p className="text-zinc-400 text-sm sm:text-base mt-3">
             Geser garis pembanding untuk melihat perbedaan kondisi perangkat sebelum dan sesudah ditangani di meja teknisi kami.
           </p>
-        </div>
-
-        {/* Highlight Banner: Ruang Tunggu Nyaman & Meja Teknisi Terbuka */}
-        <div className="mb-8 p-4 rounded-2xl bg-gradient-to-r from-blue-950/60 via-zinc-900/90 to-blue-950/60 border border-blue-500/30 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-lg shadow-blue-950/30">
-          <div className="flex items-center gap-3.5">
-            <div className="w-10 h-10 rounded-xl bg-blue-600/20 border border-blue-500/40 flex items-center justify-center text-blue-400 shrink-0 shadow-inner">
-              <Eye className="w-5 h-5 text-blue-400" />
-            </div>
-            <div>
-              <div className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                <h3 className="text-white font-bold text-sm tracking-tight">
-                  Ruang Tunggu Nyaman &amp; Meja Teknisi Terbuka
-                </h3>
-              </div>
-              <p className="text-zinc-400 text-xs mt-0.5">
-                Saksikan proses perbaikan gadget Anda langsung di hadapan meja teknisi tanpa rasa was-was. Tidak ada komponen yang ditutup-tutupi.
-              </p>
-            </div>
-          </div>
-          <div className="flex items-center gap-2 shrink-0">
-            <span className="text-[11px] font-mono text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3 py-1.5 rounded-lg flex items-center gap-1.5 font-medium">
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>Transparan &amp; Bisa Ditunggu</span>
-            </span>
-          </div>
         </div>
 
         {/* Case Selector Tabs */}
@@ -388,7 +360,7 @@ export const RepairVisualizer: React.FC<RepairVisualizerProps> = ({ onNavigate }
                   {activeCase.subtitle}
                 </h3>
                 <p className="text-xs text-zinc-400 mt-2 leading-relaxed">
-                  Ditangani langsung menggunakan peralatan kalibrasi dan mikroskop di konter B-Cell Jl. Margo Santoso 2 RT.41, Sangatta.
+                  Ditangani langsung menggunakan peralatan kalibrasi dan mikroskop presisi di meja teknisi B-Cell Sangatta.
                 </p>
               </div>
 
@@ -411,10 +383,10 @@ export const RepairVisualizer: React.FC<RepairVisualizerProps> = ({ onNavigate }
 
                 <div className="p-3.5 rounded-xl bg-blue-950/30 border border-blue-900/40 text-blue-200">
                   <span className="text-blue-400 block text-[11px] mb-1 font-mono font-semibold">
-                    JAMINAN KEAMANAN &amp; TRANSPARANSI
+                    UJI FUNGSI SEBELUM SERAH TERIMA
                   </span>
                   <p className="text-[11px] text-zinc-300 leading-relaxed">
-                    Dikerjakan langsung di hadapan Anda. Konter kami dilengkapi ruang tunggu nyaman dan meja teknisi terbuka tanpa sekat tertutup.
+                    Sentuhan layar, arus pengisian daya, kamera, speaker, dan sinyal dites bersama pemilik sebelum nota garansi ditutup.
                   </p>
                 </div>
               </div>
