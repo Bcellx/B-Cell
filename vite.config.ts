@@ -17,6 +17,10 @@ interface StaticRouteSeo {
   heading: string;
   summary: string;
   breadcrumbName: string;
+  serviceSchema?: {
+    name: string;
+    serviceType: string;
+  };
   highlights?: string[];
   faqs?: StaticRouteFaq[];
 }
@@ -76,6 +80,10 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
     summary:
       'Pusat service & servis iPhone Sangatta terpercaya di Jl. Margo Santoso 2 RT.41 untuk iPhone X, XR, XS, 11, 12, 13, 13 Pro, 14, 15 hingga iPhone 16 Series: ganti LCD iPhone Sangatta (True Tone terjaga), ganti baterai iPhone Sangatta health 100%, ganti backdoor iPhone Sangatta, service Face ID, hingga IC mesin mati total dengan cek awal gratis Rp 0.',
     breadcrumbName: 'Service iPhone Sangatta',
+    serviceSchema: {
+      name: 'Service iPhone Sangatta Express — Konter B-Cell',
+      serviceType: 'Service iPhone Sangatta',
+    },
     highlights: [
       'Seri Didukung: iPhone X / XR / XS, iPhone 11, iPhone 12, iPhone 13 / 13 Pro / Pro Max, iPhone 14, iPhone 15 & iPhone 16 Series',
       'Ganti LCD iPhone Sangatta (OLED garis hijau/putih, pecah, blank) dengan pemindahan data True Tone',
@@ -111,6 +119,10 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
     summary:
       'Layanan ganti LCD HP Sangatta (OEM dan Original) untuk iPhone, Samsung, Xiaomi/Redmi/POCO, Oppo, Vivo, Realme, dan Infinix. Pemasangan rapi anti-renggang dengan garansi hingga 30 hari.',
     breadcrumbName: 'Ganti LCD HP Sangatta',
+    serviceSchema: {
+      name: 'Jasa Ganti LCD & Touchscreen HP Sangatta — Konter B-Cell',
+      serviceType: 'Ganti LCD HP Sangatta',
+    },
     faqs: [
       {
         question: 'Berapa lama proses ganti LCD HP di Konter B-Cell Sangatta?',
@@ -139,6 +151,10 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
     summary:
       'Layanan ganti baterai iPhone Sangatta (iPhone X hingga 16 Series) dan HP Android (Samsung, Xiaomi/Redmi/POCO, Oppo, Vivo, Realme, Infinix) di Jl. Margo Santoso 2 RT.41. Atasi baterai kembung, cepat drop, dan status Service dalam ±30 menit dengan garansi 30 hari.',
     breadcrumbName: 'Ganti Baterai iPhone & HP Sangatta',
+    serviceSchema: {
+      name: 'Jasa Ganti Baterai iPhone Sangatta & HP Android — Konter B-Cell',
+      serviceType: 'Ganti Baterai iPhone Sangatta',
+    },
     faqs: [
       {
         question: 'Berapa lama proses ganti baterai iPhone di B-Cell Sangatta?',
@@ -167,6 +183,10 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
     summary:
       'Segarkan tampilan HP lama yang penyok, lecet parah, atau backdoor pecah jadi seperti baru di Konter B-Cell Sangatta. Mesin, IMEI, dan data asli 100% tetap utuh.',
     breadcrumbName: 'Restorasi HP Sangatta',
+    serviceSchema: {
+      name: 'Restorasi Full Housing, Ganti Frame & Backdoor HP Sangatta — Konter B-Cell',
+      serviceType: 'Restorasi HP Sangatta',
+    },
     faqs: [
       {
         question: 'Berapa lama pengerjaan restorasi full housing di B-Cell Sangatta?',
@@ -195,6 +215,10 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
     summary:
       'Pusat perbaikan HP Android di Jl. Margo Santoso 2 RT.41, Sangatta untuk Samsung, Xiaomi/Redmi/POCO, Oppo, Vivo, Realme, dan Infinix. Cek kerusakan awal gratis Rp 0.',
     breadcrumbName: 'Service HP Android Sangatta',
+    serviceSchema: {
+      name: 'Service HP Android Sangatta (Samsung, Xiaomi, Oppo, Vivo, Infinix) — Konter B-Cell',
+      serviceType: 'Service HP Android Sangatta',
+    },
     faqs: [
       {
         question: 'Apakah B-Cell Sangatta melayani service Samsung, Xiaomi, Oppo, Vivo, dan Infinix?',
@@ -223,6 +247,10 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
     summary:
       'Pusat penjualan sparepart HP Sangatta & parts service HP lengkap di Jl. Margo Santoso 2 RT.41: LCD OEM/Original, baterai, konektor cas, fleksibel on/off, backdoor, frame, kamera, dan speaker. Melayani eceran, teknisi, sekalian pasang di konter, serta order online melalui Shopee boroallocell.',
     breadcrumbName: 'Sparepart HP Sangatta',
+    serviceSchema: {
+      name: 'Penjualan Sparepart HP Sangatta & Parts Service OEM/Original — Konter B-Cell',
+      serviceType: 'Sparepart HP Sangatta',
+    },
     faqs: [
       {
         question: 'Apakah di Konter B-Cell Sangatta bisa beli sparepart / parts HP saja tanpa pasang?',
@@ -349,6 +377,25 @@ function seoStaticRoutesPlugin(): Plugin {
                     },
                   ],
                 });
+
+                if (route.serviceSchema) {
+                  parsed['@graph'].push({
+                    '@type': 'Service',
+                    '@id': `${route.canonical}#service`,
+                    name: route.serviceSchema.name,
+                    serviceType: route.serviceSchema.serviceType,
+                    description: route.description,
+                    url: route.canonical,
+                    provider: {
+                      '@id': 'https://servicehpsangatta.com/#store',
+                    },
+                    areaServed: [
+                      { '@type': 'AdministrativeArea', name: 'Sangatta Utara' },
+                      { '@type': 'AdministrativeArea', name: 'Sangatta Selatan' },
+                      { '@type': 'AdministrativeArea', name: 'Kutai Timur' },
+                    ],
+                  });
+                }
 
                 if (route.faqs && route.faqs.length > 0) {
                   parsed['@graph'].push({
