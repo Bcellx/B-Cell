@@ -17,6 +17,7 @@ interface StaticRouteSeo {
   heading: string;
   summary: string;
   breadcrumbName: string;
+  highlights?: string[];
   faqs?: StaticRouteFaq[];
 }
 
@@ -69,12 +70,19 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
     slug: 'service-iphone-sangatta',
     title: 'Service iPhone Sangatta Express & Bergaransi — Konter B-Cell',
     description:
-      'Spesialis service iPhone Sangatta: ganti LCD OLED garis hijau/putih, ganti baterai iPhone Sangatta health 100%, backdoor kaca & IC mesin. Cek gratis Rp 0!',
+      'Spesialis service & servis iPhone Sangatta: ganti LCD iPhone Sangatta (True Tone aman), ganti baterai iPhone Sangatta, backdoor, Face ID & IC mesin. Cek Rp 0!',
     canonical: 'https://servicehpsangatta.com/service-iphone-sangatta',
     heading: 'Service iPhone Sangatta Express — Dikerjakan di Depan Mata',
     summary:
-      'Spesialis perbaikan iPhone di Sangatta untuk iPhone X hingga iPhone 16 Series: ganti LCD OLED, ganti baterai iPhone Sangatta health 100%, backdoor kaca, kamera, port cas, hingga IC mesin mati total dengan cek awal gratis Rp 0.',
+      'Pusat service & servis iPhone Sangatta terpercaya di Jl. Margo Santoso 2 RT.41 untuk iPhone X, XR, XS, 11, 12, 13, 13 Pro, 14, 15 hingga iPhone 16 Series: ganti LCD iPhone Sangatta (True Tone terjaga), ganti baterai iPhone Sangatta health 100%, ganti backdoor iPhone Sangatta, service Face ID, hingga IC mesin mati total dengan cek awal gratis Rp 0.',
     breadcrumbName: 'Service iPhone Sangatta',
+    highlights: [
+      'Seri Didukung: iPhone X / XR / XS, iPhone 11, iPhone 12, iPhone 13 / 13 Pro / Pro Max, iPhone 14, iPhone 15 & iPhone 16 Series',
+      'Ganti LCD iPhone Sangatta (OLED garis hijau/putih, pecah, blank) dengan pemindahan data True Tone',
+      'Ganti Baterai iPhone Sangatta Health 100% (±30 menit bisa ditunggu, garansi 30 hari)',
+      'Ganti Backdoor iPhone Sangatta & Restorasi Frame Penyok tanpa menghapus data',
+      'Service Mesin IC Charging, IC Power, Baseband Sinyal & Service Face ID',
+    ],
     faqs: [
       {
         question: 'Apakah ganti LCD atau baterai iPhone di B-Cell Sangatta bisa ditunggu?',
@@ -82,9 +90,9 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
           'Ya, untuk ganti LCD dan baterai iPhone yang stok part-nya ready di konter Jl. Margo Santoso 2 RT.41, pengerjaan bisa ditunggu langsung di depan meja teknisi.',
       },
       {
-        question: 'Apakah Face ID dan data foto di iPhone aman saat diservis?',
+        question: 'Apakah Face ID, True Tone, dan data foto di iPhone aman saat diservis?',
         answer:
-          'Aman. Teknisi menangani fleksibel sensor Face ID dengan alat khusus dan prosedur antistatis. Untuk servis hardware seperti LCD, baterai, atau housing, data di iPhone tidak dihapus dan tidak perlu membuka PIN layar.',
+          'Aman. Teknisi menangani fleksibel sensor Face ID dan pemindahan data True Tone dengan alat khusus serta prosedur antistatis. Untuk servis hardware seperti LCD, baterai, atau housing, data di iPhone tidak dihapus dan tidak perlu membuka PIN layar.',
       },
       {
         question: 'Berapa lama buka Konter B-Cell untuk service iPhone di Sangatta?',
@@ -418,6 +426,7 @@ function seoStaticRoutesPlugin(): Plugin {
             renderStaticShell({
               heading: route.heading,
               summary: route.summary,
+              highlights: route.highlights,
               faqs: route.faqs,
             })
           );

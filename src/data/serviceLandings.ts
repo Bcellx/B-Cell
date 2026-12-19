@@ -41,7 +41,7 @@ export const SERVICE_LANDINGS: Record<ServiceLandingKey, ServiceLandingContent> 
     badge: 'SPESIALIS SERVICE IPHONE SANGATTA',
     h1: 'Service iPhone Sangatta Express — Dikerjakan di Depan Mata',
     subtitle:
-      'Pusat perbaikan iPhone terpercaya di Jl. Margo Santoso 2 RT.41, Sangatta. Tangani LCD OLED garis hijau/putih, baterai health drop, backdoor kaca pecah, kamera getar, hingga mesin IC mati total dengan cek awal 100% GRATIS.',
+      'Pusat service & servis iPhone Sangatta terpercaya di Jl. Margo Santoso 2 RT.41. Tangani ganti LCD iPhone Sangatta (OLED garis hijau/putih, True Tone terjaga), ganti baterai iPhone Sangatta health 100%, ganti backdoor kaca, service Face ID, hingga mesin IC mati total dengan cek awal 100% GRATIS.',
     waText:
       'Halo Teknisi B-Cell Sangatta, saya ingin konsultasi service iPhone saya (Jl. Margo Santoso 2). Tipe iPhone & keluhan:',
     heroImage: '/images/diagnostics/diag-lcd.jpg',
@@ -58,9 +58,9 @@ export const SERVICE_LANDINGS: Record<ServiceLandingKey, ServiceLandingContent> 
     issuesHeading: 'Kerusakan iPhone yang Paling Sering Kami Tangani',
     issues: [
       {
-        title: 'Ganti LCD OLED & Atasi Layar Garis Hijau / Putih',
+        title: 'Ganti LCD iPhone Sangatta & Atasi Layar Garis Hijau / Putih',
         detail:
-          'Solusi untuk iPhone layar pecah, white screen / green line (khas iPhone 13 Pro/Pro Max), touchscreen macet, atau blank hitam dengan pilihan panel OEM & Original presisi.',
+          'Solusi iPhone layar pecah, white screen / green line (khas iPhone 13 Pro/Pro Max), touchscreen macet, atau blank hitam dengan pilihan panel OEM & Original presisi serta pemindahan data True Tone.',
         duration: 'Bisa Ditunggu',
       },
       {
@@ -70,9 +70,9 @@ export const SERVICE_LANDINGS: Record<ServiceLandingKey, ServiceLandingContent> 
         duration: '±30 Menit (Bisa Ditunggu)',
       },
       {
-        title: 'Ganti Backdoor Kaca & Restorasi Housing iPhone',
+        title: 'Ganti Backdoor iPhone Sangatta & Restorasi Housing',
         detail:
-          'Perbaikan kaca belakang iPhone pecah atau frame penyok menjadi mulus seperti baru tanpa mengganggu mesin, Face ID, maupun data pribadi Anda.',
+          'Perbaikan kaca belakang (backdoor) iPhone pecah atau frame penyok menjadi mulus seperti baru tanpa mengganggu mesin, Face ID, maupun data pribadi Anda.',
         duration: '1 - 3 Jam (Ready / PO)',
       },
       {
@@ -82,9 +82,9 @@ export const SERVICE_LANDINGS: Record<ServiceLandingKey, ServiceLandingContent> 
         duration: 'Bisa Ditunggu',
       },
       {
-        title: 'Service Mesin IC, Baseband & Mati Total',
+        title: 'Service Mesin IC, Baseband & Service Face ID',
         detail:
-          'Penanganan IC Charging (Tristar/Hydra), IC Power short, sinyal "Tiada Layanan" (Baseband), dan iPhone mati mendadak di bawah mikroskop digital.',
+          'Penanganan IC Charging (Tristar/Hydra), IC Power short, sinyal "Tiada Layanan" (Baseband), service Face ID (sensor/fleksibel yang masih memungkinkan), dan iPhone mati mendadak di bawah mikroskop digital.',
         duration: '1 - 3 Jam / Sesuai Kondisi',
       },
       {
@@ -115,9 +115,9 @@ export const SERVICE_LANDINGS: Record<ServiceLandingKey, ServiceLandingContent> 
           'Ya, untuk ganti LCD dan baterai iPhone yang stok part-nya ready di konter Jl. Margo Santoso 2 RT.41, pengerjaan bisa ditunggu langsung di depan meja teknisi.',
       },
       {
-        question: 'Apakah Face ID dan data foto di iPhone aman saat diservis?',
+        question: 'Apakah Face ID, True Tone, dan data foto di iPhone aman saat diservis?',
         answer:
-          'Aman. Teknisi menangani fleksibel sensor Face ID dengan alat khusus dan prosedur antistatis. Untuk servis hardware seperti LCD, baterai, atau housing, data di iPhone tidak dihapus dan tidak perlu membuka PIN layar.',
+          'Aman. Teknisi menangani fleksibel sensor Face ID dan pemindahan data True Tone dengan alat khusus serta prosedur antistatis. Untuk servis hardware seperti LCD, baterai, atau housing, data di iPhone tidak dihapus dan tidak perlu membuka PIN layar.',
       },
       {
         question: 'Berapa lama buka Konter B-Cell untuk service iPhone di Sangatta?',

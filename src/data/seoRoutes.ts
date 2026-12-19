@@ -67,7 +67,7 @@ export const ROUTE_SEO: Record<PageRoute, RouteSeoMeta> = {
     path: '/service-iphone-sangatta',
     title: 'Service iPhone Sangatta Express & Bergaransi — Konter B-Cell',
     description:
-      'Spesialis service iPhone Sangatta: ganti LCD OLED garis hijau/putih, ganti baterai iPhone Sangatta health 100%, backdoor kaca & IC mesin. Cek gratis Rp 0!',
+      'Spesialis service & servis iPhone Sangatta: ganti LCD iPhone Sangatta (True Tone aman), ganti baterai iPhone Sangatta, backdoor, Face ID & IC mesin. Cek Rp 0!',
     canonical: `${SITE_URL}/service-iphone-sangatta`,
   },
   'ganti-lcd': {
@@ -118,7 +118,13 @@ export const getPageFromLocation = (pathname: string, hash: string): PageRoute =
   if (cleanPath === '/lacak-nota' || cleanPath === '/tracking') return 'tracking';
   if (cleanPath === '/panduan' || cleanPath === '/darurat' || cleanPath === '/garansi') return 'guide';
   if (cleanPath === '/lokasi' || cleanPath === '/location') return 'location';
-  if (cleanPath === '/service-iphone-sangatta' || cleanPath === '/service-iphone') return 'service-iphone';
+  if (
+    cleanPath === '/service-iphone-sangatta' ||
+    cleanPath === '/servis-iphone-sangatta' ||
+    cleanPath === '/service-iphone'
+  ) {
+    return 'service-iphone';
+  }
   if (cleanPath === '/ganti-lcd-sangatta' || cleanPath === '/ganti-lcd') return 'ganti-lcd';
   if (
     cleanPath === '/ganti-baterai-sangatta' ||
