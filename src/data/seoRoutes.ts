@@ -6,6 +6,7 @@ export type PageRoute =
   | 'location'
   | 'service-iphone'
   | 'ganti-lcd'
+  | 'ganti-baterai'
   | 'restorasi-hp'
   | 'service-android'
   | 'sparepart-hp';
@@ -56,9 +57,9 @@ export const ROUTE_SEO: Record<PageRoute, RouteSeoMeta> = {
   location: {
     id: 'location',
     path: '/lokasi',
-    title: 'Lokasi Konter Service HP Sangatta (Jl. Margo Santoso 2) — B-Cell',
+    title: 'Lokasi Service HP Sangatta Utara & Selatan — Konter B-Cell',
     description:
-      'Alamat resmi Konter B-Cell Sangatta di Jl. Margo Santoso 2 RT.41, Kutai Timur. Buka setiap hari 08.00–22.00 WITA. Cek kerusakan awal Rp 0 (Gratis)!',
+      'Konter service HP Sangatta Utara (Jl. Margo Santoso 2 RT.41) & melayani service HP Sangatta Selatan via konter/antar-jemput. Buka 08.00–22.00 WITA, cek Rp 0!',
     canonical: `${SITE_URL}/lokasi`,
   },
   'service-iphone': {
@@ -66,7 +67,7 @@ export const ROUTE_SEO: Record<PageRoute, RouteSeoMeta> = {
     path: '/service-iphone-sangatta',
     title: 'Service iPhone Sangatta Express & Bergaransi — Konter B-Cell',
     description:
-      'Spesialis service iPhone Sangatta: ganti LCD OLED garis hijau/putih, baterai health 100%, backdoor kaca, kamera & IC mesin. Cek gratis di Jl. Margo Santoso 2!',
+      'Spesialis service iPhone Sangatta: ganti LCD OLED garis hijau/putih, ganti baterai iPhone Sangatta health 100%, backdoor kaca & IC mesin. Cek gratis Rp 0!',
     canonical: `${SITE_URL}/service-iphone-sangatta`,
   },
   'ganti-lcd': {
@@ -74,8 +75,16 @@ export const ROUTE_SEO: Record<PageRoute, RouteSeoMeta> = {
     path: '/ganti-lcd-sangatta',
     title: 'Ganti LCD HP Sangatta Bisa Ditunggu & Bergaransi — Konter B-Cell',
     description:
-      'Jasa ganti LCD & touchscreen HP Sangatta untuk iPhone, Samsung, Xiaomi, Oppo, Vivo & Infinix. Atasi layar pecah, garis OLED & ghost touch. Cek awal Rp 0!',
+      'Jasa ganti LCD HP Sangatta (OEM & Original) untuk iPhone, Samsung, Xiaomi, Oppo, Vivo & Infinix. Atasi layar pecah, garis OLED & ghost touch. Cek awal Rp 0!',
     canonical: `${SITE_URL}/ganti-lcd-sangatta`,
+  },
+  'ganti-baterai': {
+    id: 'ganti-baterai',
+    path: '/ganti-baterai-sangatta',
+    title: 'Ganti Baterai iPhone Sangatta & HP Android (±30 Menit) — B-Cell',
+    description:
+      'Jasa ganti baterai iPhone Sangatta (health 100%, atasi drop & kembung) dan HP Android Samsung, Xiaomi, Oppo, Vivo. Bisa ditunggu ±30 menit & garansi 30 hari!',
+    canonical: `${SITE_URL}/ganti-baterai-sangatta`,
   },
   'restorasi-hp': {
     id: 'restorasi-hp',
@@ -96,9 +105,9 @@ export const ROUTE_SEO: Record<PageRoute, RouteSeoMeta> = {
   'sparepart-hp': {
     id: 'sparepart-hp',
     path: '/sparepart-hp-sangatta',
-    title: 'Sparepart & Parts Service HP Sangatta — Konter B-Cell',
+    title: 'Sparepart HP Sangatta & Parts Service Lengkap — Konter B-Cell',
     description:
-      'Jual sparepart & parts service HP Sangatta (eceran & teknisi): LCD, baterai, port cas, fleksibel & backdoor. Ambil di konter atau order di Shopee boroallocell.',
+      'Jual sparepart HP Sangatta (eceran & teknisi): LCD, baterai, port cas, fleksibel & backdoor. Ambil di konter atau order online di Shopee boroallocell.',
     canonical: `${SITE_URL}/sparepart-hp-sangatta`,
   },
 };
@@ -111,6 +120,14 @@ export const getPageFromLocation = (pathname: string, hash: string): PageRoute =
   if (cleanPath === '/lokasi' || cleanPath === '/location') return 'location';
   if (cleanPath === '/service-iphone-sangatta' || cleanPath === '/service-iphone') return 'service-iphone';
   if (cleanPath === '/ganti-lcd-sangatta' || cleanPath === '/ganti-lcd') return 'ganti-lcd';
+  if (
+    cleanPath === '/ganti-baterai-sangatta' ||
+    cleanPath === '/ganti-baterai-iphone-sangatta' ||
+    cleanPath === '/ganti-baterai-hp-sangatta' ||
+    cleanPath === '/ganti-baterai'
+  ) {
+    return 'ganti-baterai';
+  }
   if (cleanPath === '/restorasi-hp-sangatta' || cleanPath === '/restorasi-hp') return 'restorasi-hp';
   if (cleanPath === '/service-hp-android-sangatta' || cleanPath === '/service-android') return 'service-android';
   if (

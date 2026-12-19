@@ -56,24 +56,24 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
   },
   {
     slug: 'lokasi',
-    title: 'Lokasi Konter Service HP Sangatta (Jl. Margo Santoso 2) — B-Cell',
+    title: 'Lokasi Service HP Sangatta Utara & Selatan — Konter B-Cell',
     description:
-      'Alamat resmi Konter B-Cell Sangatta di Jl. Margo Santoso 2 RT.41, Kutai Timur. Buka setiap hari 08.00–22.00 WITA. Cek kerusakan awal Rp 0 (Gratis)!',
+      'Konter service HP Sangatta Utara (Jl. Margo Santoso 2 RT.41) & melayani service HP Sangatta Selatan via konter/antar-jemput. Buka 08.00–22.00 WITA, cek Rp 0!',
     canonical: 'https://servicehpsangatta.com/lokasi',
-    heading: 'Lokasi Konter Service HP Sangatta — Jl. Margo Santoso 2 RT.41',
+    heading: 'Lokasi Service HP Sangatta Utara & Selatan — Konter B-Cell',
     summary:
-      'Kunjungi Konter B-Cell Sangatta di Jl. Margo Santoso 2 RT.41, Sangatta, Kutai Timur. Buka setiap hari (Senin–Minggu) pukul 08.00–22.00 WITA.',
-    breadcrumbName: 'Lokasi Toko',
+      'Pusat service HP Sangatta Utara di Jl. Margo Santoso 2 RT.41 yang juga melayani service HP Sangatta Selatan, Swarga Bara, Teluk Lingga, dan Singa Gembara via kunjungan langsung maupun antar-jemput. Buka setiap hari pukul 08.00–22.00 WITA.',
+    breadcrumbName: 'Lokasi',
   },
   {
     slug: 'service-iphone-sangatta',
     title: 'Service iPhone Sangatta Express & Bergaransi — Konter B-Cell',
     description:
-      'Spesialis service iPhone Sangatta: ganti LCD OLED garis hijau/putih, baterai health 100%, backdoor kaca, kamera & IC mesin. Cek gratis di Jl. Margo Santoso 2!',
+      'Spesialis service iPhone Sangatta: ganti LCD OLED garis hijau/putih, ganti baterai iPhone Sangatta health 100%, backdoor kaca & IC mesin. Cek gratis Rp 0!',
     canonical: 'https://servicehpsangatta.com/service-iphone-sangatta',
     heading: 'Service iPhone Sangatta Express — Dikerjakan di Depan Mata',
     summary:
-      'Spesialis perbaikan iPhone di Sangatta untuk iPhone X hingga iPhone 16 Series: ganti LCD OLED, baterai health 100%, backdoor kaca, kamera, port cas, hingga IC mesin mati total dengan cek awal gratis Rp 0.',
+      'Spesialis perbaikan iPhone di Sangatta untuk iPhone X hingga iPhone 16 Series: ganti LCD OLED, ganti baterai iPhone Sangatta health 100%, backdoor kaca, kamera, port cas, hingga IC mesin mati total dengan cek awal gratis Rp 0.',
     breadcrumbName: 'Service iPhone Sangatta',
     faqs: [
       {
@@ -97,11 +97,11 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
     slug: 'ganti-lcd-sangatta',
     title: 'Ganti LCD HP Sangatta Bisa Ditunggu & Bergaransi — Konter B-Cell',
     description:
-      'Jasa ganti LCD & touchscreen HP Sangatta untuk iPhone, Samsung, Xiaomi, Oppo, Vivo & Infinix. Atasi layar pecah, garis OLED & ghost touch. Cek awal Rp 0!',
+      'Jasa ganti LCD HP Sangatta (OEM & Original) untuk iPhone, Samsung, Xiaomi, Oppo, Vivo & Infinix. Atasi layar pecah, garis OLED & ghost touch. Cek awal Rp 0!',
     canonical: 'https://servicehpsangatta.com/ganti-lcd-sangatta',
     heading: 'Ganti LCD HP Sangatta Bisa Ditunggu — Rapi & Bergaransi',
     summary:
-      'Layanan ganti LCD & touchscreen OEM dan Original di Sangatta untuk iPhone, Samsung, Xiaomi/Redmi/POCO, Oppo, Vivo, Realme, dan Infinix. Pemasangan rapi anti-renggang dengan garansi hingga 30 hari.',
+      'Layanan ganti LCD HP Sangatta (OEM dan Original) untuk iPhone, Samsung, Xiaomi/Redmi/POCO, Oppo, Vivo, Realme, dan Infinix. Pemasangan rapi anti-renggang dengan garansi hingga 30 hari.',
     breadcrumbName: 'Ganti LCD HP Sangatta',
     faqs: [
       {
@@ -118,6 +118,34 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
         question: 'Bagaimana kalau stok LCD tipe HP saya sedang kosong?',
         answer:
           'Silakan chat WhatsApp 0822-5911-6538 dulu sebelum datang untuk cek ketersediaan stok hari ini. Jika tipe tertentu sedang kosong, kami bisa bantu pesankan cepat agar Anda tidak bolak-balik.',
+      },
+    ],
+  },
+  {
+    slug: 'ganti-baterai-sangatta',
+    title: 'Ganti Baterai iPhone Sangatta & HP Android (±30 Menit) — B-Cell',
+    description:
+      'Jasa ganti baterai iPhone Sangatta (health 100%, atasi drop & kembung) dan HP Android Samsung, Xiaomi, Oppo, Vivo. Bisa ditunggu ±30 menit & garansi 30 hari!',
+    canonical: 'https://servicehpsangatta.com/ganti-baterai-sangatta',
+    heading: 'Ganti Baterai iPhone Sangatta & HP Android — Health 100%',
+    summary:
+      'Layanan ganti baterai iPhone Sangatta (iPhone X hingga 16 Series) dan HP Android (Samsung, Xiaomi/Redmi/POCO, Oppo, Vivo, Realme, Infinix) di Jl. Margo Santoso 2 RT.41. Atasi baterai kembung, cepat drop, dan status Service dalam ±30 menit dengan garansi 30 hari.',
+    breadcrumbName: 'Ganti Baterai iPhone & HP Sangatta',
+    faqs: [
+      {
+        question: 'Berapa lama proses ganti baterai iPhone di B-Cell Sangatta?',
+        answer:
+          'Jika stok baterai untuk seri iPhone Anda ready di konter Jl. Margo Santoso 2 RT.41, pengerjaan hanya sekitar 30 menit termasuk pelepasan aman, pemasangan pull-tab baru, dan uji arus pengisian.',
+      },
+      {
+        question: 'Apakah ganti baterai menghapus data foto atau perlu membuka kunci layar?',
+        answer:
+          'Tidak. Penggantian baterai tidak menyentuh memori penyimpanan, sehingga foto, WhatsApp, dan aplikasi mobile banking tetap 100% aman tanpa perlu memberikan PIN atau passcode.',
+      },
+      {
+        question: 'Bagaimana memastikan stok baterai untuk tipe HP saya ready sebelum datang?',
+        answer:
+          'Silakan kirim chat WhatsApp ke 0822-5911-6538 dengan menyebutkan seri iPhone atau tipe Android Anda. Kami akan langsung infokan ketersediaan stok hari ini beserta estimasi biayanya.',
       },
     ],
   },
@@ -179,14 +207,14 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
   },
   {
     slug: 'sparepart-hp-sangatta',
-    title: 'Sparepart & Parts Service HP Sangatta — Konter B-Cell',
+    title: 'Sparepart HP Sangatta & Parts Service Lengkap — Konter B-Cell',
     description:
-      'Jual sparepart & parts service HP Sangatta (eceran & teknisi): LCD, baterai, port cas, fleksibel & backdoor. Ambil di konter atau order di Shopee boroallocell.',
+      'Jual sparepart HP Sangatta (eceran & teknisi): LCD, baterai, port cas, fleksibel & backdoor. Ambil di konter atau order online di Shopee boroallocell.',
     canonical: 'https://servicehpsangatta.com/sparepart-hp-sangatta',
-    heading: 'Sparepart & Parts Service HP Sangatta — Konter B-Cell',
+    heading: 'Jual Sparepart HP Sangatta — Parts Service OEM & Original',
     summary:
-      'Penjualan sparepart & parts service HP lengkap di Jl. Margo Santoso 2 RT.41, Sangatta: LCD OEM/Original, baterai, konektor cas, fleksibel on/off, backdoor, frame, kamera, dan speaker. Melayani eceran, teknisi, sekalian pasang di konter, serta order online melalui Shopee boroallocell.',
-    breadcrumbName: 'Sparepart',
+      'Pusat penjualan sparepart HP Sangatta & parts service HP lengkap di Jl. Margo Santoso 2 RT.41: LCD OEM/Original, baterai, konektor cas, fleksibel on/off, backdoor, frame, kamera, dan speaker. Melayani eceran, teknisi, sekalian pasang di konter, serta order online melalui Shopee boroallocell.',
+    breadcrumbName: 'Sparepart HP Sangatta',
     faqs: [
       {
         question: 'Apakah di Konter B-Cell Sangatta bisa beli sparepart / parts HP saja tanpa pasang?',
@@ -246,7 +274,7 @@ function renderStaticShell(opts: {
           .join('')}</section>`
       : '';
 
-  return `<div id="root"><div class="min-h-screen bg-black text-zinc-100"><header class="border-b border-zinc-800 px-4 py-4"><div class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-4"><a href="/" class="font-bold text-white">Konter B-Cell Sangatta — Service HP &amp; Sparepart</a><nav aria-label="Navigasi Utama" class="flex flex-wrap gap-4 text-xs text-zinc-300"><a href="/">Beranda</a><a href="/harga">Layanan &amp; Biaya</a><a href="/sparepart-hp-sangatta">Sparepart</a><a href="/lacak-nota">Lacak Nota</a><a href="/panduan">Panduan HP</a><a href="/lokasi">Lokasi</a></nav></div></header><main class="max-w-4xl mx-auto px-4 py-10 space-y-6"><h1 class="text-3xl font-extrabold text-white">${escapeHtml(opts.heading)}</h1><p class="text-sm text-zinc-300 leading-relaxed">${escapeHtml(opts.summary)}</p>${highlightsHtml}${faqsHtml}<section aria-label="Kontak &amp; Lokasi Konter" class="border-t border-zinc-800 pt-6 text-xs text-zinc-400 space-y-2"><p><strong class="text-white">Konter B-Cell Sangatta</strong> — Jl. Margo Santoso 2 RT.41, Sangatta, Kab. Kutai Timur, Kalimantan Timur 75611. Buka Setiap Hari (Senin – Minggu) 08.00 – 22.00 WITA.</p><div class="flex flex-wrap gap-4"><a href="https://wa.me/6282259116538" rel="noopener noreferrer" class="text-emerald-400">WhatsApp Teknisi: 0822-5911-6538</a><a href="https://shopee.co.id/boroallocell" rel="noopener noreferrer" class="text-orange-400">Toko Shopee Sparepart: shopee.co.id/boroallocell</a><a href="https://share.google/jbobJleO475vg9wHw" rel="noopener noreferrer" class="text-blue-400">Petunjuk Google Maps</a></div></section></main><footer class="border-t border-zinc-900 px-4 py-6 text-xs text-zinc-400"><div class="max-w-5xl mx-auto flex flex-wrap gap-4"><a href="/service-iphone-sangatta">Service iPhone Sangatta</a><a href="/ganti-lcd-sangatta">Ganti LCD HP Sangatta</a><a href="/restorasi-hp-sangatta">Restorasi Full Housing &amp; Backdoor</a><a href="/service-hp-android-sangatta">Service HP Android Sangatta</a><a href="/sparepart-hp-sangatta">Sparepart &amp; Parts HP Sangatta</a></div></footer></div></div>`;
+  return `<div id="root"><div class="min-h-screen bg-black text-zinc-100"><header class="border-b border-zinc-800 px-4 py-4"><div class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-4"><a href="/" class="font-bold text-white">Konter B-Cell Sangatta — Service HP &amp; Sparepart</a><nav aria-label="Navigasi Utama" class="flex flex-wrap gap-4 text-xs text-zinc-300"><a href="/">Beranda</a><a href="/harga">Layanan &amp; Biaya</a><a href="/sparepart-hp-sangatta">Sparepart</a><a href="/lacak-nota">Lacak Nota</a><a href="/panduan">Panduan HP</a><a href="/lokasi">Lokasi</a></nav></div></header><main class="max-w-4xl mx-auto px-4 py-10 space-y-6"><h1 class="text-3xl font-extrabold text-white">${escapeHtml(opts.heading)}</h1><p class="text-sm text-zinc-300 leading-relaxed">${escapeHtml(opts.summary)}</p>${highlightsHtml}${faqsHtml}<section aria-label="Kontak &amp; Lokasi Konter" class="border-t border-zinc-800 pt-6 text-xs text-zinc-400 space-y-2"><p><strong class="text-white">Konter B-Cell Sangatta</strong> — Jl. Margo Santoso 2 RT.41, Sangatta, Kab. Kutai Timur, Kalimantan Timur 75611. Buka Setiap Hari (Senin – Minggu) 08.00 – 22.00 WITA.</p><div class="flex flex-wrap gap-4"><a href="https://wa.me/6282259116538" rel="noopener noreferrer" class="text-emerald-400">WhatsApp Teknisi: 0822-5911-6538</a><a href="https://shopee.co.id/boroallocell" rel="noopener noreferrer" class="text-orange-400">Toko Shopee Sparepart: shopee.co.id/boroallocell</a><a href="https://share.google/jbobJleO475vg9wHw" rel="noopener noreferrer" class="text-blue-400">Petunjuk Google Maps</a></div></section></main><footer class="border-t border-zinc-900 px-4 py-6 text-xs text-zinc-400"><div class="max-w-5xl mx-auto flex flex-wrap gap-4"><a href="/service-iphone-sangatta">Service iPhone Sangatta</a><a href="/ganti-lcd-sangatta">Ganti LCD HP Sangatta</a><a href="/ganti-baterai-sangatta">Ganti Baterai iPhone Sangatta</a><a href="/restorasi-hp-sangatta">Restorasi Full Housing &amp; Backdoor</a><a href="/service-hp-android-sangatta">Service HP Android Sangatta</a><a href="/sparepart-hp-sangatta">Sparepart HP Sangatta</a></div></footer></div></div>`;
 }
 
 function extractHomeFaqs(html: string): StaticRouteFaq[] {

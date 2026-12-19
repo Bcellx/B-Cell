@@ -117,6 +117,7 @@ export default function App() {
           {currentPage === 'sparepart-hp' && <SparepartPage onNavigate={handleNavigate} />}
           {(currentPage === 'service-iphone' ||
             currentPage === 'ganti-lcd' ||
+            currentPage === 'ganti-baterai' ||
             currentPage === 'restorasi-hp' ||
             currentPage === 'service-android') && (
             <ServiceLandingPage serviceKey={currentPage} onNavigate={handleNavigate} />

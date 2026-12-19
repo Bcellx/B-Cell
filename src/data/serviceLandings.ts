@@ -3,6 +3,7 @@ import { PageRoute } from './seoRoutes';
 export type ServiceLandingKey =
   | 'service-iphone'
   | 'ganti-lcd'
+  | 'ganti-baterai'
   | 'restorasi-hp'
   | 'service-android';
 
@@ -63,10 +64,10 @@ export const SERVICE_LANDINGS: Record<ServiceLandingKey, ServiceLandingContent> 
         duration: 'Bisa Ditunggu',
       },
       {
-        title: 'Ganti Baterai iPhone Health 100%',
+        title: 'Ganti Baterai iPhone Sangatta (Health 100%)',
         detail:
-          'Mengatasi baterai iPhone cepat drop, status Service, suhu panas, atau baterai kembung mendorong layar. Pemasangan rapi lengkap dengan pull-tab perekat baru.',
-        duration: 'Bisa Ditunggu',
+          'Mengatasi baterai iPhone cepat drop, status Service di bawah 80%, suhu panas, atau baterai kembung mendorong layar. Pemasangan rapi lengkap dengan pull-tab perekat baru.',
+        duration: '±30 Menit (Bisa Ditunggu)',
       },
       {
         title: 'Ganti Backdoor Kaca & Restorasi Housing iPhone',
@@ -125,9 +126,104 @@ export const SERVICE_LANDINGS: Record<ServiceLandingKey, ServiceLandingContent> 
       },
     ],
     relatedLinks: [
+      { page: 'ganti-baterai', label: 'Ganti Baterai iPhone Sangatta', desc: 'Atasi baterai iPhone drop, health <80%, atau kembung (±30 menit).' },
       { page: 'ganti-lcd', label: 'Ganti LCD HP Sangatta', desc: 'Detail layanan ganti layar OEM & Original semua merek.' },
       { page: 'restorasi-hp', label: 'Restorasi Housing & Backdoor', desc: 'Segarkan bodi & kaca belakang iPhone jadi seperti baru.' },
-      { page: 'pricing', label: 'Cek Estimasi Biaya', desc: 'Konsultasikan langsung seri iPhone Anda ke teknisi via WA.' },
+    ],
+  },
+
+  'ganti-baterai': {
+    id: 'ganti-baterai',
+    badge: 'SPESIALIS GANTI BATERAI IPHONE & HP SANGATTA',
+    h1: 'Ganti Baterai iPhone Sangatta & HP Android — Health 100%',
+    subtitle:
+      'Baterai iPhone cepat habis, muncul peringatan Service, atau baterai Android kembung mendorong layar? Konter B-Cell (Jl. Margo Santoso 2 RT.41, Sangatta) melayani ganti baterai iPhone Sangatta & Android dalam ±30 menit dengan sel kobalt murni, uji arus cas, dan garansi toko 30 hari.',
+    waText:
+      'Halo Teknisi B-Cell Sangatta, saya mau tanya stok & biaya ganti baterai HP. Tipe HP & keluhannya:',
+    heroImage: '/images/diagnostics/diag-battery.jpg',
+    heroImageAlt: 'Ganti baterai iPhone Sangatta dan HP Android health 100 persen di Konter B-Cell',
+    supportedLabel: 'SERI IPHONE & ANDROID YANG DILAYANI',
+    supportedModels: [
+      'iPhone X / XR / XS / 11 Series',
+      'iPhone 12 / 13 / 14 / 15 / 16 Series',
+      'Samsung Galaxy A, M & S Series',
+      'Xiaomi, Redmi & POCO Series',
+      'Oppo, Vivo, Realme & Infinix',
+    ],
+    issuesHeading: 'Masalah Baterai iPhone & Android yang Kami Atasi',
+    issues: [
+      {
+        title: 'Ganti Baterai iPhone Health <80% & Status Service',
+        detail:
+          'Solusi iPhone boros baterai, persentase turun drastis, atau performa melambat akibat kesehatan baterai menurun. Menggunakan sel baterai high-density berkapasitas murni.',
+        duration: '±30 Menit',
+      },
+      {
+        title: 'Baterai Kembung Mendorong Layar / Backdoor',
+        detail:
+          'Pelepasan baterai kembung secara hati-hati tanpa merusak fleksibel LCD maupun motherboard, dilanjutkan pemasangan perekat pull-tab baru agar baterai kokoh di bodi.',
+        duration: '±30 Menit',
+      },
+      {
+        title: 'HP Mati Mendadak Padahal Persentase Masih 20–40%',
+        detail:
+          'Tanda kuat sel baterai sudah lemah atau drop tegangan saat beban tinggi (kamera/game). Kami ukur dulu arus mesinnya gratis Rp 0 untuk memastikan tidak ada short di PCB.',
+        duration: '±30 Menit',
+      },
+      {
+        title: 'Ganti Baterai Samsung, Xiaomi, Oppo, Vivo & Infinix',
+        detail:
+          'Tersedia baterai pengganti OEM & Original untuk berbagai seri Android populer agar suhu kembali adem, tahan seharian, dan tetap aman untuk fast charging.',
+        duration: '±30 Menit',
+      },
+      {
+        title: 'Uji Arus Pengisian & Pengecekan Port Cas',
+        detail:
+          'Setiap penggantian baterai disertai pengukuran ampere pengisian daya dan pemeriksaan konektor charger untuk memastikan pengisian cepat berjalan normal.',
+        duration: 'Termasuk QC',
+      },
+      {
+        title: 'Beli Baterai Saja (Sparepart) atau Sekalian Pasang',
+        detail:
+          'Ingin beli baterainya saja (eceran / rekan teknisi) atau order online via Shopee boroallocell? Kami juga melayani penjualan sparepart baterai HP Sangatta.',
+        duration: 'Ready / PO Cepat',
+      },
+    ],
+    highlights: [
+      {
+        title: 'Bisa Ditunggu ±30 Menit di Depan Meja Teknisi',
+        desc: 'Pengerjaan langsung tanpa menginap jika stok baterai ready—aman, transparan, dan data di HP tidak tersentuh sama sekali.',
+      },
+      {
+        title: 'Cek Arus Awal Rp 0 (Pastikan Bukan Short Mesin)',
+        desc: 'Sebelum ganti baterai, teknisi mengukur konsumsi arus untuk memastikan boros daya benar dari baterai, bukan kebocoran jalur IC.',
+      },
+      {
+        title: 'Garansi Toko Resmi 30 Hari',
+        desc: 'Setiap penggantian baterai di Konter B-Cell Sangatta disertai nota garansi toko 30 hari apabila baterai drop atau bermasalah di luar pemakaian tidak wajar.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Berapa lama proses ganti baterai iPhone di B-Cell Sangatta?',
+        answer:
+          'Jika stok baterai untuk seri iPhone Anda ready di konter Jl. Margo Santoso 2 RT.41, pengerjaan hanya sekitar 30 menit termasuk pelepasan aman, pemasangan pull-tab baru, dan uji arus pengisian.',
+      },
+      {
+        question: 'Apakah ganti baterai menghapus data foto atau perlu membuka kunci layar?',
+        answer:
+          'Tidak. Penggantian baterai tidak menyentuh memori penyimpanan, sehingga foto, WhatsApp, dan aplikasi mobile banking tetap 100% aman tanpa perlu memberikan PIN atau passcode.',
+      },
+      {
+        question: 'Bagaimana memastikan stok baterai untuk tipe HP saya ready sebelum datang?',
+        answer:
+          'Silakan kirim chat WhatsApp ke 0822-5911-6538 dengan menyebutkan seri iPhone atau tipe Android Anda. Kami akan langsung infokan ketersediaan stok hari ini beserta estimasi biayanya.',
+      },
+    ],
+    relatedLinks: [
+      { page: 'service-iphone', label: 'Service iPhone Sangatta', desc: 'Layanan lengkap iPhone: LCD OLED, backdoor kaca, kamera & IC.' },
+      { page: 'sparepart-hp', label: 'Sparepart HP Sangatta', desc: 'Beli baterai atau parts HP saja (konter & Shopee boroallocell).' },
+      { page: 'ganti-lcd', label: 'Ganti LCD HP Sangatta', desc: 'Penggantian layar pecah/bergaris untuk iPhone & Android.' },
     ],
   },
 

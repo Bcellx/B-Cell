@@ -196,11 +196,13 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             <span className="text-zinc-700">·</span>
             <a href={ROUTE_SEO['ganti-lcd'].path} onClick={(e) => handleNav(e, 'ganti-lcd')} className="hover:text-blue-400 transition">Ganti LCD HP Sangatta</a>
             <span className="text-zinc-700">·</span>
+            <a href={ROUTE_SEO['ganti-baterai'].path} onClick={(e) => handleNav(e, 'ganti-baterai')} className="hover:text-blue-400 transition">Ganti Baterai iPhone Sangatta</a>
+            <span className="text-zinc-700">·</span>
             <a href={ROUTE_SEO['restorasi-hp'].path} onClick={(e) => handleNav(e, 'restorasi-hp')} className="hover:text-blue-400 transition">Restorasi Full Housing &amp; Backdoor</a>
             <span className="text-zinc-700">·</span>
             <a href={ROUTE_SEO['service-android'].path} onClick={(e) => handleNav(e, 'service-android')} className="hover:text-blue-400 transition">Service HP Android Sangatta</a>
             <span className="text-zinc-700">·</span>
-            <a href={ROUTE_SEO['sparepart-hp'].path} onClick={(e) => handleNav(e, 'sparepart-hp')} className="hover:text-blue-400 transition">Jual Sparepart &amp; Parts HP Sangatta</a>
+            <a href={ROUTE_SEO['sparepart-hp'].path} onClick={(e) => handleNav(e, 'sparepart-hp')} className="hover:text-blue-400 transition">Sparepart HP Sangatta</a>
           </div>
         </div>
 

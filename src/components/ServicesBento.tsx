@@ -92,6 +92,8 @@ export const ServicesBento: React.FC<ServicesBentoProps> = ({ onNavigate }) => {
                 const detailRoute: PageRoute | null =
                   svc.id === 'lcd-replacement'
                     ? 'ganti-lcd'
+                    : svc.id === 'battery-replacement'
+                    ? 'ganti-baterai'
                     : svc.id === 'full-housing-restoration'
                     ? 'restorasi-hp'
                     : svc.id === 'ic-motherboard-repair'
@@ -133,9 +135,10 @@ export const ServicesBento: React.FC<ServicesBentoProps> = ({ onNavigate }) => {
           [
             { page: 'service-iphone', label: 'Service iPhone Sangatta' },
             { page: 'ganti-lcd', label: 'Ganti LCD HP Sangatta' },
+            { page: 'ganti-baterai', label: 'Ganti Baterai iPhone & HP Sangatta' },
             { page: 'restorasi-hp', label: 'Restorasi Frame & Backdoor' },
-            { page: 'service-android', label: 'Service Samsung, Xiaomi, Oppo & Vivo' },
-            { page: 'sparepart-hp', label: 'Jual Sparepart & Parts HP Sangatta' },
+            { page: 'service-android', label: 'Service HP Android Sangatta' },
+            { page: 'sparepart-hp', label: 'Sparepart HP Sangatta' },
           ] as { page: PageRoute; label: string }[]
         ).map((link) => (
           <a

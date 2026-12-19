@@ -233,16 +233,16 @@ export const SparepartPage: React.FC<SparepartPageProps> = ({ onNavigate }) => {
           <div className="lg:col-span-7 space-y-5">
             <div className="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/25 text-blue-400 text-xs font-mono font-medium">
               <Package className="w-3.5 h-3.5" />
-              <span>PENJUALAN SPAREPART &amp; PARTS SERVICE HP SANGATTA</span>
+              <span>JUAL SPAREPART HP SANGATTA · PARTS SERVICE</span>
             </div>
 
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-[1.15]">
-              Sparepart &amp; Parts Service HP Sangatta — OEM &amp; Original
+              Jual Sparepart HP Sangatta — Parts Service OEM &amp; Original
             </h1>
 
             <p className="text-zinc-300 text-sm sm:text-base leading-relaxed">
-              Suku cadang service HP lengkap untuk <strong className="text-white">pengguna umum (eceran)</strong> maupun{' '}
-              <strong className="text-white">rekan teknisi konter</strong> di Sangatta &amp; Kutai Timur. Bisa ambil langsung di konter, sekalian dipasang rapi bergaransi, atau order online via toko Shopee resmi kami di{' '}
+              Pusat penjualan <strong className="text-white">sparepart HP Sangatta</strong> lengkap untuk <strong className="text-white">pengguna umum (eceran)</strong> maupun{' '}
+              <strong className="text-white">rekan teknisi konter</strong> di Sangatta Utara, Sangatta Selatan, &amp; Kutai Timur. Bisa ambil langsung di konter, sekalian dipasang rapi bergaransi, atau order online via toko Shopee resmi kami di{' '}
               <strong className="text-orange-400">shopee.co.id/{STORE_CONFIG.shopeeHandle}</strong>.
             </p>
 
