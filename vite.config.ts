@@ -214,6 +214,61 @@ const escapeHtml = (value: string) =>
     .replaceAll('<', '&lt;')
     .replaceAll('>', '&gt;');
 
+const HOME_HIGHLIGHTS: string[] = [
+  'Ganti LCD & Touchscreen OEM/Original iPhone & Android (±30–60 Menit)',
+  'Ganti Baterai Health 100% & Port Cas Type-C/Lightning (±30–45 Menit)',
+  'Service Mesin IC Mati Total, Short & Dekontaminasi HP Masuk Air',
+  'Restorasi Full Housing, Ganti Frame Tengah, Bezel & Backdoor Seperti Baru',
+  'Penjualan Sparepart & Parts Service HP Sangatta (Eceran, Teknisi & Shopee boroallocell)',
+  'Terima / Beli HP Rusak & Minus Sangatta Langsung Cair Tunai / Transfer',
+];
+
+function renderStaticShell(opts: {
+  heading: string;
+  summary: string;
+  highlights?: string[];
+  faqs?: StaticRouteFaq[];
+}): string {
+  const highlightsHtml =
+    opts.highlights && opts.highlights.length > 0
+      ? `<section aria-label="Ringkasan Layanan" class="space-y-2"><h2 class="text-lg font-bold text-white">Layanan &amp; Sparepart Konter B-Cell Sangatta</h2><ul class="list-disc pl-5 space-y-1 text-sm text-zinc-300">${opts.highlights
+          .map((item) => `<li>${escapeHtml(item)}</li>`)
+          .join('')}</ul></section>`
+      : '';
+
+  const faqsHtml =
+    opts.faqs && opts.faqs.length > 0
+      ? `<section aria-label="Pertanyaan Umum" class="space-y-3"><h2 class="text-lg font-bold text-white">Pertanyaan Umum</h2>${opts.faqs
+          .map(
+            (faq) =>
+              `<article class="space-y-1"><h3 class="text-sm font-semibold text-white">${escapeHtml(faq.question)}</h3><p class="text-xs text-zinc-400">${escapeHtml(faq.answer)}</p></article>`
+          )
+          .join('')}</section>`
+      : '';
+
+  return `<div id="root"><div class="min-h-screen bg-black text-zinc-100"><header class="border-b border-zinc-800 px-4 py-4"><div class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-4"><a href="/" class="font-bold text-white">Konter B-Cell Sangatta — Service HP &amp; Sparepart</a><nav aria-label="Navigasi Utama" class="flex flex-wrap gap-4 text-xs text-zinc-300"><a href="/">Beranda</a><a href="/harga">Layanan &amp; Biaya</a><a href="/sparepart-hp-sangatta">Sparepart</a><a href="/lacak-nota">Lacak Nota</a><a href="/panduan">Panduan HP</a><a href="/lokasi">Lokasi</a></nav></div></header><main class="max-w-4xl mx-auto px-4 py-10 space-y-6"><h1 class="text-3xl font-extrabold text-white">${escapeHtml(opts.heading)}</h1><p class="text-sm text-zinc-300 leading-relaxed">${escapeHtml(opts.summary)}</p>${highlightsHtml}${faqsHtml}<section aria-label="Kontak &amp; Lokasi Konter" class="border-t border-zinc-800 pt-6 text-xs text-zinc-400 space-y-2"><p><strong class="text-white">Konter B-Cell Sangatta</strong> — Jl. Margo Santoso 2 RT.41, Sangatta, Kab. Kutai Timur, Kalimantan Timur 75611. Buka Setiap Hari (Senin – Minggu) 08.00 – 22.00 WITA.</p><div class="flex flex-wrap gap-4"><a href="https://wa.me/6282259116538" rel="noopener noreferrer" class="text-emerald-400">WhatsApp Teknisi: 0822-5911-6538</a><a href="https://shopee.co.id/boroallocell" rel="noopener noreferrer" class="text-orange-400">Toko Shopee Sparepart: shopee.co.id/boroallocell</a><a href="https://share.google/jbobJleO475vg9wHw" rel="noopener noreferrer" class="text-blue-400">Petunjuk Google Maps</a></div></section></main><footer class="border-t border-zinc-900 px-4 py-6 text-xs text-zinc-400"><div class="max-w-5xl mx-auto flex flex-wrap gap-4"><a href="/service-iphone-sangatta">Service iPhone Sangatta</a><a href="/ganti-lcd-sangatta">Ganti LCD HP Sangatta</a><a href="/restorasi-hp-sangatta">Restorasi Full Housing &amp; Backdoor</a><a href="/service-hp-android-sangatta">Service HP Android Sangatta</a><a href="/sparepart-hp-sangatta">Sparepart &amp; Parts HP Sangatta</a></div></footer></div></div>`;
+}
+
+function extractHomeFaqs(html: string): StaticRouteFaq[] {
+  const match = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+  if (!match) return [];
+  try {
+    const parsed = JSON.parse(match[1]);
+    const faqNode = Array.isArray(parsed['@graph'])
+      ? parsed['@graph'].find((n: { '@type'?: string }) => n['@type'] === 'FAQPage')
+      : null;
+    if (!faqNode || !Array.isArray(faqNode.mainEntity)) return [];
+    return faqNode.mainEntity.map(
+      (item: { name?: string; acceptedAnswer?: { text?: string } }) => ({
+        question: item.name || '',
+        answer: item.acceptedAnswer?.text || '',
+      })
+    );
+  } catch {
+    return [];
+  }
+}
+
 function seoStaticRoutesPlugin(): Plugin {
   let outDir = 'dist';
 
@@ -281,11 +336,26 @@ function seoStaticRoutesPlugin(): Plugin {
           }
         );
 
+      // 1. Pre-render semantic static HTML shell inside #root for HomePage (dist/index.html)
+      const homeFaqs = extractHomeFaqs(baseHtml);
+      const homeHtml = baseHtml.replace(
+        '<div id="root"></div>',
+        renderStaticShell({
+          heading: 'Service HP Sangatta Express. Dikerjakan di Depan Mata Anda.',
+          summary:
+            'Spesialis ganti LCD, baterai, mati total, kena air, serta penjualan sparepart & parts service HP untuk iPhone dan Android di Jl. Margo Santoso 2 RT.41, Sangatta. Pengecekan awal Rp 0 (Gratis), estimasi biaya disepakati di awal, dan bergaransi toko resmi hingga 30 hari.',
+          highlights: HOME_HIGHLIGHTS,
+          faqs: homeFaqs,
+        })
+      );
+      fs.writeFileSync(indexHtmlPath, homeHtml, 'utf-8');
+
+      // 2. Pre-render semantic static HTML shell + route-specific meta & JSON-LD for all 9 sub-pages
       for (const route of STATIC_ROUTES) {
         const escapedTitle = escapeHtml(route.title);
         const escapedDesc = escapeHtml(route.description);
 
-        let routeHtml = customizeSchema(baseHtml, route)
+        const routeHtml = customizeSchema(baseHtml, route)
           .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapedTitle}</title>`)
           .replace(
             /<meta name="description" content="[^"]*"\s*\/>/,
@@ -317,7 +387,11 @@ function seoStaticRoutesPlugin(): Plugin {
           )
           .replace(
             '<div id="root"></div>',
-            `<div id="root"></div>\n    <noscript><main><h1>${escapeHtml(route.heading)}</h1><p>${escapeHtml(route.summary)}</p></main></noscript>`
+            renderStaticShell({
+              heading: route.heading,
+              summary: route.summary,
+              faqs: route.faqs,
+            })
           );
 
         const targetDir = path.join(distPath, route.slug);
