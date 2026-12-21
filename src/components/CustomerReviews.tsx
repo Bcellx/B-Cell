@@ -50,13 +50,15 @@ export const CustomerReviews: React.FC = () => {
                 {rev.verified && (
                   <span className="text-[10px] text-emerald-400 font-mono flex items-center gap-1">
                     <CheckCircle2 className="w-3 h-3" />
-                    <span>Pelanggan Konter</span>
+                    <span>Google Maps</span>
                   </span>
                 )}
               </div>
-              <div className="text-[10px] text-blue-400 mt-2 font-mono">
-                Pengerjaan: {rev.repairType}
-              </div>
+              {rev.repairType && (
+                <div className="text-[10px] text-blue-400 mt-2 font-mono">
+                  {rev.repairType}
+                </div>
+              )}
             </div>
           </div>
         ))}
@@ -70,10 +72,10 @@ export const CustomerReviews: React.FC = () => {
           </div>
           <div>
             <h3 className="text-sm sm:text-base font-bold text-white">
-              Cek Ulasan &amp; Rating Asli Konter B-Cell di Google Maps
+              Cek Ulasan &amp; Rating Asli B-Cell Service HP &amp; iPhone di Google Maps
             </h3>
             <p className="text-xs text-zinc-400 mt-1 leading-relaxed max-w-xl">
-              Ingin melihat bukti penilaian pelanggan secara langsung? Lihat profil resmi Google Maps Konter B-Cell Sangatta atau bagikan pengalaman servis Anda.
+              Kutipan di atas diambil langsung dari ulasan pelanggan asli di Google Maps. Lihat seluruh rating &amp; ulasan terbaru kami, atau bagikan pengalaman servis Anda.
             </p>
           </div>
         </div>

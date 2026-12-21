@@ -48,32 +48,32 @@ export const FAQS_DATA: FaqItem[] = [
 export const REVIEWS_DATA: TestimonialItem[] = [
   {
     id: 'rev-1',
-    customerName: 'Rian Pratama',
-    device: 'iPhone 13 Pro',
-    repairType: 'Ganti Layar OLED Presisi',
+    customerName: 'Mirawati banne',
+    device: 'Ulasan Google Maps',
+    repairType: 'Waktu tunggu: 0–1 jam',
     rating: 5,
-    date: 'November 2026 · Sangatta Utara',
-    comment: 'Pelayanan terbaik di Sangatta! Ganti LCD iPhone 13 Pro bisa ditunggu di konter B-Cell Jl. Margo Santoso 2. Layar mulus jernih dan bergaransi nota resmi toko.',
+    date: 'Desember 2026',
+    comment: 'Mantap, jujur dan amanah. Pengerjaannya jga cepat dan bergaransi🙏',
     verified: true
   },
   {
     id: 'rev-2',
-    customerName: 'Novita Sari',
-    device: 'Samsung Galaxy A53 5G',
-    repairType: 'Service IC Cas & Ganti Baterai',
+    customerName: 'Priskila Cici',
+    device: 'Ulasan Google Maps',
+    repairType: '',
     rating: 5,
-    date: 'Oktober 2026 · Teluk Lingga',
-    comment: 'HP tiba-tiba gak bisa dicas pas lagi kerja shift. Dibawa ke B-Cell langsung dicek teliti di depan mata, ternyata cuma jalur konektor flex. Murah, jujur, gak diada-adain kerusakannya.',
+    date: 'November 2026',
+    comment: 'Admin fast respon , pelayanan sat-set , barang aman 👍',
     verified: true
   },
   {
     id: 'rev-3',
-    customerName: 'Fajar Nugroho',
-    device: 'Redmi Note 12 Pro',
-    repairType: 'Pembersihan Masuk Air + Ganti Speaker',
+    customerName: 'Hendrik Sandang012',
+    device: 'Ulasan Google Maps',
+    repairType: '',
     rating: 5,
-    date: 'Oktober 2026 · Swarga Bara',
-    comment: 'HP sempat tercebur parah pas hujan lebat di Sangatta. Dibawa ke B-Cell langsung dibongkar dan dibersihkan korosinya pakai cairan kimia khusus PCB, Alhamdulillah HP normal lagi dan data aman semua!',
+    date: 'November 2026',
+    comment: 'Pengerjaan rapi & bisa ditunggu',
     verified: true
   }
 ];
