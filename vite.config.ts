@@ -21,6 +21,7 @@ interface StaticRouteSeo {
     name: string;
     serviceType: string;
   };
+  highlightsTitle?: string;
   highlights?: string[];
   faqs?: StaticRouteFaq[];
 }
@@ -36,6 +37,16 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
     summary:
       'Konsultasikan estimasi biaya ganti LCD, baterai, perbaikan mesin IC mati total, restorasi full housing (frame & backdoor), serta layanan terima/beli HP rusak di Jl. Margo Santoso 2 RT.41, Sangatta.',
     breadcrumbName: 'Layanan & Biaya',
+    highlightsTitle: 'Daftar Layanan Perbaikan & Estimasi Konter B-Cell',
+    highlights: [
+      'Ganti Layar LCD & Touchscreen OEM/Original (garansi s/d 30 hari, bisa ditunggu)',
+      'Ganti Baterai Health 100% untuk iPhone & Android (garansi 30 hari)',
+      'Perbaikan Mesin IC Mati Total / Konslet (cek arus awal gratis Rp 0)',
+      'Pembersihan Korosi HP Tercebur Air (ultrasonic PCB cleaning)',
+      'Ganti Konektor Charger Type-C/Lightning, Kamera, Speaker & Mic',
+      'Restorasi Full Housing, Ganti Frame, Bezel & Backdoor tanpa hapus data',
+      'Terima / Beli HP Rusak & Minus Sangatta (bebas kunci akun, cair tunai/transfer)',
+    ],
   },
   {
     slug: 'lacak-nota',
@@ -47,6 +58,14 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
     summary:
       'Pantau progres servis smartphone Anda secara langsung menggunakan nomor nota servis resmi Konter B-Cell Sangatta.',
     breadcrumbName: 'Lacak Nota',
+    highlightsTitle: 'Tahapan Status Pengerjaan Nota Servis',
+    highlights: [
+      'Pengecekan Awal: diagnosa fisik & uji multimeter di meja teknisi',
+      'Pengerjaan: pembongkaran & pemasangan suku cadang presisi',
+      'Quality Control: uji fungsi layar, arus cas, kamera, speaker & sinyal',
+      'Siap Diambil: unit selesai di konter Jl. Margo Santoso 2 RT.41, Sangatta Utara',
+      'Fitur pelacakan real-time sedang dalam integrasi sistem internal; konfirmasi cepat via WA 0822-5911-6538',
+    ],
   },
   {
     slug: 'panduan',
@@ -58,6 +77,14 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
     summary:
       'Panduan pertolongan pertama saat HP tercebur air, overheat, atau mati mendadak, beserta syarat & masa berlaku garansi resmi toko hingga 30 hari.',
     breadcrumbName: 'Panduan HP',
+    highlightsTitle: 'Ringkasan Panduan Darurat & SOP Garansi',
+    highlights: [
+      'Segera matikan HP setelah terkena air dan jangan dicolok ke charger agar tidak short',
+      'Simpan kartu SIM & hindari memanaskan HP dengan hair dryer berlebih',
+      'Kasus ringan masuk air bisa ditunggu; jika masuk area mesin/PCB butuh waktu lebih lama',
+      'Simulator diagnosa interaktif: LCD, Baterai Kembung, Mati Total, Kamera & Masuk Air',
+      'Kebijakan garansi resmi toko hingga 30 hari dengan nota fisik/digital',
+    ],
   },
   {
     slug: 'lokasi',
@@ -69,6 +96,14 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
     summary:
       'Pusat service HP Sangatta Utara di Jl. Margo Santoso 2 RT.41 yang juga melayani service HP Sangatta Selatan, Swarga Bara, Teluk Lingga, dan Singa Gembara via kunjungan langsung maupun antar-jemput. Buka setiap hari pukul 08.00–22.00 WITA.',
     breadcrumbName: 'Lokasi',
+    highlightsTitle: 'Akses & Jangkauan Wilayah Layanan',
+    highlights: [
+      'Alamat Lengkap: Jl. Margo Santoso 2 RT.41, Sangatta Utara, Kutai Timur, Kalimantan Timur 75683',
+      'Jam Buka Setiap Hari (Senin – Minggu & Hari Libur): 08.00 – 22.00 WITA',
+      'Area Service HP Sangatta Utara: dekat Swarga Bara, Teluk Lingga, Singa Gembara & Kanal 1–3',
+      'Area Service HP Sangatta Selatan: cek stok via WA sebelum datang atau gunakan layanan antar-jemput',
+      'Luar Sangatta (Bengalon, Rantau Pulung & Kutai Timur): kiriman travel atau order sparepart via Shopee boroallocell',
+    ],
   },
   {
     slug: 'service-iphone-sangatta',
@@ -84,6 +119,7 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
       name: 'Service iPhone Sangatta Express — Konter B-Cell',
       serviceType: 'Service iPhone Sangatta',
     },
+    highlightsTitle: 'Cakupan Service & Servis iPhone Sangatta',
     highlights: [
       'Seri Didukung: iPhone X / XR / XS, iPhone 11, iPhone 12, iPhone 13 / 13 Pro / Pro Max, iPhone 14, iPhone 15 & iPhone 16 Series',
       'Ganti LCD iPhone Sangatta (OLED garis hijau/putih, pecah, blank) dengan pemindahan data True Tone',
@@ -123,6 +159,14 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
       name: 'Jasa Ganti LCD & Touchscreen HP Sangatta — Konter B-Cell',
       serviceType: 'Ganti LCD HP Sangatta',
     },
+    highlightsTitle: 'Pilihan Layanan Ganti LCD & Layar HP Sangatta',
+    highlights: [
+      'Layar pecah, retak kaca, atau touchscreen tidak merespons (ghost touch)',
+      'Layar bergaris hijau/putih OLED, tompel tinta hitam, atau blank gelap',
+      'Merek didukung: iPhone, Samsung, Xiaomi/Redmi/POCO, Oppo, Vivo, Realme & Infinix',
+      'Pemasangan rapi anti-renggang lengkap dengan pembersihan bezel & lem sealant baru',
+      'Stok ready umumnya selesai ±30–60 menit tanpa menghapus data, garansi s/d 30 hari',
+    ],
     faqs: [
       {
         question: 'Berapa lama proses ganti LCD HP di Konter B-Cell Sangatta?',
@@ -155,6 +199,14 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
       name: 'Jasa Ganti Baterai iPhone Sangatta & HP Android — Konter B-Cell',
       serviceType: 'Ganti Baterai iPhone Sangatta',
     },
+    highlightsTitle: 'Cakupan Ganti Baterai iPhone & Android',
+    highlights: [
+      'Ganti Baterai iPhone X / XR / XS / 11 / 12 / 13 / 14 / 15 / 16 Series (Health 100%)',
+      'Atasi baterai kembung mendorong layar / backdoor & HP mati mendadak di 20–40%',
+      'Ganti baterai HP Android: Samsung, Xiaomi/Redmi/POCO, Oppo, Vivo, Realme & Infinix',
+      'Pengerjaan ±30 menit lengkap dengan perekat pull-tab baru & uji arus pengisian',
+      'Cek arus awal gratis Rp 0 (pastikan bukan short mesin) & garansi toko 30 hari',
+    ],
     faqs: [
       {
         question: 'Berapa lama proses ganti baterai iPhone di B-Cell Sangatta?',
@@ -187,6 +239,14 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
       name: 'Restorasi Full Housing, Ganti Frame & Backdoor HP Sangatta — Konter B-Cell',
       serviceType: 'Restorasi HP Sangatta',
     },
+    highlightsTitle: 'Layanan Restorasi Bodi & Housing HP',
+    highlights: [
+      'Ganti full housing, tulang frame tengah bengkok/penyok & bezel lecet parah',
+      'Ganti backdoor kaca / plastik pecah & kaca pelindung lensa kamera',
+      'Mesin, IMEI, sinyal, kamera, dan seluruh data asli tetap 100% utuh',
+      'Melayani iPhone & berbagai seri Android populer (Samsung, Xiaomi, Oppo, Vivo, Realme, Infinix)',
+      'Estimasi pengerjaan 1–3 jam (stok ready / bisa pesan PO warna & tipe tertentu)',
+    ],
     faqs: [
       {
         question: 'Berapa lama pengerjaan restorasi full housing di B-Cell Sangatta?',
@@ -219,6 +279,14 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
       name: 'Service HP Android Sangatta (Samsung, Xiaomi, Oppo, Vivo, Infinix) — Konter B-Cell',
       serviceType: 'Service HP Android Sangatta',
     },
+    highlightsTitle: 'Kendala HP Android yang Paling Sering Ditangani',
+    highlights: [
+      'HP tidak bisa dicas, port Type-C longgar, atau fast charging tidak aktif',
+      'Ganti LCD AMOLED/IPS pecah/bergaris & baterai drop atau kembung',
+      'Service Android mati total, short IC Power, IC Cas & CPU reballing',
+      'Bootloop mentok logo, gagal update sistem & lupa pola/FRP (wajib bukti kepemilikan)',
+      'Kamera buram, speaker kresek, mic mati & penanganan HP kemasukan air',
+    ],
     faqs: [
       {
         question: 'Apakah B-Cell Sangatta melayani service Samsung, Xiaomi, Oppo, Vivo, dan Infinix?',
@@ -251,6 +319,15 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
       name: 'Penjualan Sparepart HP Sangatta & Parts Service OEM/Original — Konter B-Cell',
       serviceType: 'Sparepart HP Sangatta',
     },
+    highlightsTitle: 'Kategori Sparepart & Parts Service HP Tersedia',
+    highlights: [
+      'Panel LCD & Touchscreen Fullset (OEM Presisi, Incell/OLED, Original)',
+      'Baterai HP High-Density Pure Cell untuk iPhone & Android',
+      'Board Cas (Sub-Board), Port Type-C / Lightning, Fleksibel On/Off & Mainboard',
+      'Full Housing, Frame Tengah, Bezel, Backdoor & Kaca Lensa Kamera',
+      'Modul Kamera, Speaker Buzzer, Earpiece, Mic, IC Mesin & Bahan Servis',
+      'Bisa beli part saja (eceran/teknisi), sekalian pasang, atau order online via Shopee boroallocell',
+    ],
     faqs: [
       {
         question: 'Apakah di Konter B-Cell Sangatta bisa beli sparepart / parts HP saja tanpa pasang?',
@@ -290,12 +367,15 @@ const HOME_HIGHLIGHTS: string[] = [
 function renderStaticShell(opts: {
   heading: string;
   summary: string;
+  highlightsTitle?: string;
   highlights?: string[];
   faqs?: StaticRouteFaq[];
 }): string {
   const highlightsHtml =
     opts.highlights && opts.highlights.length > 0
-      ? `<section aria-label="Ringkasan Layanan" class="space-y-2"><h2 class="text-lg font-bold text-white">Layanan &amp; Sparepart Konter B-Cell Sangatta</h2><ul class="list-disc pl-5 space-y-1 text-sm text-zinc-300">${opts.highlights
+      ? `<section aria-label="Ringkasan Layanan" class="space-y-2"><h2 class="text-lg font-bold text-white">${escapeHtml(
+          opts.highlightsTitle || 'Layanan & Sparepart Konter B-Cell Sangatta'
+        )}</h2><ul class="list-disc pl-5 space-y-1 text-sm text-zinc-300">${opts.highlights
           .map((item) => `<li>${escapeHtml(item)}</li>`)
           .join('')}</ul></section>`
       : '';
@@ -473,6 +553,7 @@ function seoStaticRoutesPlugin(): Plugin {
             renderStaticShell({
               heading: route.heading,
               summary: route.summary,
+              highlightsTitle: route.highlightsTitle,
               highlights: route.highlights,
               faqs: route.faqs,
             })
