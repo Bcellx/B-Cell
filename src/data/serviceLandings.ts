@@ -18,6 +18,14 @@ export interface ServiceLandingFaq {
   answer: string;
 }
 
+export interface ServiceEstimateRow {
+  label: string;
+  estimate: string;
+  duration: string;
+  warranty: string;
+  note: string;
+}
+
 export interface ServiceLandingContent {
   id: ServiceLandingKey;
   badge: string;
@@ -30,6 +38,9 @@ export interface ServiceLandingContent {
   supportedModels: string[];
   issuesHeading: string;
   issues: ServiceLandingIssue[];
+  estimateHeading?: string;
+  estimateDisclaimer?: string;
+  estimateRows?: ServiceEstimateRow[];
   highlights: { title: string; desc: string }[];
   faqs: ServiceLandingFaq[];
   relatedLinks: { page: PageRoute; label: string; desc: string }[];
@@ -92,6 +103,53 @@ export const SERVICE_LANDINGS: Record<ServiceLandingKey, ServiceLandingContent> 
         detail:
           'Pembersihan kimiawi PCB anti-korosi. Kasus ringan bisa ditunggu; jika cairan sudah masuk ke area mesin/motherboard membutuhkan waktu lebih lama untuk pengeringan dan cek jalur.',
         duration: 'Ringan: Ditunggu · Mesin: Lebih Lama',
+      },
+    ],
+    estimateHeading: 'Estimasi Biaya Service iPhone Sangatta (Mulai Dari)',
+    estimateDisclaimer:
+      'Nominal berikut adalah tarif awal sesuai tipe & pilihan grade part (OEM/Original). Cek kerusakan awal Rp 0 — biaya final selalu disepakati bersama via WhatsApp atau di meja teknisi sebelum pembongkaran.',
+    estimateRows: [
+      {
+        label: 'Ganti Baterai iPhone (Health 100%)',
+        estimate: 'Mulai Rp 175.000',
+        duration: '±30 Menit',
+        warranty: '30 Hari',
+        note: 'Menyesuaikan seri iPhone (X–16) & pilihan kualitas OEM/Original',
+      },
+      {
+        label: 'Ganti LCD OLED iPhone (True Tone Aman)',
+        estimate: 'Mulai Rp 350.000',
+        duration: '±30–60 Menit',
+        warranty: 's/d 30 Hari',
+        note: 'Tersedia opsi OEM presisi hingga Original/OLED dengan uji Face ID',
+      },
+      {
+        label: 'Ganti Port Cas Lightning / Type-C Flex',
+        estimate: 'Mulai Rp 150.000',
+        duration: '±30–45 Menit',
+        warranty: '30 Hari',
+        note: 'Pembersihan debu lubang charger gratis bila hanya kotor tersumbat',
+      },
+      {
+        label: 'Ganti Kaca Lensa / Modul Kamera iPhone',
+        estimate: 'Mulai Rp 200.000',
+        duration: '±30–60 Menit',
+        warranty: 's/d 30 Hari',
+        note: 'Atasi kamera belakang bergetar (OIS), blur, atau kaca lensa retak',
+      },
+      {
+        label: 'Ganti Backdoor Kaca & Restorasi Housing',
+        estimate: 'Mulai Rp 350.000',
+        duration: '1–3 Jam (Ready / PO)',
+        warranty: 'Garansi Presisi & Fungsi',
+        note: 'Mesin, Face ID & seluruh data foto tetap utuh tanpa reset',
+      },
+      {
+        label: 'Service Mesin IC, Baseband & Mati Total',
+        estimate: 'Mulai Rp 450.000',
+        duration: '1–3 Jam / Sesuai Kondisi',
+        warranty: 's/d 30 Hari',
+        note: 'Cek arus awal dengan power supply gratis Rp 0',
       },
     ],
     highlights: [
@@ -271,6 +329,39 @@ export const SERVICE_LANDINGS: Record<ServiceLandingKey, ServiceLandingContent> 
         detail:
           'Pengecekan gratis Rp 0 untuk memastikan apakah kendala hanya pada panel LCD/fleksibel longgar atau jalur lampu backlight di mesin.',
         duration: 'Cek Gratis · Bisa Ditunggu',
+      },
+    ],
+    estimateHeading: 'Estimasi Biaya & Prosedur Ganti LCD HP Sangatta',
+    estimateDisclaimer:
+      'Tarif mulai dari di bawah mengikuti seri HP dan grade layar yang Anda pilih. Teknisi selalu membersihkan sisa lem & pecahan kaca bezel lalu menguji sentuhan bersama Anda sebelum pengeleman permanen.',
+    estimateRows: [
+      {
+        label: 'Ganti LCD HP Android (Xiaomi, Oppo, Vivo, Realme, Infinix)',
+        estimate: 'Mulai Rp 150.000',
+        duration: '±30–60 Menit',
+        warranty: 's/d 30 Hari',
+        note: 'Pilihan OEM presisi hingga Original dengan lem seal frame rapi',
+      },
+      {
+        label: 'Ganti LCD Samsung Galaxy (IPS / Super AMOLED)',
+        estimate: 'Mulai Rp 150.000',
+        duration: '±30–60 Menit',
+        warranty: 's/d 30 Hari',
+        note: 'Tergantung seri (A/M/S/Note) & jenis panel layar (IPS/AMOLED)',
+      },
+      {
+        label: 'Ganti LCD OLED iPhone (X s/d 16 Series)',
+        estimate: 'Mulai Rp 350.000',
+        duration: '±30–60 Menit',
+        warranty: 's/d 30 Hari',
+        note: 'Pemindahan data True Tone, uji Face ID & sensor jarak tetap normal',
+      },
+      {
+        label: 'Beli Panel LCD Saja (Eceran / Rekan Teknisi)',
+        estimate: 'Cek Stok & Harga WA',
+        duration: 'Ambil Konter / Shopee',
+        warranty: 'Garansi Tes Segel Utuh',
+        note: 'Tersedia di menu Sparepart HP Sangatta (konter & Shopee)',
       },
     ],
     highlights: [

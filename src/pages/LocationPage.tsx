@@ -12,13 +12,13 @@ export const LocationPage: React.FC = () => {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center mb-8">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-mono font-medium mb-4">
           <MapPin className="w-3.5 h-3.5" />
-          <span>LOKASI RESMI KONTER B-CELL SANGATTA</span>
+          <span>KONTER HP SANGATTA · LOKASI RESMI B-CELL</span>
         </div>
         <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-4">
-          Lokasi Service HP Sangatta Utara &amp; Selatan — Konter B-Cell
+          Lokasi Konter HP Sangatta Utara &amp; Selatan — B-Cell
         </h1>
         <p className="text-zinc-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-          Pusat <strong className="text-zinc-200">service HP Sangatta Utara</strong> (berlokasi di Jl. Margo Santoso 2 RT.41) yang juga melayani <strong className="text-zinc-200">service HP Sangatta Selatan</strong>, Teluk Lingga, Swarga Bara, dan Singa Gembara via kunjungan langsung maupun antar-jemput. Buka setiap hari 08.00 – 22.00 WITA.
+          Pusat <strong className="text-zinc-200">service HP Sangatta Utara</strong> (berlokasi di Jl. Margo Santoso 2 RT.41) yang juga melayani <strong className="text-zinc-200">service HP Sangatta Selatan</strong>, Teluk Lingga, Swarga Bara, dan Singa Gembara via kunjungan langsung maupun antar-jemput. Buka setiap hari 08.00 – 22.00 WITA, cek kerusakan awal Rp 0.
         </p>
       </div>
 

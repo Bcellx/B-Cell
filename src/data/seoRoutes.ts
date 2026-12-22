@@ -33,9 +33,9 @@ export const ROUTE_SEO: Record<PageRoute, RouteSeoMeta> = {
   pricing: {
     id: 'pricing',
     path: '/harga',
-    title: 'Layanan & Estimasi Biaya Service HP Sangatta — Konter B-Cell',
+    title: 'Harga & Estimasi Biaya Service HP Sangatta — Konter B-Cell',
     description:
-      'Estimasi biaya ganti LCD, baterai, IC mati total, restorasi frame/backdoor, dan terima HP rusak di Konter B-Cell Sangatta. Cek awal 100% GRATIS!',
+      'Estimasi biaya service HP Sangatta: software mulai Rp 75rb, port cas Rp 85rb, baterai Rp 100rb & LCD Rp 150rb. Cek awal Rp 0, garansi s/d 30 hari di B-Cell!',
     canonical: `${SITE_URL}/harga`,
   },
   tracking: {
@@ -57,25 +57,25 @@ export const ROUTE_SEO: Record<PageRoute, RouteSeoMeta> = {
   location: {
     id: 'location',
     path: '/lokasi',
-    title: 'Lokasi Service HP Sangatta Utara & Selatan — Konter B-Cell',
+    title: 'Konter HP Sangatta (Buka s/d 22.00 WITA) — Lokasi B-Cell',
     description:
-      'Konter service HP Sangatta Utara (Jl. Margo Santoso 2 RT.41) & melayani service HP Sangatta Selatan via konter/antar-jemput. Buka 08.00–22.00 WITA, cek Rp 0!',
+      'Konter service HP Sangatta Utara (Jl. Margo Santoso 2 RT.41) & layanan Sangatta Selatan. Bisa ditunggu tiap hari 08.00–22.00 WITA, cek Rp 0! WA 0822-5911-6538.',
     canonical: `${SITE_URL}/lokasi`,
   },
   'service-iphone': {
     id: 'service-iphone',
     path: '/service-iphone-sangatta',
-    title: 'Service iPhone Sangatta Express & Bergaransi — Konter B-Cell',
+    title: 'Service iPhone Sangatta: LCD OLED, Baterai & IC — Konter B-Cell',
     description:
-      'Spesialis service & servis iPhone Sangatta: ganti LCD iPhone Sangatta (True Tone aman), ganti baterai iPhone Sangatta, backdoor, Face ID & IC mesin. Cek Rp 0!',
+      'Service & servis iPhone Sangatta: ganti LCD iPhone Sangatta (True Tone aman), ganti baterai iPhone Sangatta, backdoor, Face ID & IC mesin. Cek awal Rp 0!',
     canonical: `${SITE_URL}/service-iphone-sangatta`,
   },
   'ganti-lcd': {
     id: 'ganti-lcd',
     path: '/ganti-lcd-sangatta',
-    title: 'Ganti LCD HP Sangatta Bisa Ditunggu & Bergaransi — Konter B-Cell',
+    title: 'Ganti LCD HP Sangatta: OEM & Original (Bisa Ditunggu) — B-Cell',
     description:
-      'Jasa ganti LCD HP Sangatta (OEM & Original) untuk iPhone, Samsung, Xiaomi, Oppo, Vivo & Infinix. Atasi layar pecah, garis OLED & ghost touch. Cek awal Rp 0!',
+      'Ganti LCD HP Sangatta mulai Rp 150rb (Android) & Rp 350rb (iPhone): atasi pecah, garis OLED & ghost touch. Pasang rapi ±30–60 menit, garansi s/d 30 hari!',
     canonical: `${SITE_URL}/ganti-lcd-sangatta`,
   },
   'ganti-baterai': {

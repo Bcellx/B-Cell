@@ -5,6 +5,7 @@ import { Shield, Clock, Info, MessageSquare, Wrench, CheckCircle, ExternalLink }
 interface ServiceGuideRow {
   serviceName: string;
   category: string;
+  estimateRange: string;
   description: string;
   typicalDuration: string;
   warrantyPeriod: string;
@@ -15,30 +16,34 @@ const SERVICE_GUIDELINES: ServiceGuideRow[] = [
   {
     serviceName: 'Ganti Layar LCD & Touchscreen',
     category: 'Display & Glass',
+    estimateRange: 'Android mulai Rp 150rb · iPhone mulai Rp 350rb',
     description: 'Pemasangan rapi anti-renggang untuk iPhone, Samsung, Xiaomi, Oppo, Vivo, Infinix. Dilengkapi lem waterproof gasket baru.',
-    typicalDuration: 'Bisa Ditunggu',
+    typicalDuration: '±30 – 60 Menit',
     warrantyPeriod: 's/d 30 Hari',
     notes: 'Tersedia pilihan suku cadang OEM dan Original bergaransi toko.'
   },
   {
     serviceName: 'Ganti Baterai Health 100%',
     category: 'Power Management',
+    estimateRange: 'Android mulai Rp 100rb · iPhone mulai Rp 175rb',
     description: 'Baterai baru sel kobalt murni. Suhu stabil, kapasitas tahan lama, dan aman pengisian daya cepat.',
-    typicalDuration: 'Bisa Ditunggu',
+    typicalDuration: '±30 Menit',
     warrantyPeriod: '30 Hari',
     notes: 'Bisa ditunggu langsung di depan meja teknisi konter Sangatta.'
   },
   {
     serviceName: 'Perbaikan Mesin IC Mati Total / Konslet',
     category: 'Board & Micro-Soldering',
+    estimateRange: 'Android mulai Rp 300rb · iPhone mulai Rp 450rb',
     description: 'Penanganan IC Power, IC Cas, CPU/RAM, dan jalur PCB yang short akibat jatuh atau tegangan listrik tidak stabil.',
-    typicalDuration: '1 - 3 Hari',
+    typicalDuration: '1 - 3 Jam / Kondisi',
     warrantyPeriod: 's/d 30 Hari',
     notes: 'Pengukuran tegangan awal dengan power supply gratis tanpa biaya.'
   },
   {
     serviceName: 'Pembersihan Korosi HP Tercebur Air',
     category: 'Emergency Cleaning',
+    estimateRange: 'Android mulai Rp 120rb · iPhone mulai Rp 180rb',
     description: 'Treatment kimiawi ultrasonik khusus PCB untuk melarutkan jamur & oksidasi tembaga sebelum merusak jalur mikron.',
     typicalDuration: 'Ringan: Bisa Ditunggu · Area Mesin: Lebih Lama',
     warrantyPeriod: 'Garansi Fungsi Normal',
@@ -47,22 +52,25 @@ const SERVICE_GUIDELINES: ServiceGuideRow[] = [
   {
     serviceName: 'Ganti Konektor Charger (Flex / Port Type-C / Lightning)',
     category: 'Charging Port',
+    estimateRange: 'Android mulai Rp 85rb · iPhone mulai Rp 150rb',
     description: 'Solusi kabel longgar, tidak merespons saat dicolok, atau notifikasi suhu baterai terlalu dingin/panas.',
-    typicalDuration: 'Bisa Ditunggu',
+    typicalDuration: '±30 – 45 Menit',
     warrantyPeriod: '30 Hari',
     notes: 'Pembersihan kotoran/debu konektor gratis jika hanya tersumbat serat kain.'
   },
   {
     serviceName: 'Perbaikan Modul Kamera & Lensa Pecah',
     category: 'Camera System',
+    estimateRange: 'Android mulai Rp 120rb · iPhone mulai Rp 200rb',
     description: 'Mengatasi kamera getar/berisik (OIS rusak), hasil foto buram, atau penggantian kaca luar pelindung lensa.',
-    typicalDuration: 'Bisa Ditunggu',
+    typicalDuration: '±30 – 60 Menit',
     warrantyPeriod: 's/d 30 Hari',
     notes: 'Kaca lensa diganti presisi tanpa perlu bongkar mesin berlebihan.'
   },
   {
     serviceName: 'Restorasi Full Housing (Ganti Frame, Bezel & Backdoor)',
     category: 'Body Restoration',
+    estimateRange: 'Android mulai Rp 200rb · iPhone mulai Rp 350rb',
     description: 'Penggantian menyeluruh dari frame tengah, bezel, tombol, hingga backdoor agar unit HP lama tampil seperti baru. Mesin, IMEI, dan data asli tetap 100% utuh.',
     typicalDuration: '1 - 3 Jam (Ready) / PO Part',
     warrantyPeriod: 'Garansi Presisi & Fungsi',
@@ -71,8 +79,9 @@ const SERVICE_GUIDELINES: ServiceGuideRow[] = [
   {
     serviceName: 'Pemulihan Software, Bootloop & Lupa Sandi',
     category: 'System & OS',
+    estimateRange: 'Android mulai Rp 75rb · iPhone mulai Rp 100rb',
     description: 'Flash ROM resmi pabrik, mengatasi stuck di logo merek, update OS gagal, dan pemulihan performa lambat.',
-    typicalDuration: 'Bisa Ditunggu',
+    typicalDuration: '±30 – 60 Menit',
     warrantyPeriod: 'Garansi Sistem Stabil',
     notes: 'Wajib membawa bukti kepemilikan unit untuk buka sandi/pola.'
   }
@@ -112,6 +121,9 @@ export const PricingTable: React.FC = () => {
               <h3 className="text-base font-bold text-white mt-0.5 leading-snug">
                 {row.serviceName}
               </h3>
+              <div className="mt-1.5 inline-block text-[11px] font-mono font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/25 px-2.5 py-0.5 rounded-md">
+                {row.estimateRange}
+              </div>
               <p className="text-xs text-zinc-300 mt-1.5 leading-relaxed">
                 {row.description}
               </p>
@@ -167,6 +179,7 @@ export const PricingTable: React.FC = () => {
                 <td className="py-4 px-5">
                   <div className="font-semibold text-white">{row.serviceName}</div>
                   <div className="text-[11px] text-blue-400 font-mono mt-0.5">{row.category}</div>
+                  <div className="text-[11px] text-emerald-400 font-mono mt-1">{row.estimateRange}</div>
                 </td>
                 <td className="py-4 px-4 text-zinc-300 max-w-xs text-xs">
                   <p>{row.description}</p>

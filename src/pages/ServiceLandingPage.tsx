@@ -198,6 +198,54 @@ export const ServiceLandingPage: React.FC<ServiceLandingPageProps> = ({
         </div>
       </section>
 
+      {/* Optional Grounded Estimate Tiers (e.g. Service iPhone & Ganti LCD) */}
+      {data.estimateRows && data.estimateRows.length > 0 && (
+        <section className="py-12 max-w-6xl mx-auto px-4 sm:px-6">
+          <div className="rounded-3xl bg-zinc-950 border border-zinc-800 p-5 sm:p-8 space-y-6">
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-3">
+              <div>
+                <div className="text-xs font-mono text-emerald-400 uppercase tracking-wider mb-1.5">
+                  TRANSPARANSI ESTIMASI AWAL
+                </div>
+                <h2 className="text-xl sm:text-3xl font-extrabold text-white tracking-tight">
+                  {data.estimateHeading}
+                </h2>
+              </div>
+              {data.estimateDisclaimer && (
+                <p className="text-xs text-zinc-400 max-w-xl leading-relaxed">
+                  {data.estimateDisclaimer}
+                </p>
+              )}
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {data.estimateRows.map((row, idx) => (
+                <div
+                  key={idx}
+                  className="p-4 sm:p-5 rounded-2xl bg-black border border-zinc-800/90 flex flex-col justify-between gap-3"
+                >
+                  <div className="flex items-start justify-between gap-3">
+                    <div>
+                      <h3 className="text-sm sm:text-base font-bold text-white leading-snug">
+                        {row.label}
+                      </h3>
+                      <p className="text-xs text-zinc-400 mt-1 leading-relaxed">{row.note}</p>
+                    </div>
+                    <span className="shrink-0 text-xs font-mono font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/25 px-2.5 py-1 rounded-lg">
+                      {row.estimate}
+                    </span>
+                  </div>
+                  <div className="pt-2.5 border-t border-zinc-900 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-zinc-400">
+                    <span>Durasi: {row.duration}</span>
+                    <span className="text-blue-400">Garansi: {row.warranty}</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Highlights / SOP */}
       <section className="py-16 max-w-6xl mx-auto px-4 sm:px-6">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
