@@ -31,7 +31,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
     { id: 'home', label: 'Beranda' },
     { id: 'pricing', label: 'Layanan & Biaya' },
     { id: 'sparepart-hp', label: 'Sparepart' },
-    { id: 'tracking', label: 'Lacak Nota', badge: 'SEGERA' },
+    { id: 'tracking', label: 'Lacak Nota' },
     { id: 'guide', label: 'Panduan HP' },
     { id: 'location', label: 'Lokasi' },
   ];

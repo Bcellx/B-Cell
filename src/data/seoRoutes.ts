@@ -115,7 +115,7 @@ export const ROUTE_SEO: Record<PageRoute, RouteSeoMeta> = {
 export const getPageFromLocation = (pathname: string, hash: string): PageRoute => {
   const cleanPath = pathname.toLowerCase().replace(/\/+$/, '') || '/';
   if (cleanPath === '/harga' || cleanPath === '/biaya' || cleanPath === '/katalog') return 'pricing';
-  if (cleanPath === '/lacak-nota' || cleanPath === '/tracking') return 'tracking';
+  if (cleanPath === '/lacak-nota' || cleanPath === '/tracking' || cleanPath === '/nota' || cleanPath.startsWith('/nota/')) return 'tracking';
   if (cleanPath === '/panduan' || cleanPath === '/darurat' || cleanPath === '/garansi') return 'guide';
   if (cleanPath === '/lokasi' || cleanPath === '/location') return 'location';
   if (

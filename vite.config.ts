@@ -60,11 +60,11 @@ const STATIC_ROUTES: StaticRouteSeo[] = [
     breadcrumbName: 'Lacak Nota',
     highlightsTitle: 'Tahapan Status Pengerjaan Nota Servis',
     highlights: [
-      'Pengecekan Awal: diagnosa fisik & uji multimeter di meja teknisi',
-      'Pengerjaan: pembongkaran & pemasangan suku cadang presisi',
-      'Quality Control: uji fungsi layar, arus cas, kamera, speaker & sinyal',
-      'Siap Diambil: unit selesai di konter Jl. Margo Santoso 2 RT.41, Sangatta Utara',
-      'Fitur pelacakan real-time sedang dalam integrasi sistem internal; konfirmasi cepat via WA 0822-5911-6538',
+      'Diterima & Cek: unit masuk meja teknisi & validasi sparepart',
+      'Pengerjaan: perbaikan & pemasangan komponen presisi',
+      'Siap Diambil: unit selesai diperbaiki & menunggu pengambilan di Jl. Margo Santoso 2 RT.41, Sangatta Utara',
+      'Lunas & Garansi: transaksi selesai dan garansi resmi toko aktif',
+      'Lacak status live via tautan nota WhatsApp, scan QR struk, atau masukkan Nomor Nota & 4 digit terakhir HP (bantuan cepat WA 0822-5911-6538)',
     ],
   },
   {
