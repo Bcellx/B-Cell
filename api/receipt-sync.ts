@@ -4,7 +4,7 @@ import {
   sanitizePublicReceiptPayload,
   verifyKonterXSignature,
   type PublicReceiptPayload,
-} from './_lib/receiptDb';
+} from './_lib/receiptDb.js';
 
 const NO_STORE_HEADERS = {
   'Content-Type': 'application/json; charset=utf-8',

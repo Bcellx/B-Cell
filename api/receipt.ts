@@ -3,7 +3,7 @@ import {
   ensurePublicReceiptsTable,
   extractClientIp,
   getReceiptSqlClient,
-} from './_lib/receiptDb';
+} from './_lib/receiptDb.js';
 
 const jsonResponse = (body: unknown, status = 200, extraHeaders?: Record<string, string>): Response =>
   new Response(JSON.stringify(body), {
